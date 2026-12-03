@@ -1,6 +1,6 @@
 // generated at build time
-const CACHE = 'study-cabinet-mx0ijicr';
-const SHELL = ["./","./assets/pdf.worker.min-yatZIOMy.mjs","./assets/index-CLyUxu4D.css","./assets/index-D676kz4m.js","./assets/pdf-BnPRJEQ6.js","./assets/pdf.worker.min-DgRcL-GR.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png"];
+const CACHE = 'study-cabinet-mx81msb6';
+const SHELL = ["./","./assets/pdf.worker.min-yatZIOMy.mjs","./assets/index-bEqx1k6t.css","./assets/index-DCJTeegP.js","./assets/pdf-BnPRJEQ6.js","./assets/pdf.worker.min-DgRcL-GR.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./apple-touch-icon.png"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(SHELL.map((u) => c.add(u).catch(() => null)))).then(() => self.skipWaiting()));
