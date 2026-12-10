@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Past Perfect по-человечески: had плюс третья форма, флешбэк в рассказе, by the time и already, когда had не нужен, ошибки, упражнения и тест. Гайд Диаса для уровня B1.">
+<meta property="og:title" content="Past Perfect: прошлое до прошлого | Dias English">
+<meta property="og:description" content="Past Perfect по-человечески: had плюс третья форма, флешбэк в рассказе, by the time и already, когда had не нужен, ошибки, упражнения и тест. Гайд Диаса для уровня B1.">
+<meta name="theme-color" content="#1F1B16">
+<link rel="icon" href="media/logo.webp">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
+<title>Past Perfect: прошлое до прошлого | Dias English</title>
+<script defer src="assets/gsap-bundle.min.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Playfair+Display:wght@700&display=swap">
+<style>
+/* ===== core (shared engine, restyled per site through tokens) ===== */
+:root{color-scheme:light;--gut:16px;--r:4px;--hl-rot:-1.2deg;--t-hero:clamp(34px,6.2vw,72px);--t-h2:clamp(27px,3.8vw,46px);--t-h3:clamp(19px,1.7vw,23px);--t-lede:clamp(18px,1.5vw,21px);--t-body:17px;--t-small:15px;--t-label:13px}
+@media (min-width:760px){:root{--gut:32px}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--t-body)/1.6 var(--f-body);-webkit-font-smoothing:antialiased;-webkit-hyphens:manual;hyphens:manual;overflow-wrap:break-word;font-variant-numeric:lining-nums}
+main{overflow-x:clip;position:relative}
+img,video{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:none}
+:focus-visible{outline:3px solid var(--focus,var(--a1));outline-offset:3px}
+h1,h2,h3,h4,h5{text-transform:none}
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.14em}
+.wrap{position:relative;z-index:1;max-width:1200px;margin-inline:auto;padding-inline:var(--gut)}
+section{position:relative;z-index:1;padding-block:60px;scroll-margin-top:62px}
+@media (min-width:760px){section{padding-block:96px}}
+.mega{font:var(--w-head,700) var(--t-hero)/1.18 var(--f-head);letter-spacing:-.01em;margin:0;text-wrap:balance}
+.mega.s{font-size:var(--t-h2)}
+.mega.xs{font-size:var(--t-h2);margin-top:52px}
+.mega .wd{display:inline-block}
+.hl{display:inline-block;padding:.02em .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone;margin-block:.04em;background:var(--hl-bg);color:var(--hl-ink);transform:rotate(var(--hl-rot))}
+.lede{font:400 var(--t-lede)/1.45 var(--f-body);color:var(--ink2);max-width:40ch;margin:20px 0 0}
+.copy{max-width:62ch}
+.copy p{margin:0 0 12px}
+.de{font-weight:700;color:inherit}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 14px;border-radius:999px;border:1.5px solid currentColor;font:600 var(--t-label)/1.1 var(--f-body);background:transparent;white-space:nowrap;transition:background .2s,color .2s,translate .2s}
+a.pill:hover,button.pill:hover{translate:0 -2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:var(--rb,999px);border:0;background:var(--btn-bg);color:var(--btn-ink);font:700 var(--t-body)/1 var(--f-body);text-align:center;transition:translate .2s,background .2s,color .2s,box-shadow .2s}
+.btn:hover{translate:0 -1px;background:var(--btn-hover,var(--btn-bg))}
+.btn:active{translate:0 1px;scale:.985}
+.btn.alt{background:var(--btn2-bg);color:var(--btn2-ink)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.ghost:hover{box-shadow:inset 0 0 0 2px currentColor;background:var(--ghost-hover,transparent)}
+.btn.big{}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.say{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:0;background:var(--say-bg);color:var(--say-ink);flex:none;vertical-align:middle;transition:scale .15s,background .2s}
+.say:hover{scale:1.12}
+.say svg{width:18px;height:18px}
+.say.on{background:var(--a2);animation:pulse .6s ease infinite alternate}
+@keyframes pulse{to{scale:1.15}}
+.no-tts .say{display:none}
+.rv.in{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(30px)}}
+.stg.in>*{animation:pop .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*70ms)}
+@keyframes pop{from{transform:translateY(18px)}}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:30;background:var(--top-bg);color:var(--top-ink);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;transition:opacity .2s}
+.brand:hover{opacity:.75}
+.brand img{width:30px;height:30px}
+.brand b{font:var(--w-head,700) var(--t-h3)/1 var(--f-head)}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:var(--a2);transform-origin:left;transform:scaleX(0)}
+
+/* flip letters */
+.flip{display:inline-flex;perspective:400px}
+.fl{display:inline-grid}
+.fl i{grid-area:1/1;font-style:normal;transition:transform .55s cubic-bezier(.5,0,.2,1),opacity .45s;backface-visibility:hidden}
+.fl .fb{opacity:0;transform:rotateX(90deg) translateY(30%)}
+.flip.to .fl .fa{opacity:0;transform:rotateX(-90deg) translateY(-30%)}
+.flip.to .fl .fb{opacity:1;transform:none;color:var(--flip-to)}
+.flip span{white-space:pre}
+
+/* flow diagram */
+.flow{margin-top:26px;background:var(--card);padding:18px 14px;position:relative;border-radius:var(--r)}
+@media (min-width:760px){.flow{padding:28px}}
+.flow .fh{margin:0 0 14px;font:600 var(--t-small)/1.2 var(--f-body);color:var(--mute);display:flex;gap:8px;align-items:center}
+.fchip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.fq{font:700 var(--t-h3)/1.25 var(--f-body);background:var(--fq-bg);color:var(--fq-ink);padding:8px 14px;border-radius:var(--r);display:inline-block}
+.fa{font:700 var(--t-lede)/1.2 var(--f-body);color:var(--a1);visibility:hidden;transform:translateX(-10px);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.fa.on{visibility:visible;transform:none}
+.fn{display:grid;grid-template-columns:minmax(0,1fr) auto;padding-right:8px;align-items:center;gap:8px}
+.fqq{border:1.5px dashed currentColor;border-radius:var(--r);padding:10px 12px;font:600 var(--t-small)/1.35 var(--f-body);display:flex;gap:8px;align-items:center;color:var(--ink2);transition:background .3s,transform .3s,color .3s}
+.fqq .ic{font-size:var(--t-lede)}
+.fy{display:flex;align-items:center;gap:6px;color:var(--mute)}
+.fy em{font:700 var(--t-label)/1 var(--f-body);font-style:normal;display:flex;align-items:center;gap:3px}
+.res{font:700 var(--t-small)/1.3 var(--f-body);padding:8px 10px;border-radius:var(--r);background:var(--a1);color:var(--on-a1);text-align:center;max-width:150px;transition:scale .4s cubic-bezier(.2,.8,.2,1),rotate .4s,background .3s,color .3s}
+.fy .res{background:transparent;color:var(--ink2);box-shadow:inset 0 0 0 1.5px var(--line)}
+.fn.hit .fy{color:var(--ink)}
+.fn.hit .fy .res{background:var(--a1);color:var(--on-a1);box-shadow:none}
+.res.gray{background:var(--mute);color:#fff}
+.fno{display:flex;align-items:center;gap:6px;height:28px;padding-left:22px;font:700 var(--t-small)/1 var(--f-body);color:var(--mute);transition:color .3s}
+.fno::before{content:"";width:2px;height:100%;background:currentColor}
+.fn.chk .fqq{border-style:solid;color:var(--ink)}
+.fn.miss .fqq{transform:none}
+.fn.hit .fqq{border-style:solid;background:var(--fq-bg);color:var(--fq-ink);border-color:var(--fq-bg)}
+.fn.hit .res{scale:1.04;rotate:-1.5deg}
+.fno.on{color:var(--ink)}
+.fn.else{grid-template-columns:auto}
+.fn.else .res{max-width:none;text-align:start;background:transparent;color:var(--ink2);box-shadow:inset 0 0 0 1.5px currentColor}
+.fn.else.hit .res{background:var(--a1);color:var(--on-a1);box-shadow:none}
+
+/* example rows */
+.exl{margin-top:20px;border-top:1px solid var(--line)}
+.exl .row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.exl .row div{flex:1;min-width:0}
+.exl .row b{font:600 var(--t-body)/1.35 var(--f-body);display:block}
+.exl .row span{font-size:var(--t-small);color:var(--mute)}
+
+/* quiz */
+.quiz{margin-top:28px;background:var(--q-bg);color:var(--q-ink);padding:20px;position:relative;overflow:hidden;border-radius:var(--r)}
+@media (min-width:760px){.quiz{padding:32px}}
+.qbar{display:flex;gap:6px}
+.qbar i{flex:1;height:6px;border-radius:3px;background:var(--q-off);transition:background .3s}
+.qbar i.ok{background:var(--q-ok)}.qbar i.bad{background:var(--q-bad)}.qbar i.cur{background:var(--q-ink)}
+.qn{font:600 var(--t-label)/1 var(--f-body);opacity:.65;margin-top:18px}
+.qq{font:600 var(--t-h3)/1.25 var(--f-body);margin:10px 0 18px}
+.qq u{text-decoration:none;display:inline-block;min-width:2.4em;border-bottom:3px solid var(--q-ok);text-align:center;color:var(--q-ok)}
+.qo{display:grid;gap:8px}
+@media (min-width:600px){.qo{grid-template-columns:repeat(3,1fr)}}
+.qo button{display:flex;align-items:center;justify-content:center;min-height:56px;border:1.5px solid var(--q-line);background:transparent;color:inherit;padding:10px 14px;border-radius:var(--r);font:700 var(--t-lede)/1.15 var(--f-body);text-align:center;transition:translate .2s,background .2s,border-color .2s}
+.qo button:hover:not(:disabled){border-color:currentColor;translate:0 -2px}
+.qo button.ok{background:var(--q-ok);color:var(--q-okink);border-color:var(--q-ok)}
+.qo button.bad{background:var(--q-bad);color:#fff;border-color:var(--q-bad)}
+.qx{margin-top:16px;padding:14px 0 0;border:0;border-top:1.5px solid var(--q-ok);font-size:var(--t-small);min-height:3.2em;display:flex;gap:10px;align-items:flex-start}
+.qx .ic{font-size:var(--t-h3);color:var(--q-ok);margin-top:1px}
+.qx.bad{border-top-color:var(--q-bad)}
+.qx.bad .ic{color:var(--q-bad)}
+.qnext{margin-top:16px}
+.qres .score{font:var(--w-head,700) var(--t-h2)/.9 var(--f-head);color:var(--q-ok);display:flex;align-items:center;gap:14px}
+.qres .score .ic{font-size:.5em}
+.conf{position:absolute;width:10px;height:14px;left:50%;top:40%;pointer-events:none;border-radius:2px}
+
+/* cheat sheet */
+.cheat{margin-top:26px;border-top:1.5px solid currentColor}
+.ch{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:14px 8px;border-bottom:1px solid var(--line);align-items:start;transition:background .2s}
+.ch:hover{background:var(--ch-hover)}
+.ch .ic{font-size:var(--t-h3);grid-row:1/span 2;color:var(--a1);margin-top:2px}
+@media (min-width:700px){.ch{grid-template-columns:34px 240px 1fr}.ch .ic{grid-row:auto}}
+.ch b{font:700 var(--t-body)/1.3 var(--f-body)}
+.ch span{font:400 var(--t-body)/1.45 var(--f-body)}
+.ch span i{font-style:normal;color:var(--a1);font-weight:700}
+
+/* outro / footer */
+.outro{background:var(--dark);color:var(--on-dark)}
+.outro .lede{color:inherit}
+footer{position:relative;z-index:1;background:var(--dark);color:var(--on-dark);opacity:1;padding:28px 0 110px;font-size:var(--t-label)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;opacity:.7}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}
+}
+.flip.to .fl:has(.fb:empty),.flip:not(.to) .fl:has(.fa:empty){display:none}
+.outro .mega{font-size:var(--t-h2)}
+.stop:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* typography system (BRIEF, Типографика) */
+h1,h2,h3,.mega,.btn,button{-webkit-hyphens:manual;hyphens:manual;text-wrap:balance}
+p,li,dd,blockquote{text-wrap:pretty;max-width:60ch}
+.lede{max-width:48ch;line-height:1.48}
+@media (max-width:833px){p,li,dd,blockquote{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:8 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}}
+.qn,.qres .score,.drill-score,.prog,[class*="score"],[class*="count"]{font-variant-numeric:tabular-nums}
+.mega,h3{max-width:100%;width:fit-content}
+.ch>span{max-width:62ch}
+.qq,.big-de{-webkit-hyphens:manual;hyphens:manual}
+
+/* ===== kit for the en-b1 guides (shared markup, every site restyles it through tokens) ===== */
+.topbar .wrap{gap:10px}
+.tnav{display:flex;gap:8px;align-items:center}
+.tnav .pill{min-height:44px;padding:0 16px;font-size:var(--t-small);transition:background .15s,color .15s,translate .15s,border-color .15s}
+.tnav .pill:hover{translate:0 -1px;background:var(--pill-hover,var(--a1));color:var(--pill-hover-ink,var(--on-a1));border-color:var(--pill-hover,var(--a1))}
+@media (max-width:440px){.tnav .pill.opt{display:none}}
+.brand b{white-space:nowrap}
+
+.sec-lede{margin-top:16px}
+.h3{font:var(--w-head,700) var(--t-h3)/1.25 var(--f-head);margin:0 0 8px}
+
+/* author */
+.author{display:flex;align-items:center;gap:12px;margin-top:22px}
+.author img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none}
+.author b{display:block;font:700 var(--t-small)/1.3 var(--f-body)}
+.author span{display:block;font:400 var(--t-label)/1.35 var(--f-body);color:var(--mute)}
+
+/* hero meta tiles */
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:22px;max-width:560px}
+@media (min-width:600px){.meta{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.meta div{padding:10px 12px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.meta small{display:flex;align-items:center;gap:6px;font:600 var(--t-label)/1.2 var(--f-body);color:var(--mute)}
+.meta b{display:block;font:700 var(--t-body)/1.2 var(--f-body);margin-top:4px;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* story */
+.story-grid{display:grid;gap:18px;margin-top:28px}
+@media (min-width:960px){.story-grid{grid-template-columns:minmax(0,.75fr) minmax(0,2fr);align-items:start;gap:32px}}
+.sphoto{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;max-width:400px;background:var(--card)}
+.sphoto img{width:100%;height:100%;object-fit:cover;transition:scale .4s cubic-bezier(.2,.8,.2,1)}
+.sphoto:hover img{scale:1.03}
+.cards3{display:grid;gap:14px}
+@media (min-width:760px){.cards3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.scard{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r);padding:18px;transition:translate .18s cubic-bezier(.2,.8,.2,1),border-color .18s}
+.scard:hover{translate:0 -2px;border-color:var(--a2)}
+.scard .tag{display:flex;align-items:center;gap:8px;font:600 var(--t-label)/1.2 var(--f-body);color:var(--mute)}
+.scard .tag .ic{font-size:var(--t-body);color:var(--a2)}
+.scard h3{margin:10px 0 6px;font:var(--w-head,700) var(--t-h3)/1.25 var(--f-head)}
+.scard p{margin:0}
+.scard p+p{margin-top:8px}
+.punch{margin:26px 0 0;font:600 var(--t-lede)/1.45 var(--f-body);max-width:48ch}
+
+/* route */
+.route-list{display:grid;gap:8px;margin-top:24px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:760px){.route-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1100px){.route-list{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stop{display:flex;align-items:center;gap:10px;min-height:60px;padding:10px 12px;border-radius:var(--r);border:1.5px solid var(--line);background:var(--card);transition:translate .18s cubic-bezier(.2,.8,.2,1),border-color .18s}
+.stop:hover{translate:0 -2px;border-color:var(--a1)}
+.stop .dot{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--dot-bg,var(--a1));color:var(--dot-ink,var(--on-a1));flex:none;font-size:var(--t-body)}
+.stop span:last-child{min-width:0}
+.stop b{display:block;font:700 var(--t-small)/1.2 var(--f-body)}
+.stop small{display:block;font:400 var(--t-label)/1.25 var(--f-body);color:var(--mute)}
+
+/* examples */
+.exs-list{margin-top:18px;display:grid;gap:10px}
+.exs-list.two{grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){.exs-list.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.exr{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);transition:border-color .18s,translate .18s}
+.exr:hover{border-color:var(--a1);translate:0 -2px}
+.exr>div{flex:1;min-width:0}
+.en{display:block;font:600 var(--t-body)/1.45 var(--f-body)}
+.en em,.k{font-style:normal;color:var(--em,var(--a1));font-weight:700}
+.ru{display:block;font:400 var(--t-small)/1.45 var(--f-body);color:var(--mute);margin-top:2px;max-width:60ch}
+
+/* table that turns into cards on a phone */
+.tb{margin-top:20px;border-radius:var(--r);overflow:hidden;border:1.5px solid var(--line);background:var(--card)}
+.tb .tr{display:grid;grid-template-columns:repeat(var(--c,3),minmax(0,1fr));border-top:1px solid var(--line)}
+.tb .tr:first-child{border-top:0}
+.tb .tr>div{padding:12px 14px;font:400 var(--t-small)/1.45 var(--f-body)}
+.tb .th{background:var(--th-bg);color:var(--th-ink)}
+.tb .th>div{font:700 var(--t-small)/1.3 var(--f-body)}
+.tb b{font-weight:700}
+@media (max-width:699px){
+  .tb .th{display:none}
+  .tb .tr{grid-template-columns:minmax(0,1fr);padding:8px 0}
+  .tb .tr>div{padding:4px 14px}
+  .tb .tr>div[data-h]::before{content:attr(data-h);display:block;font:600 var(--t-label)/1.3 var(--f-body);color:var(--mute)}
+}
+
+/* mistakes */
+.mist{display:grid;gap:10px;margin-top:22px}
+@media (min-width:760px){.mist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mi{padding:14px 16px;border-radius:var(--r);background:var(--card);border:1.5px solid var(--line);transition:translate .18s cubic-bezier(.2,.8,.2,1),border-color .18s}
+.mi:hover{translate:0 -2px;border-color:var(--bad)}
+.mi .w,.mi .r{display:flex;gap:8px;align-items:flex-start;margin:0;font:600 var(--t-body)/1.4 var(--f-body)}
+.mi .w s{text-decoration-color:var(--bad);text-decoration-thickness:2px}
+.mi .w .ic{color:var(--bad);margin-top:4px}
+.mi .r{margin-top:6px;font-weight:700}
+.mi .r .ic{color:var(--ok);margin-top:4px}
+.mi p.why{margin:8px 0 0;font-size:var(--t-small);color:var(--mute)}
+
+/* callout */
+.note{display:flex;gap:12px;align-items:flex-start;margin-top:20px;padding:14px 16px;border-radius:var(--r);background:var(--note-bg);color:var(--note-ink)}
+.note .ic{font-size:var(--t-h3);flex:none;margin-top:1px;color:var(--note-ic,currentColor)}
+.note p{margin:0}
+
+/* formula */
+.formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px}
+.fx{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:6px 16px;border-radius:var(--r);font:700 var(--t-h3)/1.1 var(--f-body);background:var(--card);border:1.5px solid var(--line)}
+.fx.k1{background:var(--a1);color:var(--on-a1);border-color:var(--a1)}
+.fx.k2{background:var(--a2);color:var(--on-a2);border-color:var(--a2)}
+.fplus{font:700 var(--t-h3)/1 var(--f-body);color:var(--mute)}
+
+.split{display:grid;gap:22px}
+@media (min-width:960px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:40px}}
+
+/* summary list */
+.sum{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.sum li{display:flex;gap:10px;align-items:flex-start}
+.sum .ic{color:var(--a1);margin-top:5px;font-size:var(--t-body)}
+
+/* video */
+.vid{display:grid;gap:16px;align-items:center;margin-top:28px;padding:20px;border-radius:var(--r);background:var(--dark);color:var(--on-dark)}
+@media (min-width:760px){.vid{grid-template-columns:auto minmax(0,1fr) auto;padding:24px 28px}}
+.vid .play{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--a2);color:var(--on-a2);font-size:var(--t-h3)}
+.vid b{display:block;font:var(--w-head,700) var(--t-h3)/1.25 var(--f-head)}
+.vid .vt>span{display:block;font-size:var(--t-small);margin-top:4px}
+
+/* exercises */
+.exs{display:grid;gap:16px;margin-top:24px}
+@media (min-width:960px){.exs{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+.xc{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r);padding:18px}
+.xc h3{margin:0 0 4px;font:var(--w-head,700) var(--t-h3)/1.25 var(--f-head)}
+.xc .xh{margin:0 0 10px;font-size:var(--t-small);color:var(--mute)}
+.xi{display:grid;grid-template-columns:24px minmax(0,1fr);gap:6px 10px;padding:10px 0;border-top:1px solid var(--line)}
+.xn{font:700 var(--t-small)/1.6 var(--f-body);color:var(--mute);font-variant-numeric:tabular-nums}
+.xq{margin:0;font:400 var(--t-body)/1.5 var(--f-body)}
+.xb{grid-column:2;justify-self:start;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;font:600 var(--t-small)/1 var(--f-body);transition:translate .15s,border-color .15s,background .15s}
+.xb:hover{translate:0 -1px;border-color:currentColor}
+.xb:active{translate:0 1px}
+.xa{grid-column:2;display:none;align-items:center;gap:10px;margin:0;font:700 var(--t-body)/1.45 var(--f-body);color:var(--ok-ink,var(--ink))}
+.xa>span{flex:1;min-width:0}
+.xi.open .xa{display:flex}
+.xi.open .xb{display:none}
+.xfoot{margin-top:12px}
+.xe{margin-top:12px;padding:4px 14px 12px;border-radius:var(--r);background:var(--note-bg);color:var(--note-ink)}
+.xe summary{cursor:pointer;display:flex;align-items:center;gap:8px;min-height:44px;font:700 var(--t-body)/1.2 var(--f-body);list-style:none;transition:opacity .15s}
+.xe summary::-webkit-details-marker{display:none}
+.xe summary:hover{opacity:.75}
+.xe p{margin:8px 0 0;font-size:var(--t-small)}
+
+footer a{transition:opacity .15s}
+footer a:hover{opacity:.7}
+::selection{background:var(--sel-bg,var(--a1));color:var(--sel-ink,var(--on-a1))}
+
+
+/* ===== Past Perfect: detective board. Cork, paper, ink, red thread ===== */
+:root{
+  --cork:#C9A26B; --cork-d:#B48C55; --paper:#F6F0E2; --ink:#1F1B16; --red:#C8102E; --red-d:#A50D25;
+  --bg:var(--paper); --card:#FFFBF2; --ink2:#3E372E; --mute:#4E463B; --line:#E2D7C1;
+  --a1:var(--ink); --on-a1:var(--paper); --a2:var(--red); --on-a2:#fff;
+  --dark:var(--ink); --on-dark:var(--paper);
+  --hl-bg:var(--red); --hl-ink:#fff; --hl-rot:-1deg;
+  --btn-bg:var(--red); --btn-ink:#fff; --btn-hover:var(--red-d); --btn2-bg:var(--paper); --btn2-ink:var(--ink);
+  --say-bg:var(--ink); --say-ink:var(--paper);
+  --top-bg:var(--paper); --top-ink:var(--ink);
+  --q-bg:var(--ink); --q-ink:var(--paper); --q-off:#4A4238; --q-ok:var(--cork); --q-okink:var(--ink); --q-bad:var(--red); --q-line:#5E5446;
+  --ch-hover:var(--card); --focus:var(--ink);
+  --th-bg:var(--ink); --th-ink:var(--paper);
+  --note-bg:var(--ink); --note-ink:var(--paper); --note-ic:var(--cork);
+  --bad:var(--red); --ok:#2E6B3B; --em:var(--red);
+  --pill-hover:var(--ink); --pill-hover-ink:var(--paper);
+  --sel-bg:var(--red); --sel-ink:#fff;
+  --fq-bg:var(--ink); --fq-ink:var(--paper);
+  --f-head:'Playfair Display',Georgia,serif; --w-head:700; --f-body:'PT Sans',system-ui,sans-serif;
+  --r:4px;
+}
+html{scrollbar-color:var(--ink) var(--paper)}
+.brand img{border-radius:50%;box-shadow:0 0 0 2px var(--red)}
+.mega{letter-spacing:0}
+
+.en em{font-style:normal;color:var(--red);font-weight:700}
+.en b{font-weight:700}
+.en-in{font-weight:700;color:var(--ink)}
+
+/* hero on cork */
+.hero{background:var(--cork);padding-top:36px}
+@media (min-width:760px){.hero{padding-top:64px}}
+.hero .lede{color:var(--ink)}
+.hero .author span{color:var(--ink)}
+.hero .meta div{background:var(--paper);border-color:var(--paper)}
+.hero .meta small{color:var(--mute)}
+.hero .meta .ic{color:var(--red)}
+.hero .btn.ghost{color:var(--ink)}
+.hero .btn.ghost:hover{background:var(--cork-d)}
+.hero .author img{box-shadow:0 0 0 2px var(--paper)}
+.hero-grid{display:grid;gap:30px}
+@media (min-width:1000px){.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:48px}}
+
+.board{position:relative;margin:0;aspect-ratio:4/3;background:var(--cork-d);border:10px solid #8A6A3E;border-radius:6px;max-width:560px;width:100%;justify-self:center}
+.thread{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.thread path{fill:none;stroke:var(--red);stroke-width:3;stroke-linecap:round;stroke-dasharray:100 100;stroke-dashoffset:0;vector-effect:non-scaling-stroke}
+.note-card{position:absolute;z-index:1;background:var(--paper);color:var(--ink);padding:16px 14px 12px;width:46%;border-radius:2px}
+.note-card p{margin:6px 0 0;font:700 var(--t-body)/1.3 var(--f-body)}
+.note-card p b{color:var(--red)}
+.note-card small{display:block;margin-top:4px;font:400 var(--t-label)/1.3 var(--f-body);color:var(--mute)}
+.nk{display:inline-block;font:700 var(--t-label)/1 var(--f-body);color:#fff;background:var(--ink);padding:4px 8px;border-radius:2px}
+.nc1{left:5%;top:9%;rotate:-3deg}
+.nc2{right:5%;bottom:9%;rotate:2.5deg}
+.pin{position:absolute;top:-8px;left:50%;width:16px;height:16px;border-radius:50%;background:var(--red);translate:-50% 0;z-index:3}
+.stamp{position:absolute;left:6%;bottom:8%;display:flex;align-items:center;gap:6px;font:700 var(--t-label)/1 var(--f-body);color:var(--ink);border:2px solid var(--ink);padding:6px 8px;rotate:-6deg;background:transparent}
+@media (max-width:420px){.note-card{width:52%;padding:12px 10px 10px}.note-card p{font-size:var(--t-small)}}
+
+/* story */
+.story .scard{background:var(--card);rotate:0deg}
+.story .scard:hover{border-color:var(--red)}
+.story .scard .tag .ic{color:var(--red)}
+.punch{border-left:0;border-top:2px dashed var(--red);padding-top:14px}
+
+/* route */
+.route{background:var(--card)}
+.route .stop{background:var(--paper)}
+.route .stop .dot{background:var(--ink);color:var(--paper)}
+.route .stop:hover{border-color:var(--red)}
+
+/* idea: the case */
+.idea{background:var(--ink);color:var(--paper)}
+.idea .lede{color:#E2D9C6}
+.case{margin-top:28px;background:var(--cork);border-radius:6px;padding:16px;color:var(--ink)}
+@media (min-width:760px){.case{padding:24px}}
+.case-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.ctab{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 var(--t-small)/1.2 var(--f-body);transition:translate .15s,background .15s,color .15s}
+.ctab:hover{translate:0 -1px;background:var(--cork-d)}
+.ctab:active{translate:0 1px;scale:.985}
+.ctab.on{background:var(--ink);color:var(--paper)}
+.case-board{position:relative;margin-top:16px;background:var(--cork-d);border-radius:4px;padding:34px 12px 22px}
+.case-board .thread{z-index:0}
+.cb-line{display:flex;justify-content:space-between;font:700 var(--t-label)/1 var(--f-body);color:var(--ink);position:absolute;left:12px;right:12px;top:10px}
+.cb-cards{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;z-index:1}
+@media (min-width:760px){.cb-cards{gap:clamp(80px,14vw,200px);max-width:860px;margin:0 auto}}
+.cbc{position:relative;background:var(--paper);padding:16px 12px 12px;border-radius:2px}
+.cbc:nth-child(1){rotate:-2deg}
+.cbc:nth-child(2){rotate:2deg}
+.cbc p{margin:6px 0 0;font:700 var(--t-body)/1.3 var(--f-body)}
+.cbc p b{color:var(--red)}
+.cbc small{display:block;margin-top:4px;font:400 var(--t-label)/1.3 var(--f-body);color:var(--mute)}
+.case-out{display:flex;gap:12px;align-items:flex-start;margin-top:16px;background:var(--paper);border-radius:4px;padding:14px}
+.case-out>div{flex:1;min-width:0}
+.case-out .en{margin:0;font-size:var(--t-lede)}
+.case-out .ru{margin:4px 0 0}
+.idea .note{background:#2B261F}
+
+/* form */
+.formula .fx.k1{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.formula .fx.k2{background:var(--red);color:#fff;border-color:var(--red)}
+@media (max-width:959px){.form .split>div+div{margin-top:24px}}
+@media (max-width:699px){.tb.irr .tr{grid-template-columns:repeat(3,minmax(0,1fr));padding:0}.tb.irr .th{display:grid}.tb.irr .tr>div{padding:10px 12px}.tb.irr .tr>div[data-h]::before{display:none}}
+
+/* flashback */
+.flashback{background:var(--card)}
+.fb-list{display:grid;gap:14px;margin-top:24px}
+@media (min-width:860px){.fb-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.fbc{position:relative;background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r);padding:16px 16px 70px;transition:translate .18s cubic-bezier(.2,.8,.2,1),border-color .18s}
+.fbc:hover{translate:0 -2px;border-color:var(--red)}
+.fbt{display:flex;align-items:center;gap:8px;font:700 var(--t-label)/1 var(--f-body)}
+.fbt .t1{background:var(--red);color:#fff;padding:4px 8px;border-radius:2px}
+.fbt .t2{background:var(--ink);color:var(--paper);padding:4px 8px;border-radius:2px}
+.fbc .en{margin:12px 0 0}
+.fbc .ru{margin:4px 0 0}
+.fbc .say{position:absolute;left:16px;bottom:14px}
+
+/* realized */
+.realized{background:var(--paper)}
+
+/* bridge */
+.bridge{background:var(--card)}
+.br-grid{display:grid;gap:12px;margin-top:24px;align-items:center}
+@media (min-width:860px){.br-grid{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}}
+.brc{background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r);padding:18px;transition:translate .18s cubic-bezier(.2,.8,.2,1),border-color .18s}
+.brc:hover{translate:0 -2px;border-color:var(--ink)}
+.brc2{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.brc2 .ru{color:#D8CFBC}
+.brc2 .en em{color:#FF8C9C}
+.brk{display:inline-block;font:700 var(--t-label)/1 var(--f-body);padding:4px 8px;border-radius:2px;background:var(--cork);color:var(--ink)}
+.brc .en{margin:12px 0 0}
+.brc .ru{margin:4px 0 0}
+.br-arrow{display:grid;place-items:center;width:52px;height:52px;margin:0 auto;border-radius:50%;background:var(--red);color:#fff;font-size:var(--t-h3)}
+
+/* check: flow */
+.check .flow{background:transparent;padding-inline:0}
+.check .fq{font-family:var(--f-body)}
+.check .fa{color:var(--red)}
+.check .fn.hit .fy .res{background:var(--red);color:#fff}
+.check .fn.else.hit .res{background:var(--ink);color:var(--paper)}
+.check .exs-list{margin-top:16px}
+.exr.bad s{text-decoration-color:var(--red);text-decoration-thickness:2px}
+
+/* questions */
+.qa{display:grid;gap:12px;margin-top:24px}
+@media (min-width:760px){.qa{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.qac{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r);padding:18px;transition:translate .18s cubic-bezier(.2,.8,.2,1),border-color .18s}
+.qac:hover{translate:0 -2px;border-color:var(--ink)}
+.rn{display:inline-flex;align-items:center;gap:8px;font:700 var(--t-label)/1.2 var(--f-body);color:var(--mute)}
+.rn .ic{color:var(--red);font-size:var(--t-body)}
+.qac .en{margin:10px 0 0}
+
+/* mistakes */
+.mistakes{background:var(--card)}
+.mi{background:var(--paper)}
+
+/* video */
+.vid{transition:translate .18s cubic-bezier(.2,.8,.2,1)}
+.vid:hover{translate:0 -2px}
+.vid .play{background:var(--red);color:#fff}
+.vid .btn.alt:hover{background:#fff}
+
+/* practice */
+.practice .xc{background:var(--card)}
+.xa>span b{color:var(--red)}
+
+/* quiz, cheat, outro */
+.quiz-sec{background:var(--card)}
+.qq u{border-bottom-color:var(--cork);color:var(--cork)}
+.cheat{border-top-color:var(--ink)}
+.ch .ic{color:var(--red)}
+.ch span i{color:#8E0B20}
+.outro .btn.ghost{color:var(--paper)}
+.outro .btn.ghost:hover{background:#2B261F}
+.hl{display:inline;padding:0 .12em;transform:none}
+
+</style>
+
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+<symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+<symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-circle-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-circle-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></symbol>
+<symbol id="i-circle-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-file-search" viewBox="0 0 24 24"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4.268 21a2 2 0 0 0 1.727 1H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"/><path d="m9 18-1.5-1.5"/><circle cx="5" cy="14" r="3"/></symbol>
+<symbol id="i-fingerprint" viewBox="0 0 24 24"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></symbol>
+<symbol id="i-fuel" viewBox="0 0 24 24"><line x1="3" x2="15" y1="22" y2="22"/><line x1="4" x2="14" y1="9" y2="9"/><path d="M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18"/><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2a2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5"/></symbol>
+<symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol>
+<symbol id="i-key-round" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+<symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+<symbol id="i-list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
+<symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+<symbol id="i-pen-line" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+<symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+<symbol id="i-rewind" viewBox="0 0 24 24"><polygon points="11 19 2 12 11 5 11 19"/><polygon points="22 19 13 12 22 5 22 19"/></symbol>
+<symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-signpost" viewBox="0 0 24 24"><path d="M12 13v8"/><path d="M12 3v3"/><path d="M18 6a2 2 0 0 1 1.387.56l2.307 2.22a1 1 0 0 1 0 1.44l-2.307 2.22A2 2 0 0 1 18 13H6a2 2 0 0 1-1.387-.56l-2.306-2.22a1 1 0 0 1 0-1.44l2.306-2.22A2 2 0 0 1 6 6z"/></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></symbol>
+<symbol id="i-train-front" viewBox="0 0 24 24"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/><path d="m9 15-1-1"/><path d="m15 15 1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3"/><path d="m16 19 2 3"/></symbol>
+<symbol id="i-triangle-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+<symbol id="i-undo-2" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></symbol>
+<symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+</svg>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="media/logo.webp" alt="" width="30" height="30"><b>Dias English</b></a>
+    <nav class="tnav" aria-label="Быстрые ссылки">
+      <a class="pill opt" href="#route">Маршрут</a>
+      <a class="pill" href="#practice">Практика</a>
+    </nav>
+    <i class="prog" id="prog"></i>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1 class="mega">Past Perfect: <span class="hl">прошлое</span> до прошлого</h1>
+      <p class="lede">Рассказ уже идёт в прошлом, а тебе надо сослаться на то, что случилось ещё раньше. Две улики, одна красная нить: что было сначала, а что потом.</p>
+      <div class="author">
+        <img src="media/dias-IMG_8777.webp" alt="Диас в парке перед дворцом" width="48" height="48">
+        <div><b>Диас</b><span>учусь в Sapienza в Риме и опаздываю на поезда по всей Италии</span></div>
+      </div>
+      <div class="meta">
+        <div><small><svg class="ic"><use href="#i-graduation-cap"/></svg>Уровень</small><b>B1</b></div>
+        <div><small><svg class="ic"><use href="#i-pen-line"/></svg>Упражнения</small><b>4 блока</b></div>
+        <div><small><svg class="ic"><use href="#i-trophy"/></svg>Тест</small><b>6 вопросов</b></div>
+        <div><small><svg class="ic"><use href="#i-circle-play"/></svg>Видео</small><b>1 урок</b></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="#story">Начать с истории <svg class="ic"><use href="#i-arrow-down"/></svg></a>
+        <a class="btn ghost" href="#route"><svg class="ic"><use href="#i-route"/></svg>Маршрут</a>
+      </div>
+    </div>
+
+    <figure class="board" aria-label="Детективная доска: две улики связаны нитью, сначала ушёл поезд, потом пришёл я">
+      <svg class="thread" viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true"><path id="heroThread" d="M112 40 C 150 250, 250 40, 288 230" pathLength="100"/></svg>
+      <div class="note-card nc1"><i class="pin"></i><span class="nk">раньше</span><p lang="en">the train <b>had left</b></p><small>поезд ушёл</small></div>
+      <div class="note-card nc2"><i class="pin"></i><span class="nk">позже</span><p lang="en">I <b>arrived</b></p><small>я пришёл</small></div>
+      <div class="stamp" aria-hidden="true"><svg class="ic"><use href="#i-fingerprint"/></svg>дело № had</div>
+    </figure>
+  </div>
+</section>
+
+<section id="story" class="story">
+  <div class="wrap">
+    <h2 class="mega s">Как я опоздал на поезд и остался без пиццы</h2>
+    <div class="story-grid">
+      <figure class="sphoto rv"><img src="media/dias-IMG_8777.webp" alt="Диас в парке перед дворцом" loading="lazy" width="1200" height="1600"></figure>
+      <div class="cards3 stg">
+        <article class="scard">
+          <span class="tag"><svg class="ic"><use href="#i-ticket"/></svg>Улика 1</span>
+          <h3>Билет и будильник</h3>
+          <p>У меня был билет на ранний поезд из Рима в Милан. Под билет я поставил будильник. Будильник я и выключил, во сне.</p>
+        </article>
+        <article class="scard">
+          <span class="tag"><svg class="ic"><use href="#i-phone"/></svg>Улика 2</span>
+          <h3>Звонок с Термини</h3>
+          <p>Прибегаю на вокзал Термини, платформа пустая. Звоню другу в Милан, он испанец, говорим по-английски: <span lang="en" class="en-in">When I arrived, the train left.</span></p>
+          <p>Он говорит: отлично, значит ты успел? Говорю, нет. Говорит, тогда <span lang="en" class="en-in">had left</span>.</p>
+        </article>
+        <article class="scard">
+          <span class="tag"><svg class="ic"><use href="#i-search"/></svg>Улика 3</span>
+          <h3>Что я понял</h3>
+          <p>Left значит, что поезд тронулся при мне и я помахал ему рукой. Had left значит, что он ушёл раньше, чем я добежал.</p>
+          <p>Одно слово, и вместо грустного прощания пустые рельсы.</p>
+        </article>
+      </div>
+    </div>
+    <p class="punch rv">Я сел на следующий поезд. <span lang="en">By the time I arrived, he had eaten my pizza.</span></p>
+  </div>
+</section>
+
+<section id="route" class="route">
+  <div class="wrap">
+    <h2 class="mega s">Маршрут гайда</h2>
+    <nav class="route-list stg" aria-label="Разделы гайда">
+      <a class="stop" href="#idea"><span class="dot"><svg class="ic"><use href="#i-train-front"/></svg></span><span><b>Главная идея</b><small>две платформы</small></span></a>
+      <a class="stop" href="#form"><span class="dot"><svg class="ic"><use href="#i-puzzle"/></svg></span><span><b>Форма</b><small>had плюс V3</small></span></a>
+      <a class="stop" href="#flashback"><span class="dot"><svg class="ic"><use href="#i-rewind"/></svg></span><span><b>Флешбэк</b><small>главная сцена</small></span></a>
+      <a class="stop" href="#friends"><span class="dot"><svg class="ic"><use href="#i-link"/></svg></span><span><b>Спутники</b><small>by the time, already</small></span></a>
+      <a class="stop" href="#realized"><span class="dot"><svg class="ic"><use href="#i-lightbulb"/></svg></span><span><b>Понял, что уже</b><small>realized, told</small></span></a>
+      <a class="stop" href="#bridge"><span class="dot"><svg class="ic"><use href="#i-history"/></svg></span><span><b>Из have в had</b><small>сдвиг в прошлое</small></span></a>
+      <a class="stop" href="#check"><span class="dot"><svg class="ic"><use href="#i-signpost"/></svg></span><span><b>Нужен ли had</b><small>схема</small></span></a>
+      <a class="stop" href="#questions"><span class="dot"><svg class="ic"><use href="#i-circle-help"/></svg></span><span><b>Вопрос и отрицание</b><small>had сам</small></span></a>
+      <a class="stop" href="#mistakes"><span class="dot"><svg class="ic"><use href="#i-triangle-alert"/></svg></span><span><b>Ошибки</b><small>десять частых</small></span></a>
+      <a class="stop" href="#practice"><span class="dot"><svg class="ic"><use href="#i-pen-line"/></svg></span><span><b>Упражнения</b><small>четыре блока</small></span></a>
+      <a class="stop" href="#quiz"><span class="dot"><svg class="ic"><use href="#i-trophy"/></svg></span><span><b>Тест</b><small>шесть вопросов</small></span></a>
+      <a class="stop" href="#cheat"><span class="dot"><svg class="ic"><use href="#i-book-open"/></svg></span><span><b>Шпаргалка</b><small>всё на одном экране</small></span></a>
+    </nav>
+  </div>
+</section>
+
+<section id="idea" class="idea">
+  <div class="wrap">
+    <h2 class="mega s">Одна фраза, <span class="hl">две</span> платформы</h2>
+    <p class="lede sec-lede">Русский отдаёт эту разницу словечкам: уже ушёл, успел уйти, к тому моменту. Английский встроил её прямо в глагол. Выбери, что ты увидел на вокзале.</p>
+    <div class="case rv" id="case">
+      <div class="case-tabs" role="group" aria-label="Что я увидел">
+        <button type="button" class="ctab on" data-c="0"><svg class="ic"><use href="#i-ban"/></svg>Платформа пустая</button>
+        <button type="button" class="ctab" data-c="1"><svg class="ic"><use href="#i-eye"/></svg>Поезд трогается при мне</button>
+      </div>
+      <div class="case-board">
+        <svg class="thread" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path id="caseThread" d="M80 60 C 160 10, 240 110, 320 60" pathLength="100"/></svg>
+        <div class="cb-line" aria-hidden="true"><span>раньше</span><span>позже</span></div>
+        <div class="cb-cards" id="cbCards"></div>
+      </div>
+      <div class="case-out">
+        <div><p class="en" lang="en" id="caseEn"></p><p class="ru" id="caseRu"></p></div>
+        <button type="button" class="say" id="caseSay" data-say="" aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button>
+      </div>
+    </div>
+    <div class="note rv"><svg class="ic"><use href="#i-sparkles"/></svg><p>Had это метка флешбэка: событие с ней случилось раньше всего остального в кадре. (Когда-то и русский так умел. От древнерусского “прошлого до прошлого” остался один осколок: жили-были.)</p></div>
+  </div>
+</section>
+
+<section id="form" class="form">
+  <div class="wrap split">
+    <div>
+      <h2 class="mega s">Форма: had плюс третья форма</h2>
+      <p class="lede sec-lede">Had один на все лица: I had, she had, they had. Спрягать нечего. Вторая деталь: третья форма глагола, V3.</p>
+      <div class="formula rv" aria-label="had плюс третья форма глагола">
+        <span class="fx k1" lang="en">had</span><span class="fplus">+</span><span class="fx k2" lang="en">V3</span>
+      </div>
+      <div class="note rv"><svg class="ic"><use href="#i-fuel"/></svg><p>У правильных глаголов V3 = ed: <span lang="en">worked, worked</span>. А <span lang="en">had went</span> и <span lang="en">had saw</span> не бывает: эта машина заправляется только третьей колонкой. (Вторая колонка ей как дизель в бензобак.)</p></div>
+    </div>
+    <div>
+      <h3 class="h3">Третья колонка неправильных глаголов</h3>
+      <div class="tb irr rv" style="--c:3">
+        <div class="tr th"><div>Словарная</div><div>Вторая</div><div>Третья</div></div>
+        <div class="tr"><div data-h="Словарная" lang="en">go</div><div data-h="Вторая" lang="en">went</div><div data-h="Третья" lang="en"><b>gone</b></div></div>
+        <div class="tr"><div data-h="Словарная" lang="en">see</div><div data-h="Вторая" lang="en">saw</div><div data-h="Третья" lang="en"><b>seen</b></div></div>
+        <div class="tr"><div data-h="Словарная" lang="en">do</div><div data-h="Вторая" lang="en">did</div><div data-h="Третья" lang="en"><b>done</b></div></div>
+        <div class="tr"><div data-h="Словарная" lang="en">write</div><div data-h="Вторая" lang="en">wrote</div><div data-h="Третья" lang="en"><b>written</b></div></div>
+        <div class="tr"><div data-h="Словарная" lang="en">take</div><div data-h="Вторая" lang="en">took</div><div data-h="Третья" lang="en"><b>taken</b></div></div>
+        <div class="tr"><div data-h="Словарная" lang="en">eat</div><div data-h="Вторая" lang="en">ate</div><div data-h="Третья" lang="en"><b>eaten</b></div></div>
+        <div class="tr"><div data-h="Словарная" lang="en">be</div><div data-h="Вторая" lang="en">was, were</div><div data-h="Третья" lang="en"><b>been</b></div></div>
+        <div class="tr"><div data-h="Словарная" lang="en">have</div><div data-h="Вторая" lang="en">had</div><div data-h="Третья" lang="en"><b>had</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="flashback" class="flashback">
+  <div class="wrap">
+    <h2 class="mega s">Главная сцена: флешбэк</h2>
+    <p class="lede sec-lede">Past Perfect нужен ровно тогда, когда порядок рассказа не совпадает с порядком событий. Рассказ едет на Past Simple, а had ныряет за спину сцены.</p>
+    <div class="fb-list stg">
+      <article class="fbc"><div class="fbt"><span class="t1">раньше</span><svg class="ic"><use href="#i-arrow-right"/></svg><span class="t2">позже</span></div><p class="en" lang="en">When I got home, my wife <em>had cooked</em> dinner.</p><p class="ru">Ужин был готов до моего прихода.</p><button type="button" class="say" data-say="When I got home, my wife had cooked dinner." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></article>
+      <article class="fbc"><div class="fbt"><span class="t1">раньше</span><svg class="ic"><use href="#i-arrow-right"/></svg><span class="t2">позже</span></div><p class="en" lang="en">She was sad because she <em>had failed</em> the exam.</p><p class="ru">Сначала провал, потом грусть.</p><button type="button" class="say" data-say="She was sad because she had failed the exam." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></article>
+      <article class="fbc"><div class="fbt"><span class="t1">раньше</span><svg class="ic"><use href="#i-arrow-right"/></svg><span class="t2">позже</span></div><p class="en" lang="en">The house was quiet: everyone <em>had gone</em> to bed.</p><p class="ru">Сначала разошлись, потом стало тихо.</p><button type="button" class="say" data-say="The house was quiet: everyone had gone to bed." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></article>
+    </div>
+    <div class="note rv"><svg class="ic"><use href="#i-key-round"/></svg><p>Русские подсказки: <b>уже, до этого, к тому моменту, успел</b>. Почти за каждой из них в английской фразе прячется had.</p></div>
+  </div>
+</section>
+
+<section id="friends" class="friends">
+  <div class="wrap">
+    <h2 class="mega s">Спутники машины времени</h2>
+    <div class="tb rv" style="--c:2">
+      <div class="tr th"><div>Спутник</div><div>Пример</div></div>
+      <div class="tr"><div data-h="Спутник"><b lang="en">by the time</b> - к тому моменту как</div><div data-h="Пример" lang="en">By the time we came, the film <b>had started</b>.</div></div>
+      <div class="tr"><div data-h="Спутник"><b lang="en">already</b> - уже</div><div data-h="Пример" lang="en">When I called, she <b>had already left</b>.</div></div>
+      <div class="tr"><div data-h="Спутник"><b lang="en">just</b> - только что</div><div data-h="Пример" lang="en">The train <b>had just gone</b>.</div></div>
+      <div class="tr"><div data-h="Спутник"><b lang="en">never … before</b> - никогда раньше</div><div data-h="Пример" lang="en">I <b>had never seen</b> the sea before that trip.</div></div>
+    </div>
+    <div class="note rv"><svg class="ic"><use href="#i-scale"/></svg><p>Before и after сами расставляют события по порядку, поэтому с ними можно и Simple: <span lang="en">After she did her homework, she watched TV.</span> Had здесь усиление: <span lang="en">after she <b>had done</b></span> подчёркивает, что первое дело закончено. На письме чаще ставят had, в речи часто обходятся без него.</p></div>
+  </div>
+</section>
+
+<section id="realized" class="realized">
+  <div class="wrap split">
+    <div>
+      <h2 class="mega s">Понял, что уже: had после realized</h2>
+      <p class="lede sec-lede">Понял, знал, сказал: это всё в прошлом. А то, что забыл или видел, случилось ещё раньше. Русское “что уже” почти всегда сигналит had.</p>
+    </div>
+    <div class="exs-list stg">
+      <div class="exr"><div><span class="en" lang="en">I realized I <em>had left</em> my phone at home.</span><span class="ru">Понял, что забыл телефон дома.</span></div><button type="button" class="say" data-say="I realized I had left my phone at home." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+      <div class="exr"><div><span class="en" lang="en">She knew she <em>had met</em> him before.</span><span class="ru">Знала, что уже встречала его.</span></div><button type="button" class="say" data-say="She knew she had met him before." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+      <div class="exr"><div><span class="en" lang="en">He told me he <em>had seen</em> the film.</span><span class="ru">Сказал, что уже видел фильм.</span></div><button type="button" class="say" data-say="He told me he had seen the film." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<section id="bridge" class="bridge">
+  <div class="wrap">
+    <h2 class="mega s">Из have в had: тот же мост, сдвинутый назад</h2>
+    <p class="lede sec-lede">Дружишь с Present Perfect? Тогда Past Perfect у тебя уже есть. Опорный берег просто переезжает из “сейчас” в прошлую точку рассказа.</p>
+    <div class="br-grid stg">
+      <article class="brc"><span class="brk">к сейчас</span><p class="en" lang="en">I <em>have lost</em> my keys.</p><p class="ru">Потерял, и сейчас без ключей.</p><p class="en" lang="en">She <em>has never been</em> to Paris.</p></article>
+      <div class="br-arrow" aria-hidden="true"><svg class="ic"><use href="#i-undo-2"/></svg></div>
+      <article class="brc brc2"><span class="brk">к прошлой точке</span><p class="en" lang="en">I <em>had lost</em> my keys.</p><p class="ru">Потерял, и в тот момент был без ключей.</p><p class="en" lang="en">She <em>had never been</em> to Paris before that trip.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="check" class="check">
+  <div class="wrap">
+    <h2 class="mega s">Нужен ли had: схема за три секунды</h2>
+    <p class="lede sec-lede">Главная ошибка тех, кто выучил Past Perfect, это передозировка. Если события рассказаны по порядку, had не нужен вовсе. Нет прыжка назад, нет had.</p>
+    <div class="flow rv" data-flow='[{"t":"The platform was empty: the train ___.","hit":0,"a":"had left"},{"t":"By the time we came, the shop ___.","hit":1,"a":"had closed"},{"t":"He came home, ___ a shower and went to bed.","hit":2,"a":"took"},{"t":"I realized I ___ my passport.","hit":1,"a":"had forgotten"},{"t":"She was hungry: she ___ all day.","hit":0,"a":"hadn&#39;t eaten"}]'>
+      <p class="fh"><svg class="ic"><use href="#i-file-search"/></svg>Фраза на проверке</p>
+      <div class="fchip"><span class="fq" lang="en">The platform was empty: the train ___.</span><span class="fa" lang="en"></span></div>
+      <div class="fn"><div class="fqq"><svg class="ic"><use href="#i-rewind"/></svg>Событие случилось раньше остальной сцены?</div><div class="fy"><em>да <svg class="ic"><use href="#i-arrow-right"/></svg></em><span class="res" lang="en">had + V3</span></div></div>
+      <div class="fno">нет</div>
+      <div class="fn"><div class="fqq"><svg class="ic"><use href="#i-link"/></svg>Рядом by the time или realized that?</div><div class="fy"><em>да <svg class="ic"><use href="#i-arrow-right"/></svg></em><span class="res" lang="en">had + V3</span></div></div>
+      <div class="fno">нет</div>
+      <div class="fn else"><span class="res">Past Simple: события идут по порядку</span></div>
+    </div>
+    <div class="exs-list two stg">
+      <div class="exr"><div><span class="en" lang="en">He <em>came</em> home, <em>took</em> a shower and <em>went</em> to bed.</span><span class="ru">Цепочка по порядку, чистый Simple.</span></div><button type="button" class="say" data-say="He came home, took a shower and went to bed." aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+      <div class="exr bad"><div><span class="en" lang="en"><s>I had finished and then I had gone home.</s></span><span class="ru">Had в каждом звене: читатель ищет прыжок назад, а его нет.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="questions" class="questions">
+  <div class="wrap">
+    <h2 class="mega s">Вопрос и отрицание: had сам</h2>
+    <p class="lede sec-lede">Had здесь помощник. Он выходит вперёд в вопросе и сам цепляет not.</p>
+    <div class="qa stg">
+      <div class="qac"><span class="rn"><svg class="ic"><use href="#i-circle-help"/></svg>Вопрос</span><p class="en" lang="en"><b>Had</b> you ever seen snow before that winter?</p></div>
+      <div class="qac"><span class="rn"><svg class="ic"><use href="#i-x"/></svg>Отрицание</span><p class="en" lang="en">She <b>hadn't</b> eaten all day.</p></div>
+      <div class="qac"><span class="rn"><svg class="ic"><use href="#i-check"/></svg>Краткий ответ</span><p class="en" lang="en">Yes, I <b>had</b>.</p><p class="en" lang="en">No, she <b>hadn't</b>.</p></div>
+    </div>
+    <div class="note rv"><svg class="ic"><use href="#i-wrench"/></svg><p>Did сюда не подходит: <span lang="en">didn't had</span> это два мотора прошлого в одной машине. Правильно: <b lang="en">hadn't seen</b>.</p></div>
+  </div>
+</section>
+
+<section id="mistakes" class="mistakes">
+  <div class="wrap">
+    <h2 class="mega s">Десять частых ошибок</h2>
+    <div class="mist stg">
+      <div class="mi"><p class="w"><svg class="ic"><use href="#i-circle-x"/></svg><s lang="en">The train had went</s></p><p class="r"><svg class="ic"><use href="#i-circle-check"/></svg><span lang="en">The train had gone</span></p><p class="why">Заправка только третьей формой.</p></div>
+      <div class="mi"><p class="w"><svg class="ic"><use href="#i-circle-x"/></svg><s lang="en">After he had went out</s></p><p class="r"><svg class="ic"><use href="#i-circle-check"/></svg><span lang="en">After he had gone out</span></p><p class="why">Та же третья колонка.</p></div>
+      <div class="mi"><p class="w"><svg class="ic"><use href="#i-circle-x"/></svg><s lang="en">Had you ever saw snow?</s></p><p class="r"><svg class="ic"><use href="#i-circle-check"/></svg><span lang="en">Had you ever seen snow?</span></p><p class="why">И в вопросе тоже V3.</p></div>
+      <div class="mi"><p class="w"><svg class="ic"><use href="#i-circle-x"/></svg><s lang="en">When I came, my wife already cooked dinner</s></p><p class="r"><svg class="ic"><use href="#i-circle-check"/></svg><span lang="en">my wife had already cooked dinner</span></p><p class="why">Ужин был раньше прихода, нужен флешбэк.</p></div>
+      <div class="mi"><p class="w"><svg class="ic"><use href="#i-circle-x"/></svg><s lang="en">By the time we came, the shop closed</s></p><p class="r"><svg class="ic"><use href="#i-circle-check"/></svg><span lang="en">the shop had closed</span></p><p class="why">By the time почти всегда тянет had.</p></div>
+      <div class="mi"><p class="w"><svg class="ic"><use href="#i-circle-x"/></svg><s lang="en">I realized I forgot my passport</s></p><p class="r"><svg class="ic"><use href="#i-circle-check"/></svg><span lang="en">I realized I had forgotten it</span></p><p class="why">Забыл раньше, чем понял.</p></div>
+      <div class="mi"><p class="w"><svg class="ic"><use href="#i-circle-x"/></svg><s lang="en">I had finished and then I had gone home</s></p><p class="r"><svg class="ic"><use href="#i-circle-check"/></svg><span lang="en">I finished and then I went home</span></p><p class="why">Цепочка по порядку had не берёт.</p></div>
+      <div class="mi"><p class="w"><svg class="ic"><use href="#i-circle-x"/></svg><s lang="en">He said he didn't had seen the film</s></p><p class="r"><svg class="ic"><use href="#i-circle-check"/></svg><span lang="en">He said he hadn't seen the film</span></p><p class="why">Отрицание строит сам had.</p></div>
+      <div class="mi"><p class="w"><svg class="ic"><use href="#i-circle-x"/></svg><s lang="en">She had leaved</s></p><p class="r"><svg class="ic"><use href="#i-circle-check"/></svg><span lang="en">She had left</span></p><p class="why">Неправильный глагол не берёт ed.</p></div>
+      <div class="mi"><p class="w"><svg class="ic"><use href="#i-circle-x"/></svg><s lang="en">I had eat breakfast</s></p><p class="r"><svg class="ic"><use href="#i-circle-check"/></svg><span lang="en">I had eaten breakfast</span></p><p class="why">Had требует полной третьей формы.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="video" class="video-sec">
+  <div class="wrap">
+    <h2 class="mega s">Видеоурок по теме</h2>
+    <a class="vid rv" href="https://youtu.be/vq6x9Am6lBI" target="_blank" rel="noopener">
+      <span class="play"><svg class="ic"><use href="#i-play"/></svg></span>
+      <span class="vt"><b>Past Perfect на YouTube</b><span>Откроется в новой вкладке. Посмотри после гайда, чтобы закрепить.</span></span>
+      <span class="btn alt">Смотреть <svg class="ic"><use href="#i-arrow-right"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<section id="practice" class="practice">
+  <div class="wrap">
+    <h2 class="mega s">Упражнения</h2>
+    <p class="lede sec-lede">Сначала реши сам, потом открой ответ. После второго и третьего блока есть разбор.</p>
+    <div class="exs" id="exs"></div>
+  </div>
+</section>
+
+<section id="quiz" class="quiz-sec">
+  <div class="wrap">
+    <h2 class="mega s">Тест на шесть вопросов</h2>
+    <p class="lede sec-lede">После каждого ответа короткое объяснение. Фраза ещё и озвучится.</p>
+    <div class="quiz" id="qz" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="cheat" class="cheat-sec">
+  <div class="wrap">
+    <h2 class="mega s">Шпаргалка</h2>
+    <div class="cheat stg">
+      <div class="ch"><svg class="ic"><use href="#i-rewind"/></svg><b>Смысл</b><span>Прошлое до прошлого, флешбэк внутри рассказа.</span></div>
+      <div class="ch"><svg class="ic"><use href="#i-puzzle"/></svg><b>Форма</b><span><i lang="en">had + V3</i>. Had один на всех, V3 из третьей колонки.</span></div>
+      <div class="ch"><svg class="ic"><use href="#i-key-round"/></svg><b>Триггеры</b><span>уже, к тому моменту, <i lang="en">by the time, realized that, told me that</i>.</span></div>
+      <div class="ch"><svg class="ic"><use href="#i-history"/></svg><b>Сдвиг</b><span><i lang="en">have lost</i> превращается в <i lang="en">had lost</i>, механика та же.</span></div>
+      <div class="ch"><svg class="ic"><use href="#i-signpost"/></svg><b>Без had</b><span>События по порядку живут в Simple.</span></div>
+      <div class="ch"><svg class="ic"><use href="#i-circle-help"/></svg><b>Вопрос</b><span><i lang="en">Had you seen? She hadn't eaten.</i> Без did.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="outro">
+  <div class="wrap">
+    <h2 class="mega">Держи had на коротком поводке</h2>
+    <p class="lede">Had легко принять за красивое время для продвинутых, но работа у него одна: пометить прыжок рассказа назад. Прежде чем ставить had, спроси себя: это случилось раньше остальной сцены? Да, ставь смело. Нет, события идут подряд, бери Simple и не поддавайся желанию звучать посложнее.</p>
+    <p class="lede">Дальше по курсу used to, be used to и get used to. Три близнеца с тремя смыслами: раньше делал, привык и привыкаю.</p>
+    <div class="cta-row">
+      <a class="btn" href="#quiz"><svg class="ic"><use href="#i-repeat"/></svg>Пройти тест ещё раз</a>
+      <a class="btn ghost" href="#top"><svg class="ic"><use href="#i-arrow-up"/></svg>Наверх</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap"><span>Dias English · Past Perfect · B1</span><a href="#top">Наверх</a></div></footer>
+
+<script>
+window.QUIZ = {
+  hint: 'Что случилось раньше остальной сцены?',
+  hintIcon: 'i-lightbulb',
+  colors: ['#C8102E', '#C9A26B', '#F6F0E2'],
+  msgs: [
+    'Шесть из шести. Дело раскрыто, детектив.',
+    'Почти. Перечитай объяснения к промахам, улики там.',
+    'Вернись к доске с нитью и схеме “нужен ли had”, потом попробуй снова.'
+  ],
+  items: [
+    {q: 'When I arrived, the platform was empty: the train ___.', o: ['left', 'had left', 'has left'], c: 1, x: 'Пустая платформа значит, что поезд ушёл раньше, чем я пришёл. Флешбэк: had left.'},
+    {q: 'By the time we came, the film ___.', o: ['had started', 'started', 'has started'], c: 0, x: 'By the time почти всегда тянет had: фильм начался до нашего прихода.'},
+    {q: 'The train had ___ by the time we arrived.', o: ['went', 'go', 'gone'], c: 2, x: 'Had заправляется только третьей формой: gone.'},
+    {q: 'He came home, ___ a shower and went to bed.', o: ['took', 'had taken', 'has taken'], c: 0, x: 'События идут по порядку, прыжка назад нет. Чистый Simple.'},
+    {q: 'I realized I ___ my keys at home.', o: ['left', 'had left', 'have left'], c: 1, x: 'Понял в прошлом, а забыл ещё раньше: had left.'},
+    {q: 'She ___ eaten all day, so she was hungry.', o: ['didn\'t', 'hadn\'t', 'wasn\'t'], c: 1, x: 'Отрицание строит сам had: hadn\'t eaten. Did здесь чужой мотор.'}
+  ]
+};
+
+window.EXS = [
+  {t: 'Блок 1. Раскрой скобки в Past Perfect', h: 'Had плюс третья форма.', items: [
+    ['When we arrived, the film (already / start).', 'When we arrived, the film <b>had already started</b>.'],
+    ['She was sad because she (fail) the exam.', 'She was sad because she <b>had failed</b> the exam.'],
+    ['I (never / see) the sea before that trip.', 'I <b>had never seen</b> the sea before that trip.'],
+    ['By the time he came, we (finish) dinner.', 'By the time he came, we <b>had finished</b> dinner.'],
+    ['He told me he (lose) his keys.', 'He told me he <b>had lost</b> his keys.'],
+    ['The house was quiet: everyone (go) to bed.', 'The house was quiet: everyone <b>had gone</b> to bed.']
+  ]},
+  {t: 'Блок 2. Past Simple или Past Perfect', h: 'Есть ли прыжок назад?', items: [
+    ['When I (arrive), the train (leave). <span class="ru" lang="ru">Платформа была пуста.</span>', 'When I <b>arrived</b>, the train <b>had left</b>.'],
+    ['When I (arrive), the train (leave). <span class="ru" lang="ru">Я видел, как он тронулся.</span>', 'When I <b>arrived</b>, the train <b>left</b>.'],
+    ['After she (do) her homework, she (watch) TV.', 'After she <b>had done</b> her homework, she <b>watched</b> TV.'],
+    ['I (know) that I (meet) him before, but I (not remember) where.', 'I <b>knew</b> that I <b>had met</b> him before, but I <b>didn\'t remember</b> where.'],
+    ['He (come) home, (take) a shower and (go) to bed.', 'He <b>came</b> home, <b>took</b> a shower and <b>went</b> to bed.'],
+    ['She (be) hungry because she (not eat) all day.', 'She <b>was</b> hungry because she <b>hadn\'t eaten</b> all day.']
+  ], x: '<p><b>1 и 2.</b> Та самая пара с вокзала. Слова одинаковые, порядок событий разный. Пустая платформа: поезд ушёл до меня, флешбэк, had left. Видел, как трогается: всё шло по порядку, просто left.</p><p><b>3.</b> After сам расставил события по порядку, поэтому had здесь усиление, и did тоже верно. Had done звучит книжнее, did живее. Второй глагол в любом случае Simple.</p><p><b>4.</b> Знал в прошлом, встречал ещё раньше. Knew и didn\'t remember держат сцену, had met ныряет за неё.</p><p><b>5.</b> Ловушка на передозировку. Пришёл, принял душ, лёг: порядок ни разу не нарушен, весь маршрут на Simple.</p><p><b>6.</b> Голод в кадре, его причина раньше и за кадром: hadn\'t eaten.</p>'},
+  {t: 'Блок 3. Найди ошибку', h: 'В каждой фразе одна ошибка.', items: [
+    ['The train had went by the time we arrived.', 'The train had <b>gone</b> by the time we arrived.'],
+    ['When I came home, my wife already cooked dinner.', 'When I came home, my wife <b>had</b> already <b>cooked</b> dinner.'],
+    ['I had finished my work and then I had gone home.', 'I <b>finished</b> my work and then I <b>went</b> home.'],
+    ['He told me he didn\'t had seen the film.', 'He told me he <b>hadn\'t seen</b> the film.'],
+    ['After he had went out, I called her.', 'After he had <b>gone</b> out, I called her.'],
+    ['By the time we came, the shop closed.', 'By the time we came, the shop <b>had closed</b>.'],
+    ['I realized I forgot my passport.', 'I realized I <b>had forgotten</b> my passport.'],
+    ['Had you ever saw snow before that winter?', 'Had you ever <b>seen</b> snow before that winter?']
+  ], x: '<p><b>1, 5, 8.</b> Заправка. Had берёт только третью колонку: gone, seen. Went и saw в эту машину не заливаются.</p><p><b>2, 6, 7.</b> Пропущенный флешбэк. Ужин приготовлен до прихода, магазин закрылся до нас, паспорт забыт до того, как я это понял. Рассказ прыгает назад, и прыжок надо пометить: had cooked, had closed, had forgotten.</p><p><b>3.</b> Передозировка. Закончил и ушёл, два события по порядку. Флешбэка нет, had не нужен.</p><p><b>4.</b> Мотор. Отрицание строит сам had: hadn\'t seen. Didn\'t из чужой машины.</p>'},
+  {t: 'Блок 4. Переведи на английский', h: 'Сначала скажи вслух, потом открой ответ.', ru: true, items: [
+    ['Когда я пришёл, поезд уже ушёл.', 'When I arrived, the train had already left.'],
+    ['Она была голодна, потому что не ела весь день.', 'She was hungry because she hadn\'t eaten all day.'],
+    ['Я понял, что забыл ключи дома.', 'I realized I had left my keys at home.'],
+    ['К десяти часам все ушли.', 'By ten o\'clock everyone had gone.'],
+    ['Он сказал, что уже видел этот фильм.', 'He said he had already seen this film.'],
+    ['Я никогда не видел моря до той поездки.', 'I had never seen the sea before that trip.']
+  ]}
+];
+
+window.siteInit = function(k){
+  var G = k.G, reduce = k.reduce, $ = k.$, $$ = k.$$;
+
+  /* hero: cards pinned, then the thread is drawn once */
+  if(G && !reduce){
+    G.timeline({delay:.3})
+      .from('.note-card', {y:-24, scale:.92, duration:.6, ease:'power3.out', stagger:.15})
+      .fromTo('#heroThread', {strokeDashoffset:100}, {strokeDashoffset:0, duration:1.1, ease:'power2.inOut'}, '-=.1')
+      .from('.stamp', {scale:1.3, duration:.4, ease:'power3.out'}, '-=.3');
+  }
+
+  /* the case: two platforms */
+  var CASES = [
+    {cards:[['раньше', 'the train <b>had left</b>', 'поезд ушёл'], ['позже', 'I <b>arrived</b>', 'я пришёл на пустую платформу']], en:'When I <em>arrived</em>, the train <em>had left</em>.', say:'When I arrived, the train had left.', ru:'Поезд ушёл до меня: пустая платформа, остывшие рельсы.'},
+    {cards:[['одновременно', 'I <b>arrived</b>', 'я пришёл'], ['одновременно', 'the train <b>left</b>', 'поезд тронулся у меня на глазах']], en:'When I <em>arrived</em>, the train <em>left</em>.', say:'When I arrived, the train left.', ru:'Поезд тронулся в момент моего прихода. Обидно, но я его застал.'}
+  ];
+  var cards = $('#cbCards'), th = $('#caseThread');
+  function show(i){
+    var c = CASES[i];
+    $$('.ctab').forEach(function(b){ var on = +b.dataset.c === i; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    cards.innerHTML = c.cards.map(function(x){ return '<div class="cbc"><i class="pin"></i><span class="nk">' + x[0] + '</span><p lang="en">' + x[1] + '</p><small>' + x[2] + '</small></div>'; }).join('');
+    $('#caseEn').innerHTML = c.en; $('#caseRu').textContent = c.ru; $('#caseSay').dataset.say = c.say;
+    $('.cb-line').style.visibility = i === 0 ? 'visible' : 'hidden';
+    th.style.visibility = i === 0 ? 'visible' : 'hidden';
+    if(G && !reduce){
+      G.from($$('.cbc', cards), {y:-20, scale:.9, duration:.5, ease:'power3.out', stagger:.12});
+      if(i === 0) G.fromTo(th, {strokeDashoffset:100}, {strokeDashoffset:0, duration:.9, ease:'power2.inOut', delay:.35});
+    }
+  }
+  $$('.ctab').forEach(function(b){ b.addEventListener('click', function(){ show(+b.dataset.c); }); });
+  var seen = false;
+  show(0);
+  if(G && !reduce){ G.set(th, {strokeDashoffset:100}); k.whenVisible($('#case'), function(){ if(seen) return; seen = true; show(0); }, null, .3); }
+};
+
+function guideInit(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var G = window.gsap && window.ScrollTrigger ? window.gsap : null;
+  if(G){
+    try{ G.registerPlugin(ScrollTrigger); window.SplitText && G.registerPlugin(SplitText); window.MotionPathPlugin && G.registerPlugin(MotionPathPlugin); }catch(e){ G = null; }
+  }
+  if(G){ document.documentElement.classList.add('gs'); ScrollTrigger.config({ignoreMobileResize:true}); }
+  var MP = G && window.MotionPathPlugin, ST = G && window.SplitText;
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+
+  /* speech */
+  var tts = 'speechSynthesis' in window;
+  if(!tts) document.documentElement.classList.add('no-tts');
+  var enVoice = null;
+  function pickVoice(){ try{ var v = speechSynthesis.getVoices(); enVoice = v.find(function(x){return /^en(-|_)GB/i.test(x.lang)}) || v.find(function(x){return /^en(-|_)US/i.test(x.lang)}) || v.find(function(x){return /^en/i.test(x.lang)}) || null; }catch(e){} }
+  if(tts){ pickVoice(); try{ speechSynthesis.onvoiceschanged = pickVoice; }catch(e){} }
+  function say(text, btn){
+    if(!tts || !text) return;
+    try{
+      speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = enVoice ? enVoice.lang : 'en-GB'; u.rate = .92; if(enVoice) u.voice = enVoice;
+      if(btn){ btn.classList.add('on'); u.onend = u.onerror = function(){ btn.classList.remove('on'); }; }
+      speechSynthesis.speak(u);
+    }catch(e){}
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-say]');
+    if(!b) return;
+    e.stopPropagation && b.classList.contains('say') && e.stopPropagation();
+    say(b.dataset.say, b.classList.contains('say') ? b : null);
+  }, true);
+
+  function whenVisible(el, on, off, th){
+    if(!el) return;
+    if(!('IntersectionObserver' in window)){ on(); return; }
+    new IntersectionObserver(function(es){ es.forEach(function(en){ en.isIntersecting ? on() : (off && off()); }); }, {threshold:th||.25}).observe(el);
+  }
+
+  /* flip letters */
+  function buildFlip(el){
+    var a = el.dataset.from, b = el.dataset.to, n = Math.max(a.length, b.length), html = '';
+    for(var i=0;i<n;i++){
+      var x = a[i]||'', y = b[i]||'';
+      html += x===y ? '<span>'+x+'</span>' : '<span class="fl"><i class="fa">'+x+'</i><i class="fb">'+y+'</i></span>';
+    }
+    el.innerHTML = html;
+  }
+  $$('.flip[data-from]').forEach(buildFlip);
+  function loopFlip(host, flips, lbl, names){
+    var t = null;
+    function tick(){ flips.forEach(function(m){ m.classList.toggle('to'); }); if(lbl && names) lbl.textContent = flips[0].classList.contains('to') ? names[1] : names[0]; }
+    if(reduce){ flips.forEach(function(m){ m.classList.add('to'); }); if(lbl && names) lbl.textContent = names[1]; return; }
+    whenVisible(host, function(){ if(t) return; setTimeout(tick, 400); t = setInterval(tick, 2400); }, function(){ clearInterval(t); t=null; });
+  }
+  $$('[data-fliphost]').forEach(function(h){
+    var names = h.dataset.fliphost ? h.dataset.fliphost.split('|') : null;
+    loopFlip(h, $$('.flip', h), $('[data-lbl]', h), names);
+  });
+
+  /* reveal */
+  $$('.stg').forEach(function(g){ Array.prototype.forEach.call(g.children, function(c,i){ c.style.setProperty('--i', i); }); });
+  if(G && !reduce){
+    $$('.mega').forEach(function(h){
+      var targets = h;
+      if(ST){ try{ var sp = new SplitText(h, {type:'words', wordsClass:'wd'}); targets = sp.words; }catch(e){} }
+      G.from(targets, {yPercent:30, duration:.7, ease:'power3.out', stagger:.04, scrollTrigger:{trigger:h, start:'top 90%', once:true}});
+      $$('.hl', h).forEach(function(hl){
+        G.from(hl, {scale:1.08, duration:.8, ease:'power3.out', delay:.25, scrollTrigger:{trigger:h, start:'top 90%', once:true}});
+      });
+    });
+    G.set('.rv', {y:40});
+    ScrollTrigger.batch('.rv', {start:'top 95%', once:true, onEnter:function(b){ G.to(b, {y:0, duration:.9, ease:'power3.out', stagger:.08}); }});
+    $$('.stg').forEach(function(g){
+      G.from(g.children, {y:30, duration:.7, ease:'power3.out', stagger:.07, scrollTrigger:{trigger:g, start:'top 90%', once:true}});
+    });
+    ScrollTrigger.batch('.bx', {start:'top 92%', once:true, onEnter:function(b){ G.from(b, {y:50, duration:.8, ease:'power3.out', stagger:.07}); }});
+  } else if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }); }, {rootMargin:'0px 0px 8% 0px', threshold:.12});
+    $$('.rv,.stg').forEach(function(el){ io.observe(el); });
+  }
+
+  if(G && !reduce){
+    var pg = $('#prog'); if(pg) G.to(pg, {scaleX:1, ease:'none', scrollTrigger:{trigger:'main', start:'top top', end:'bottom bottom', scrub:.3}});
+    var rf = $('#rtFill'); if(rf) G.fromTo(rf, {scaleY:0}, {scaleY:1, ease:'none', scrollTrigger:{trigger:'#route', start:'top 75%', end:'bottom 40%', scrub:.5}});
+    if($('#route')) G.from('#route .stop .dot', {scale:.3, duration:.6, ease:'power3.out', stagger:.08, scrollTrigger:{trigger:'#route', start:'top 85%', once:true}});
+    $$('.track').forEach(function(tr){
+      var dir = tr.closest('.band.b2') ? 1 : -1;
+      var loop = G.fromTo(tr, {xPercent: dir<0 ? 0 : -50}, {xPercent: dir<0 ? -50 : 0, duration:28, ease:'none', repeat:-1});
+      var band = tr.parentNode;
+      ScrollTrigger.create({trigger:band, start:'top bottom', end:'bottom top', onUpdate:function(self){
+        var v = self.getVelocity();
+        G.to(loop, {timeScale: 1 + Math.min(Math.abs(v)/300, 5), duration:.2, overwrite:true});
+        G.to(loop, {timeScale:1, duration:1.2, delay:.25, overwrite:false});
+      }});
+    });
+  }
+
+  /* flow diagrams */
+  function flow(el){
+    var scen = JSON.parse(el.dataset.flow), nodes = $$('.fn', el), nos = $$('.fno', el), fq = $('.fq', el), fa = $('.fa', el), si = 0, timers = [], running = false;
+    nodes.forEach(function(n){ var r = $('.res', n); if(r){ r.dataset.def = r.textContent; r.dataset.cls = r.className; } });
+    function clear(){ timers.forEach(clearTimeout); timers = []; }
+    function reset(){
+      nodes.forEach(function(n){ n.classList.remove('chk','hit','miss'); var r = $('.res', n); if(r){ r.textContent = r.dataset.def; r.className = r.dataset.cls; } });
+      nos.forEach(function(n){ n.classList.remove('on'); });
+      fa.className = 'fa'; fa.textContent = '';
+    }
+    function run(){
+      reset(); var s = scen[si]; fq.textContent = s.t;
+      if(G) G.fromTo(fq, {y:-14, scale:.92}, {y:0, scale:1, duration:.5, ease:'power3.out'});
+      for(var i=0;i<=s.hit;i++){
+        (function(i){
+          timers.push(setTimeout(function(){
+            nodes[i].classList.add('chk');
+            if(i < s.hit){ timers.push(setTimeout(function(){ nodes[i].classList.add('miss'); nos[i] && nos[i].classList.add('on'); }, 350)); }
+            else {
+              nodes[i].classList.add('hit');
+              var r = $('.res', nodes[i]);
+              if(s.out && r){ r.textContent = s.out; }
+              fa.textContent = '→ ' + s.a; fa.classList.add('on');
+              if(G && r) G.fromTo(r, {scale:.6}, {scale:1.1, duration:.6, ease:'power3.out'});
+            }
+          }, 500 + i*750));
+        })(i);
+      }
+      timers.push(setTimeout(function(){ si = (si+1) % scen.length; if(running) run(); }, 500 + (s.hit+1)*750 + 2600));
+    }
+    (function(){ var s = scen[0]; fq.textContent = s.t; for(var i=0;i<s.hit;i++){ nodes[i].classList.add('miss'); nos[i] && nos[i].classList.add('on'); } nodes[s.hit].classList.add('hit'); if(s.out){ var r=$('.res', nodes[s.hit]); if(r) r.textContent = s.out; } fa.textContent = '→ ' + s.a; fa.classList.add('on'); })();
+    if(!reduce) whenVisible(el, function(){ if(running) return; running = true; run(); }, function(){ running = false; clear(); }, .2);
+  }
+  $$('.flow[data-flow]').forEach(flow);
+
+  /* quiz (data in window.QUIZ) */
+  var C = window.QUIZ || {items:[]}, Q = C.items;
+  var qz = $('#qz'), qi = 0, res = [];
+  function bar(){ return '<div class="qbar">' + Q.map(function(_,i){ return '<i class="' + (res[i]===true?'ok':res[i]===false?'bad':i===qi?'cur':'') + '"></i>'; }).join('') + '</div>'; }
+  function drawQ(){
+    var it = Q[qi];
+    qz.innerHTML = bar() + '<p class="qn">Вопрос ' + (qi+1) + ' из ' + Q.length + '</p>' +
+      '<p class="qq" lang="en">' + it.q.replace('___','<u id="blank">___</u>') + '</p>' +
+      '<div class="qo">' + it.o.map(function(o,i){ return '<button type="button" lang="en" data-i="'+i+'">'+o+'</button>'; }).join('') + '</div>' +
+      '<div class="qx" id="qx"><svg class="ic"><use href="#'+(C.hintIcon||'i-lightbulb')+'"/></svg><span>' + (C.hint||'Выбери вариант.') + '</span></div>';
+    $$('.qo button', qz).forEach(function(b){ b.onclick = function(){ answer(+b.dataset.i); }; });
+    if(G && !reduce) G.from($$('.qo button', qz), {y:16, scale:.94, duration:.5, ease:'power3.out', stagger:.06});
+  }
+  function burstConfetti(n){
+    if(!G || reduce) return;
+    var colors = C.colors || ['#888'];
+    for(var i=0;i<n;i++){
+      var c = document.createElement('i'); c.className = 'conf'; c.style.background = colors[i%colors.length]; qz.appendChild(c);
+      G.fromTo(c, {x:0, y:0, rotation:0}, {x:G.utils.random(-240,240), y:G.utils.random(-200,150), rotation:G.utils.random(-540,540), scale:0, duration:G.utils.random(1,1.8), ease:'power3.out', onComplete:(function(el){ return function(){ el.remove(); }; })(c)});
+    }
+  }
+  function answer(i){
+    var it = Q[qi], ok = i===it.c; res[qi] = ok;
+    $$('.qo button', qz).forEach(function(b){ b.disabled = true; var k=+b.dataset.i; if(k===it.c) b.classList.add('ok'); else if(k===i) b.classList.add('bad'); });
+    var chosen = $$('.qo button', qz)[i];
+    if(G && !reduce){ ok ? G.fromTo(chosen, {scale:.88}, {scale:1, duration:.6, ease:'power3.out'}) : G.fromTo(chosen, {x:-8}, {x:0, duration:.5, ease:'power3.out'}); }
+    $('#blank').textContent = it.o[it.c];
+    var qx = $('#qx'); qx.classList.toggle('bad', !ok);
+    qx.innerHTML = '<svg class="ic"><use href="#i-' + (ok?'circle-check':'circle-x') + '"/></svg><span>' + (ok ? '<b>Верно.</b> ' : '<b>Мимо.</b> ') + it.x + '</span>';
+    if(ok) burstConfetti(10);
+    say(it.q.replace('___', it.o[it.c]));
+    $('.qbar', qz).outerHTML = bar();
+    var nb = document.createElement('button'); nb.className = 'btn qnext'; nb.type='button';
+    nb.innerHTML = qi < Q.length-1 ? 'Дальше <svg class="ic"><use href="#i-arrow-right"/></svg>' : 'Результат <svg class="ic"><use href="#i-trophy"/></svg>';
+    nb.onclick = function(){ qi++; qi < Q.length ? drawQ() : done(); };
+    qz.appendChild(nb); nb.focus({preventScroll:true});
+  }
+  function done(){
+    var s = res.filter(Boolean).length, n = Q.length;
+    var msg = s===n ? C.msgs[0] : s>=n-2 ? C.msgs[1] : C.msgs[2];
+    var link = '<a class="btn ghost" href="#cheat">Шпаргалка <svg class="ic"><use href="#i-arrow-right"/></svg></a>';
+    qz.innerHTML = bar() + '<div class="qres"><div class="score">'+s+'/'+n+' <svg class="ic"><use href="#i-trophy"/></svg></div><p class="qq" style="margin-top:6px">'+msg+'</p>' +
+      '<div class="cta-row"><button type="button" class="btn" id="again"><svg class="ic"><use href="#i-rotate-ccw"/></svg> Ещё раз</button>' + link + '</div></div>';
+    $('#again').onclick = function(){ qi = 0; res = []; drawQ(); };
+    if(G && !reduce){ G.from('.qres .score', {scale:.4, duration:1, ease:'power3.out'}); burstConfetti(s*6); }
+  }
+  if(qz && Q.length) drawQ();
+
+  /* exercises (data in window.EXS): [{t, h, ru, items:[[q, a], ...], x}] */
+  var EX = window.EXS || [], exw = $('#exs');
+  function plain(s){ var d = document.createElement('div'); d.innerHTML = s; return d.textContent; }
+  if(exw && EX.length){
+    exw.innerHTML = EX.map(function(e){
+      return '<article class="xc"><h3>' + e.t + '</h3>' + (e.h ? '<p class="xh">' + e.h + '</p>' : '') +
+        e.items.map(function(it, i){
+          var sayTxt = plain(it[1]).replace(/\s+/g, ' ').trim();
+          return '<div class="xi"><span class="xn">' + (i+1) + '</span><p class="xq"' + (e.ru ? '' : ' lang="en"') + '>' + it[0] + '</p>' +
+            '<button type="button" class="xb"><svg class="ic"><use href="#i-eye"/></svg>Ответ</button>' +
+            '<p class="xa"><span lang="en">' + it[1] + '</span>' + (e.nosay ? '' : '<button type="button" class="say" data-say="' + sayTxt.replace(/"/g, '&quot;') + '" aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button>') + '</p></div>';
+        }).join('') +
+        '<div class="xfoot"><button type="button" class="btn ghost xall"><svg class="ic"><use href="#i-list-checks"/></svg>Все ответы</button></div>' +
+        (e.x ? '<details class="xe"><summary><svg class="ic"><use href="#i-message-circle"/></svg>Разбор</summary>' + e.x + '</details>' : '') +
+        '</article>';
+    }).join('');
+    $$('.xi .xb', exw).forEach(function(b){ b.onclick = function(){ b.parentNode.classList.add('open'); }; });
+    $$('.xall', exw).forEach(function(b){ b.onclick = function(){ $$('.xi', b.closest('.xc')).forEach(function(x){ x.classList.add('open'); }); }; });
+    if(G && !reduce) G.from($$('.xc', exw), {y:30, duration:.7, ease:'power3.out', stagger:.08, scrollTrigger:{trigger:exw, start:'top 88%', once:true}});
+  }
+
+  /* site-specific */
+  if(typeof window.siteInit === 'function'){
+    try{ window.siteInit({G:G, reduce:reduce, $:$, $$:$$, say:say, whenVisible:whenVisible, MP:MP}); }catch(e){ console.warn(e); }
+  }
+
+  if(G){ window.addEventListener('load', function(){ ScrollTrigger.refresh(); }); if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ ScrollTrigger.refresh(); }); }
+}
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', guideInit); else guideInit();
+
+</script>
+
+</body>
+</html>
