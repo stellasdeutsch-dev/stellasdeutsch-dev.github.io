@@ -1,0 +1,1071 @@
+<!doctype html>
+<html lang="ru" class="gs" style="scroll-behavior: smooth;"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Гайд C1: расширенные причастия I и II как определение. Бургер из артикля, деталей, причастия и существительного, гриль Partizip II, конструктор, упражнение и тест.">
+<meta property="og:title" content="Расширенные причастия: начинка между артиклем и словом">
+<meta property="og:description" content="Гайд C1: расширенные причастия I и II как определение. Бургер из артикля, деталей, причастия и существительного, гриль Partizip II, конструктор, упражнение и тест.">
+<meta name="theme-color" content="#E4E4E1">
+<link rel="icon" href="../media/logo.webp">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
+<title>Расширенные причастия: начинка между артиклем и словом</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;family=Onest:wght@400;500;600;700&amp;display=swap">
+<link rel="preload" href="../assets/fonts/rubik-cyrillic.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="../assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="../assets/fonts/bagelfatone-latin.woff2" as="font" type="font/woff2" crossorigin="">
+<style>@font-face{font-family:'Bagel Fat One';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/bagelfatone-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300 700;font-display:swap;src:url(../assets/fonts/onest-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300 700;font-display:swap;src:url(../assets/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:800 900;font-display:swap;src:url(../assets/fonts/rubik-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:800 900;font-display:swap;src:url(../assets/fonts/rubik-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
+<script defer="" src="../assets/gsap-bundle.min.js"></script>
+
+<style>:root{--t-hero:clamp(34px,6.2vw,72px);--t-h2:clamp(27px,3.8vw,46px);--t-h3:clamp(19px,1.7vw,23px);--t-lede:clamp(18px,1.5vw,21px);--t-body:17px;--t-small:15px;--t-label:13px}
+
+:root{
+  color-scheme: light;
+  --cream:#FCEBD0; --bun:#F6D7A7; --bun-2:#EFC68A; --crust:#C8853F;
+  --ink:#2B1D14; --ink-2:#4A3426; --mute:#634837; --tomt:#85101F; --line:rgba(43,29,20,.16);
+  --or:#F28C28; --tom:#D7263D; --dark:#2B1D14;
+  --f-display:"Dela Gothic One","Arial Black",system-ui,sans-serif;
+  --f-bubble:"Dela Gothic One","Arial Black",system-ui,sans-serif;
+  --f-body:"Onest","Helvetica Neue",Arial,system-ui,sans-serif;
+  --r:22px; --gut:18px;
+  --violet:#D7263D; --pink:#2B1D14; --sun:#F28C28; --gold:#F6D7A7; --noon:#FCEBD0;
+  --deep:#8C3B1E; --glass:#EFC68A; --lime:#F6D7A7; --burst:#F28C28;
+  --ad-bg:#2B1D14; --ad-ink:#FCEBD0; --ad-mute:#D9BFA0; --ad-line:rgba(252,235,208,.18);
+  --ad-acc:#F28C28; --ad-warn:#D7263D; --ad-card:#3A281C; --ad-h1:#7A4A22; --ad-h2:#C06B22;
+  --ad-pa:#FCEBD0; --ad-pa-ink:#2B1D14; --ad-pb:#D7263D; --ad-pc:#F28C28; --ad-pc-ink:#2B1D14; --ad-r:22px; --ad-dk-ink:#2B1D14;
+}
+@media (min-width:760px){:root{--gut:36px}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 var(--t-body)/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+main{overflow-x:clip;position:relative}
+img,video{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+p,li,dd,h1,h2,h3,h4{hyphens:auto;overflow-wrap:break-word}
+[lang="de"],[lang="de"] *{hyphens:manual}
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.14em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+section.dk :focus-visible,.menu :focus-visible,.grill :focus-visible{outline-color:var(--bun)}
+.menu a:focus-visible{outline-offset:-3px;border-radius:12px}
+.wrap{max-width:1240px;margin-inline:auto;padding-left:18px;padding-right:18px}
+@media (min-width:760px){.wrap{padding-left:36px;padding-right:36px}}
+section{padding-top:64px;padding-bottom:64px;position:relative}
+section.dk{background:var(--dark);color:var(--cream)}
+section.dk,.menu,.grill,.pline.after,.bx.dk{--tomt:#FF8A7A}
+section.dk .lede{color:#D9BFA0}
+section.dk .lede b{color:var(--cream)}
+.burst{width:.8em;height:.8em;fill:currentColor;flex:none}
+
+.mega{font:400 var(--t-h2)/1.18 var(--f-display);letter-spacing:-.01em;margin:0 0 18px;max-width:20ch;hyphens:manual}
+.mega.s{font-size:var(--t-h2)}
+.mega .wd{display:inline-block}
+.hl{display:inline;color:var(--tomt)}
+section.dk .hl{color:var(--or)}
+.hl.lime,.hl.pink{color:var(--or)}
+.lede{font:400 var(--t-lede)/1.48 var(--f-body);color:var(--ink-2);max-width:60ch;margin:0 0 10px}
+.lede b{font-weight:700}
+.cap{font-size:var(--t-small);color:var(--mute);margin-top:12px}
+section.dk .cap{color:#C9AE8E}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;background:var(--tom);color:#fff;border:0;border-radius:999px;font:700 var(--t-body)/1 var(--f-body);text-align:center;transition:background .2s,color .2s,translate .2s,rotate .2s}
+.btn:hover{background:var(--ink);translate:0 -2px;rotate:-1.5deg}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--cream)}
+.btn.lime{background:var(--or);color:var(--ink)}
+.btn.lime:hover{background:var(--cream);color:var(--ink)}
+.btn.big{min-height:62px;padding:0 32px;font-size:var(--t-h3)}
+.btn .ic{width:18px;height:18px}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:0 14px;border-radius:999px;border:2px solid currentColor;font:700 var(--t-label)/1 var(--f-body);white-space:nowrap;transition:background .2s,color .2s}
+.pill.solid{background:var(--tom);color:#fff;border-color:var(--tom)}
+.pill.lime{background:var(--or);color:var(--ink);border-color:var(--or)}
+a.pill:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.say{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;border:0;background:var(--ink);color:var(--cream);flex:none;vertical-align:middle;transition:background .2s,scale .2s}
+.say:hover,.say.on{background:var(--tom);scale:1.08}
+.say svg{width:14px;height:14px}
+.no-tts .say{display:none}
+
+.rv.in{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(26px)}}
+.stg.in>*{animation:pop .6s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i,0)*70ms)}
+@keyframes pop{from{transform:translateY(-22px)}}
+
+.topbar{position:sticky;top:0;z-index:30;background:rgba(252,235,208,.97);border-bottom:2px solid var(--ink)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:12px;font:400 var(--t-h3)/1.2 var(--f-display);transition:color .2s}
+.brand:hover{color:var(--tomt)}
+.brand img{width:30px;height:30px;border-radius:50%}
+.prog{position:absolute;left:0;right:0;bottom:-2px;height:4px;background:var(--or);transform-origin:0 50%;transform:scaleX(0)}
+html:not(.gs) .prog{display:none}
+
+/* hero */
+.hero{padding-top:40px}
+.hero h1{font:400 var(--t-hero)/1.18 var(--f-display);margin:0 0 20px;max-width:16ch;hyphens:manual}
+.hero h1 span{color:var(--tomt)}
+.hero-grid{display:grid;gap:30px}
+@media (min-width:980px){.hero-grid{grid-template-columns:1.05fr .95fr;align-items:start;gap:56px}}
+.meta{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:22px}
+@media (min-width:640px){.meta{grid-template-columns:repeat(4,1fr)}}
+.meta div{background:var(--bun);border-radius:16px;padding:12px 14px}
+.meta small{display:flex;align-items:center;gap:7px;font:600 var(--t-label)/1 var(--f-body);color:var(--mute)}
+.meta b{display:block;margin-top:8px;font:400 var(--t-h3)/1.15 var(--f-display)}
+
+/* burger stack */
+.stack{display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0}
+.ly{width:100%;max-width:440px;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;padding:12px 16px;min-height:52px;font:600 var(--t-h3)/1.2 var(--f-body);transition:translate .2s}
+.ly small{font:600 var(--t-label)/1 var(--f-body);opacity:.75}
+.ly.top{background:var(--crust);color:var(--ink);border-radius:120px 120px 18px 18px;min-height:76px;font:400 var(--t-h3)/1.2 var(--f-display);position:relative}
+.ly.top::after{content:"";position:absolute;top:14px;left:50%;width:9px;height:5px;border-radius:50%;background:var(--cream);opacity:.8;box-shadow:-70px 8px 0 var(--cream),-36px 0 0 var(--cream),34px 4px 0 var(--cream),68px 10px 0 var(--cream),-100px 18px 0 var(--cream),98px 20px 0 var(--cream)}
+.ly.det{border-radius:14px;width:94%}
+.ly.d1{background:var(--tom);color:#fff}
+.ly.d2{background:var(--or);color:var(--ink)}
+.ly.d3{background:#7E9B3C;color:#fff}
+.ly.pat{background:var(--dark);color:var(--bun);border-radius:30px;width:98%;min-height:62px;font:400 var(--t-h3)/1.2 var(--f-display)}
+.ly.bot{background:var(--crust);color:var(--ink);border-radius:18px 18px 46px 46px;min-height:62px;font:400 var(--t-h3)/1.2 var(--f-display)}
+.ly:hover{translate:4px 0}
+.stack-cap{text-align:center;font:600 var(--t-small)/1.4 var(--f-body);color:var(--mute);margin-top:10px}
+.stack-cap b{color:var(--ink)}
+
+/* story */
+.tales{display:grid;gap:14px;margin-top:30px}
+@media (min-width:900px){.tales{grid-template-columns:repeat(3,1fr);gap:18px}}
+.tale{background:var(--bun);border-radius:var(--r);padding:22px 20px 24px;transition:rotate .25s,translate .25s}
+.tale:nth-child(2){background:var(--or);color:#140C07}
+.tale:nth-child(3){background:var(--cream);box-shadow:inset 0 0 0 2px var(--ink)}
+.tale:hover{rotate:-1deg;translate:0 -4px}
+.tale .n{display:flex;align-items:center;justify-content:space-between;font:400 var(--t-h3)/1.2 var(--f-display);margin-bottom:14px}
+.tale .n .ic{width:28px;height:28px}
+.tale p{margin:0 0 10px}
+.tale p:last-child{margin:0}
+.tale .punch{font:700 var(--t-h3)/1.35 var(--f-body);color:var(--tomt)}
+
+/* route = menu board */
+.menu{margin-top:30px;background:var(--dark);color:var(--cream);border-radius:var(--r);padding:10px 16px}
+.menu a{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:14px 4px;border-bottom:1px dashed rgba(252,235,208,.28);transition:color .2s,padding .2s}
+.menu a:last-child{border-bottom:0}
+.menu a:hover{color:var(--or);padding-left:12px}
+.menu .ic{width:22px;height:22px;color:var(--or)}
+.menu b{font:400 var(--t-h3)/1.2 var(--f-display)}
+.menu span{display:block;font:500 var(--t-label)/1.3 var(--f-body);opacity:.7;margin-top:3px}
+.menu em{font-style:normal;font:700 var(--t-small)/1 var(--f-body);color:var(--or);white-space:nowrap}
+
+/* idea */
+.press{display:grid;gap:12px;margin-top:28px}
+.pline{color:var(--ink);background:var(--bun);border-radius:var(--r);padding:18px 18px;font:500 var(--t-h3)/1.4 var(--f-body)}
+.pline.after{background:var(--dark);color:var(--cream)}
+.pline small{display:flex;align-items:center;gap:8px;font:700 var(--t-label)/1 var(--f-body);color:var(--mute);margin-bottom:10px}
+.pline.after small{color:var(--or)}
+.pline mark{background:var(--tom);color:#fff;padding:0 .2em;border-radius:8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.pline.after mark{background:var(--or);color:var(--ink)}
+.parr{display:flex;align-items:center;justify-content:center;gap:10px;font:700 var(--t-small)/1 var(--f-body);color:var(--tomt)}
+.parr .ic{width:26px;height:26px;animation:squash 1.8s ease-in-out infinite}
+@keyframes squash{50%{transform:scaleY(.6) translateY(6px)}}
+.defs{display:grid;gap:12px;margin-top:26px}
+@media (min-width:900px){.defs{grid-template-columns:1fr 1fr}}
+.def{border-radius:var(--r);padding:20px 18px;box-shadow:inset 0 0 0 2px var(--ink);transition:background .25s}
+.def:hover{background:var(--bun)}
+section.dk .def{box-shadow:inset 0 0 0 2px rgba(252,235,208,.5)}
+section.dk .def:hover{background:#3A281C}
+section.dk .def h3 .ic,section.dk .def .f i{color:var(--or)}
+.def h3{margin:0 0 8px;font:400 var(--t-h3)/1.25 var(--f-display);display:flex;gap:10px;align-items:center}
+.def h3 .ic{color:var(--tomt)}
+.def p{margin:0}
+.def .f{font:700 var(--t-h3)/1.4 var(--f-body);margin-top:10px}
+.def .f i{font-style:normal;color:var(--tomt)}
+.aph{margin-top:30px;font:700 var(--t-h3)/1.4 var(--f-body);max-width:40ch;hyphens:manual}
+
+/* grow lanes */
+.grow{display:grid;gap:10px;margin-top:26px}
+.gl{display:grid;gap:8px;background:var(--bun);border-radius:var(--r);padding:16px 18px;transition:background .25s}
+.gl:hover{background:var(--bun-2)}
+section.dk .gl{background:#3A281C}
+section.dk .gl:hover{background:#4A3426}
+@media (min-width:900px){.gl{grid-template-columns:1.3fr 1fr;align-items:center}}
+.gl .ph{font:500 var(--t-h3)/1.3 var(--f-body);display:flex;flex-wrap:wrap;align-items:center;gap:.28em;margin:0}
+.gl .ph b{font-weight:700;color:var(--tomt)}
+section.dk .gl .ph b{color:var(--or)}
+.ins{display:inline-block;background:var(--or);color:var(--ink);border-radius:10px;padding:0 .3em;font-weight:700;transform-origin:50% 50%}
+.gl p.ru{margin:0;font-size:var(--t-small);opacity:.8}
+.qs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.qs span{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:var(--or);color:var(--ink);font:700 var(--t-small)/1 var(--f-body)}
+
+/* grill: Partizip II maker */
+.rules{display:grid;grid-template-columns:1fr;gap:10px;margin-top:26px}
+@media (min-width:760px){.rules{grid-template-columns:repeat(3,1fr)}}
+.rule{border-radius:var(--r);padding:18px;background:var(--bun);color:var(--ink);transition:translate .25s}
+.rule:hover{translate:0 -3px}
+.rule:nth-child(2){background:var(--or)}
+.rule:nth-child(3){background:var(--tom);color:#fff}
+.rule h3{margin:0 0 6px;font:400 var(--t-h3)/1.2 var(--f-display)}
+.rule p{margin:0;font-size:var(--t-small)}
+.rule .f{font:700 var(--t-h3)/1.3 var(--f-body);margin-top:8px}
+.grill{margin-top:16px;background:var(--dark);color:var(--cream);border-radius:var(--r);padding:20px 18px}
+.grill h3{margin:0 0 12px;font:400 var(--t-h3)/1.2 var(--f-display);display:flex;gap:10px;align-items:center}
+.grill h3 .ic{color:var(--or)}
+.vchips{display:flex;flex-wrap:wrap;gap:6px}
+.vchips button{min-height:42px;padding:0 15px;border-radius:999px;border:2px solid rgba(252,235,208,.35);background:transparent;color:var(--cream);font:600 var(--t-small)/1 var(--f-body);display:inline-flex;align-items:center;justify-content:center;transition:background .2s,color .2s,border-color .2s}
+.vchips button:hover{border-color:var(--or)}
+.vchips button[aria-pressed="true"]{background:var(--or);color:var(--ink);border-color:var(--or)}
+.gout{margin-top:16px;display:grid;gap:6px}
+.gout .big{font:400 clamp(30px,8.4vw,52px)/1.1 var(--f-display);margin:0}
+.gout .big i{font-style:normal;color:var(--or)}
+.gout .big s{text-decoration:none;color:var(--tomt)}
+.gout p{margin:0;color:#D9BFA0}
+
+/* examples */
+.exl{margin-top:26px;display:grid;gap:8px}
+.exl .row{display:grid;grid-template-columns:auto 1fr auto;gap:6px 12px;align-items:center;padding:14px 16px;border-radius:18px;background:var(--bun);transition:background .2s}
+.exl .row:hover{background:var(--bun-2)}
+section.dk .exl .row{background:#3A281C}
+section.dk .exl .row:hover{background:#4A3426}
+.exl .row p{margin:0}
+.exl .tag{font:700 var(--t-label)/1 var(--f-body);padding:7px 9px;border-radius:999px;background:var(--tom);color:#fff;white-space:nowrap}
+.exl .tag.p2{background:var(--ink);color:var(--bun)}
+section.dk .exl .tag.p2{background:var(--bun);color:var(--ink)}
+.exl .de-l{font:500 var(--t-h3)/1.35 var(--f-body)}
+.exl .de-l b{font-weight:700;color:var(--tomt)}
+section.dk .exl .de-l b{color:var(--or)}
+.exl .ru{grid-column:1/-1;font-size:var(--t-small);color:var(--ink-2)}
+
+/* builder */
+.lab{display:grid;gap:22px;margin-top:28px}
+@media (min-width:980px){.lab{grid-template-columns:1fr 1fr;align-items:start;gap:40px}}
+.ctl .lbl{margin:18px 0 10px;font:700 var(--t-label)/1 var(--f-body);color:var(--mute)}
+.ctl .lbl:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{min-height:44px;padding:0 15px;border-radius:999px;border:2px solid var(--ink);background:transparent;font:600 var(--t-small)/1.1 var(--f-body);display:inline-flex;align-items:center;justify-content:center;gap:8px;text-align:center;transition:background .2s,color .2s}
+.chips button:hover{background:var(--bun)}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.chips button .ic{width:16px;height:16px}
+.order{background:var(--bun);border-radius:var(--r);padding:16px}
+.order .stack{min-height:300px;justify-content:flex-end}
+.receipt{margin-top:12px;background:#fff;border-radius:14px;padding:14px 16px;font-size:var(--t-small)}
+.receipt p{margin:0 0 8px}
+.receipt .lb{font:700 var(--t-label)/1 var(--f-body);color:var(--mute);display:flex;align-items:center;gap:6px;margin-bottom:6px}
+.receipt .de{font:500 var(--t-h3)/1.35 var(--f-body)}
+.receipt .de b{color:var(--tomt)}
+.receipt .row2{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding-top:10px;border-top:1px dashed var(--line);margin-top:10px}
+
+/* recipe steps */
+.recipe{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:26px}
+@media (min-width:900px){.recipe{grid-template-columns:repeat(4,1fr)}}
+.rs{background:#3A281C;border-radius:var(--r);padding:16px;transition:background .25s}
+.rs:hover{background:#4A3426}
+.rs .k{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--or);color:var(--ink);font:700 var(--t-body)/1 var(--f-body)}
+.rs b{display:block;margin-top:12px;font:700 var(--t-body)/1.25 var(--f-body)}
+.rs p{margin:6px 0 0;font-size:var(--t-small);color:#D9BFA0}
+
+/* exercises */
+.exs{display:grid;gap:10px;margin-top:28px}
+@media (min-width:900px){.exs{grid-template-columns:1fr 1fr}}
+.ex{background:var(--bun);border-radius:var(--r);padding:16px 18px;box-shadow:inset 0 0 0 2px transparent;transition:box-shadow .25s}
+.ex:hover,.ex.open{box-shadow:inset 0 0 0 2px var(--ink)}
+.exq{margin:0;font:500 var(--t-h3)/1.45 var(--f-body);display:flex;gap:12px}
+.exq .n{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--tom);color:#fff;font:700 var(--t-small)/1 var(--f-body)}
+.exq b{font-weight:700;color:var(--tomt)}
+.exb{margin-top:12px;min-height:54px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:transparent;display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 var(--t-small)/1 var(--f-body);transition:background .2s,color .2s}
+.exb:hover{background:var(--ink);color:var(--cream)}
+.exa{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.exa p{margin:0 0 6px;font-size:var(--t-body)}
+.exa p[lang="de"]{font:500 var(--t-h3)/1.4 var(--f-body);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.exa p[lang="de"] b{background:var(--or);border-radius:8px;padding:0 .2em;font-weight:700}
+
+/* quiz */
+.quiz{margin-top:28px;background:var(--bun);border-radius:var(--r);padding:18px;position:relative;overflow:hidden}
+.qbar{display:flex;gap:5px;margin-bottom:18px}
+.qbar i{flex:1;height:8px;border-radius:4px;background:var(--cream)}
+.qbar i.cur{background:var(--ink)}
+.qbar i.ok{background:var(--or)}
+.qbar i.bad{background:var(--tom)}
+.qn{margin:0;font:700 var(--t-label)/1 var(--f-body);color:var(--mute)}
+.qq{margin:10px 0 0;font:500 var(--t-h3)/1.3 var(--f-body)}
+.qq u{text-decoration:none;background:var(--cream);border-radius:8px;color:var(--tomt);padding:0 .2em;font-weight:700}
+.qh{margin:6px 0 0;color:var(--mute);font-size:var(--t-small)}
+.qo{display:grid;gap:8px;margin-top:20px}
+@media (min-width:640px){.qo{grid-template-columns:repeat(3,1fr)}}
+.qo button{min-height:54px;border-radius:999px;border:2px solid var(--ink);background:transparent;font:700 var(--t-h3)/1.2 var(--f-body);display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.qo button:hover:not(:disabled){background:#fff}
+.qo button.ok{background:var(--or);border-color:var(--or)}
+.qo button.bad{background:var(--tom);color:#fff;border-color:var(--tom);text-decoration:line-through}
+.qo button:disabled{cursor:default}
+.qx{display:flex;gap:12px;align-items:flex-start;margin-top:18px;background:var(--cream);border-radius:16px;padding:14px 16px;font-size:var(--t-body)}
+.qx .ic{width:22px;height:22px;color:var(--or);margin-top:1px}
+.qx.bad .ic{color:var(--tomt)}
+.qnext{margin-top:16px}
+.score{font:400 clamp(56px,16vw,96px)/1 var(--f-display);display:flex;gap:14px;align-items:center;color:var(--tomt)}
+.score .ic{font-size:.5em;color:var(--ink)}
+.conf{position:absolute;left:50%;top:40%;width:12px;height:6px;border-radius:3px;pointer-events:none}
+
+/* cheat */
+.cheat{display:grid;gap:12px;margin-top:28px}
+@media (min-width:760px){.cheat{grid-template-columns:1fr 1fr}}
+.ch{background:var(--bun);border-radius:var(--r);padding:20px 18px;transition:background .25s,rotate .25s}
+.ch:hover{background:var(--or);rotate:-.6deg}
+.ch h3{margin:0 0 10px;font:400 var(--t-h3)/1.2 var(--f-display);display:flex;gap:10px;align-items:center}
+.ch h3 .ic{color:var(--tomt)}
+.ch p{margin:0 0 6px;font-size:var(--t-body)}
+.ch .k{font:700 var(--t-body)/1.45 var(--f-body)}
+
+/* band */
+.band-wrap{position:relative;overflow:hidden;padding-block:26px}
+.band{background:var(--tom);color:#fff;padding-block:14px;transform:rotate(-2deg);width:110%;margin-left:-5%}
+.track{display:flex;width:max-content;animation:slide 30s linear infinite}
+.gs .track{animation:none}
+.track span{display:flex;align-items:center;gap:22px;padding-right:22px;font:400 var(--t-h3)/1.2 var(--f-display);white-space:nowrap}
+.track .bub{font-style:normal;color:#fff}
+.track .burst{width:.7em;height:.7em;color:var(--or)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.outro{background:var(--or);color:var(--ink)}
+.outro .mega{color:var(--ink)}
+.outro .hl{color:var(--ink);background:var(--cream);padding:0 .15em;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.outro .lede{color:#140C07}
+.outro .btn{background:var(--tom);color:#fff}
+.outro .btn:hover{background:var(--ink);color:var(--cream)}
+.outro .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.outro .btn.ghost:hover{background:var(--ink);color:var(--cream)}
+footer{border-top:2px solid var(--ink);padding:28px 0 100px;font-size:var(--t-small);color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+
+.ladder{border-radius:var(--r)}
+.ladder,.bx{--ink:#2B1D14}
+.boxes{border-radius:var(--r);overflow:hidden}
+.bx .bst{color:var(--bun)}
+.bx.dk .bst{color:var(--tomt)}
+.plat .hl{color:var(--or)}
+.price.a .btn{background:var(--ink);color:var(--cream)}
+.price.a .btn:hover{background:var(--tom);color:#fff}
+.price.b .btn{background:var(--cream);color:var(--ink)}
+.price.b .btn:hover{background:var(--ink);color:var(--cream)}
+.price.c .btn{background:var(--ink);color:var(--cream)}
+.price.c .btn:hover{background:var(--tom);color:#fff}
+.price.c{outline-color:var(--cream)}
+.shot{border-radius:var(--r)}
+.dock .btn{background:var(--or);color:var(--ink)}
+.dock .btn:hover{background:var(--cream)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}
+}
+/*STEPPAD*/
+@media (min-width:760px){section{padding-top:96px;padding-bottom:96px}.hero{padding-top:64px}.quiz{padding:28px}}
+@media (min-width:1100px){section{padding-top:120px;padding-bottom:120px}.hero{padding-top:80px}.quiz{padding:32px}}
+/*WRAPDESK*/
+@media (min-width:1300px){.wrap{padding-left:0;padding-right:0;max-width:1168px}}
+
+/*TYPO*/
+p,li,dd,.fqq{max-width:60ch}
+.lede{font-size:var(--t-lede);line-height:1.48;max-width:48ch;font-weight:400}
+h1,h2,h3,.mega,.btn,.score{hyphens:manual;text-wrap:balance}
+.hl{box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:.02em .14em}
+@media (max-width:833px){p,li,dd{hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:8 4 4;text-wrap:pretty}}
+@media (min-width:834px){p,li,dd{hyphens:manual;-webkit-hyphens:manual}}
+[lang="de"],[lang="de"] *{hyphens:manual;-webkit-hyphens:manual}
+.score,.qn,.count,.qbar,.n,.k{font-variant-numeric:tabular-nums}
+
+h3:has(> .ic){display:block}
+h3 > .ic{vertical-align:text-top;margin-right:.45em}
+.sig .row .slot{vertical-align:text-top}
+/*DELA*/
+:root{--t-hero:clamp(34px,4.2vw,56px);--t-h2:clamp(27px,2.5vw,36px)}
+/*META2*/
+@media (min-width:980px){.meta{grid-template-columns:repeat(2,1fr)}}
+/*FOCUSIN*/
+.room:focus-visible,.step:focus-visible,.menu a:focus-visible{outline-offset:-4px}
+/*SIDEPAD*/
+@media (min-width:1300px){main > section{padding-left:24px;padding-right:24px}}
+/*BTNFOCUS*/
+html{scroll-padding-top:90px;scroll-padding-bottom:90px}
+.btn.big,.qo button,.exb{font-size:var(--t-body)}
+.menu a:focus-visible{background:#3A281C}
+</style>
+
+
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="b" viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="46" ry="30"></ellipse></symbol>
+  <symbol id="spk" viewBox="0 0 24 24"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"></path></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"></path><path d="M3 11v-1a4 4 0 0 1 4-4h14"></path><path d="m7 22-4-4 4-4"></path><path d="M21 13v1a4 4 0 0 1-4 4H3"></path></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></symbol>
+<symbol id="i-circle-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></symbol>
+<symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"></path><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"></path><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"></path><path d="M17.599 6.5a3 3 0 0 0 .399-1.375"></path><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"></path><path d="M3.477 10.896a4 4 0 0 1 .585-.396"></path><path d="M19.938 10.5a4 4 0 0 1 .585.396"></path><path d="M6 18a4 4 0 0 1-1.967-.516"></path><path d="M19.967 17.484A4 4 0 0 1 18 18"></path></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></symbol>
+<symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"></circle><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"></path><circle cx="18" cy="5" r="3"></circle></symbol>
+<symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2"></path><path d="M14 2v2"></path><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"></path><path d="M6 2v2"></path></symbol>
+<symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M12 20h.01"></path><path d="M8.5 16.429a5 5 0 0 1 7 0"></path><path d="M5 12.859a10 10 0 0 1 5.17-2.69"></path><path d="M19 12.859a10 10 0 0 0-2.007-1.523"></path><path d="M2 8.82a15 15 0 0 1 4.177-2.643"></path><path d="M22 8.82a15 15 0 0 0-11.288-3.764"></path><path d="m2 2 20 20"></path></symbol>
+<symbol id="i-audio-lines" viewBox="0 0 24 24"><path d="M2 10v3"></path><path d="M6 6v11"></path><path d="M10 3v18"></path><path d="M14 8v7"></path><path d="M18 5v13"></path><path d="M22 10v3"></path></symbol>
+<symbol id="i-chart-line" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="m19 9-5 5-4-4-3 3"></path></symbol>
+<symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></symbol>
+<symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></symbol>
+<symbol id="i-calendar-check" viewBox="0 0 24 24"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="m9 16 2 2 4-4"></path></symbol>
+<symbol id="i-clapperboard" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"></path><path d="m6.2 5.3 3.1 3.9"></path><path d="m12.4 3.4 3.1 4"></path><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"></path></symbol>
+<symbol id="i-stethoscope" viewBox="0 0 24 24"><path d="M11 2v2"></path><path d="M5 2v2"></path><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path><path d="M8 15a6 6 0 0 0 12 0v-3"></path><circle cx="20" cy="10" r="2"></circle></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></symbol>
+<symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></symbol>
+<symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"></circle><path d="M18.09 10.37A6 6 0 1 1 10.34 18"></path><path d="M7 6h1v4"></path><path d="m16.71 13.88.7.71-2.82 2.82"></path></symbol>
+<symbol id="i-sandwich" viewBox="0 0 24 24"><path d="m2.37 11.223 8.372-6.777a2 2 0 0 1 2.516 0l8.371 6.777"></path><path d="M21 15a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-5.25"></path><path d="M3 15a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h9"></path><path d="m6.67 15 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2"></path><rect width="20" height="4" x="2" y="11" rx="1"></rect></symbol>
+<symbol id="i-beef" viewBox="0 0 24 24"><circle cx="12.5" cy="8.5" r="2.5"></circle><path d="M12.5 2a6.5 6.5 0 0 0-6.22 4.6c-1.1 3.13-.78 3.9-3.18 6.08A3 3 0 0 0 5 18c4 0 8.4-1.8 11.4-4.3A6.5 6.5 0 0 0 12.5 2Z"></path><path d="m18.5 6 2.19 4.5a6.48 6.48 0 0 1 .31 2 6.49 6.49 0 0 1-2.6 5.2C15.4 20.2 11 22 7 22a3 3 0 0 1-2.68-1.66L2.4 16.5"></path></symbol>
+<symbol id="i-chef-hat" viewBox="0 0 24 24"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"></path><path d="M6 17h12"></path></symbol>
+<symbol id="i-cooking-pot" viewBox="0 0 24 24"><path d="M2 12h20"></path><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"></path><path d="m4 8 16-4"></path><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"></path></symbol>
+<symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></symbol>
+<symbol id="i-utensils-crossed" viewBox="0 0 24 24"><path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"></path><path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"></path><path d="m2.1 21.8 6.4-6.3"></path><path d="m19 5-7 7"></path></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></symbol>
+<symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="M12 5v14"></path></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"></path></symbol>
+<symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></symbol>
+<symbol id="i-list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"></path><path d="m3 7 2 2 4-4"></path><path d="M13 6h8"></path><path d="M13 12h8"></path><path d="M13 18h8"></path></symbol>
+<symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path><path d="M9 18h6"></path><path d="M10 22h4"></path></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></symbol>
+<symbol id="i-clock-3" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16.5 12"></polyline></symbol>
+<symbol id="i-user-round" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"></circle><path d="M20 21a8 8 0 0 0-16 0"></path></symbol>
+<symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"></circle><path d="M8.12 8.12 12 12"></path><path d="M20 4 8.12 15.88"></path><circle cx="6" cy="18" r="3"></circle><path d="M14.8 14.8 20 20"></path></symbol>
+<symbol id="i-package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path><path d="M12 22V12"></path><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7"></path><path d="m7.5 4.27 9 5.15"></path></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></symbol>
+<symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></symbol>
+<symbol id="i-hammer" viewBox="0 0 24 24"><path d="m15 12-8.373 8.373a1 1 0 1 1-3-3L12 9"></path><path d="m18 15 4-4"></path><path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172V7l-2.26-2.26a6 6 0 0 0-4.202-1.756L9 2.96l.92.82A6.18 6.18 0 0 1 12 8.4V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"></path></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></symbol>
+<symbol id="i-shrink" viewBox="0 0 24 24"><path d="m15 15 6 6m-6-6v4.8m0-4.8h4.8"></path><path d="M9 19.8V15m0 0H4.2M9 15l-6 6"></path><path d="M15 4.2V9m0 0h4.8M15 9l6-6"></path><path d="M9 4.2V9m0 0H4.2M9 9 3 3"></path></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8"></path><path d="M3 16.2V21m0 0h4.8M3 21l6-6"></path><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6"></path><path d="M3 7.8V3m0 0h4.8M3 3l6 6"></path></symbol>
+<symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"></path><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"></path><path d="M12 17.5v-11"></path></symbol>
+<symbol id="i-store" viewBox="0 0 24 24"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"></path><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"></path><path d="M2 7h20"></path><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"></path></symbol>
+<symbol id="i-cat" viewBox="0 0 24 24"><path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7 1.39-.58 4.72.23 6.5 2.23A9.04 9.04 0 0 1 12 5Z"></path><path d="M8 14v.5"></path><path d="M16 14v.5"></path><path d="M11.25 16.25h1.5L12 17l-.75-.75Z"></path></symbol>
+<symbol id="i-castle" viewBox="0 0 24 24"><path d="M22 20v-9H2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2Z"></path><path d="M18 11V4H6v7"></path><path d="M15 22v-4a3 3 0 0 0-3-3a3 3 0 0 0-3 3v4"></path><path d="M22 11V9"></path><path d="M2 11V9"></path><path d="M6 4V2"></path><path d="M18 4V2"></path><path d="M10 4V2"></path><path d="M14 4V2"></path></symbol>
+<symbol id="i-door-open" viewBox="0 0 24 24"><path d="M13 4h3a2 2 0 0 1 2 2v14"></path><path d="M2 20h3"></path><path d="M13 20h9"></path><path d="M10 12v.01"></path><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z"></path></symbol>
+<symbol id="i-newspaper" viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"></path><path d="M18 14h-8"></path><path d="M15 18h-5"></path><path d="M10 6h8v4h-8V6Z"></path></symbol>
+
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="../media/logo.webp" alt="" width="30" height="30"><b>stellas</b></a>
+    
+    <a class="pill" href="#quiz"><svg class="ic"><use href="#i-trophy"></use></svg> Тест</a>
+  </div>
+  <div class="prog" id="prog" style="translate: none; rotate: none; scale: none; transform: scale(0, 1);"></div>
+</header>
+
+<main id="top" lang="ru">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Расширенные причастия: <span>начинка между артиклем и&nbsp;словом</span></h1>
+      <p class="lede">Немецкий умеет втиснуть целое предложение перед существительным. Сверху артикль, снизу существительное, а&nbsp;между ними слоями: время, место, кто сделал, и&nbsp;котлета из&nbsp;причастия. Собираем бургер, потом тест.</p>
+      <div class="meta">
+        <div><small><svg class="ic"><use href="#i-layers"></use></svg>Раздел</small><b>Причастия</b></div>
+        <div><small><svg class="ic"><use href="#i-graduation-cap"></use></svg>Уровень</small><b>C1</b></div>
+        <div><small><svg class="ic"><use href="#i-timer"></use></svg>Время</small><b>9 минут</b></div>
+        <div><small><svg class="ic"><use href="#i-trophy"></use></svg>Тест</small><b>6 вопросов</b></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="#story">Сделать заказ <svg class="ic"><use href="#i-utensils"></use></svg></a>
+        
+        <a class="btn ghost" href="#route"><svg class="ic"><use href="#i-receipt"></use></svg> Меню</a>
+      </div>
+    </div>
+    <div>
+      <div class="stack" id="heroStack" lang="de" aria-label="Бургер: der von seinem Chef geschätzte Mitarbeiter">
+        <div class="ly top" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">der</div>
+        <div class="ly det d1" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">seit Jahren</div>
+        <div class="ly det d2" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">von seinem Chef</div>
+        <div class="ly pat" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">geschätzte</div>
+        <div class="ly bot" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">Mitarbeiter</div>
+      </div>
+      <p class="stack-cap">Сотрудник, которого шеф ценит уже много лет. <b>Одной строкой.</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section id="story">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Мехмет, который сокращал мои заказы"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 89.2109px 21.2344px; transform: translate(0px, 0px);">Мехмет,</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 92.4531px 21.2344px; transform: translate(0px, 0px);">который</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 105.195px 21.2344px; transform: translate(0px, 0px);">сокращал</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 41.2812px 21.2344px; transform: translate(0px, 0px);">мои</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 79.2578px 21.2344px; transform: translate(0px, 0px);">заказы</div></span></h2>
+    <div class="tales stg">
+      <article class="tale" style="--i: 0; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+        <div class="n">01 <svg class="ic"><use href="#i-store"></use></svg></div>
+        <p>У меня был любимый дёнер в Клагенфурте, у вокзала. Дёнер держал Мехмет.</p>
+        <p>Мехмет говорил по-немецки быстрее, чем резал мясо. А мясо он резал очень быстро.</p>
+      </article>
+      <article class="tale" style="--i: 1; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+        <div class="n">02 <svg class="ic"><use href="#i-chef-hat"></use></svg></div>
+        <p>Я заказывал как в учебнике. Говорю, <span lang="de">einen Döner, der mit Käse überbacken ist</span>. Он говорит, <span lang="de">also einen mit Käse überbackenen Döner</span>.</p>
+        <p>Я говорю, ja. Он говорит, siehst du. Kürzer. И кладёт лук, который я не просил.</p>
+      </article>
+      <article class="tale" style="--i: 2; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+        <div class="n">03 <svg class="ic"><use href="#i-coffee"></use></svg></div>
+        <p>Так каждую пятницу. Я длинно, он коротко. Через месяц я сам сказал <span lang="de">einen mit Käse überbackenen Döner</span>.</p>
+        <p>Мехмет молча поставил передо мной айран. Бесплатно.</p>
+        <p class="punch">Лучшая оценка за&nbsp;грамматику в&nbsp;моей жизни. Айран.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ROUTE -->
+<section id="route">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Меню"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 61.0234px 21.2344px; transform: translate(0px, 0px);">Меню</div></h2>
+    <p class="lede">Восемь позиций. Нажми на&nbsp;любую, и&nbsp;тебя отведут к&nbsp;столику.</p>
+    <nav class="menu rv" aria-label="Меню гайда" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+      <a href="#idea"><svg class="ic"><use href="#i-sandwich"></use></svg><div><b>Анатомия бургера</b><span>Что такое Partizipialattribut</span></div><em>01</em></a>
+      <a href="#p1"><svg class="ic"><use href="#i-flame"></use></svg><div><b>Partizip I на гриле</b><span>Процесс: der lachende Mann</span></div><em>02</em></a>
+      <a href="#p2"><svg class="ic"><use href="#i-cooking-pot"></use></svg><div><b>Partizip II готовое</b><span>Результат: das gekaufte Auto</span></div><em>03</em></a>
+      <a href="#power"><svg class="ic"><use href="#i-shrink"></use></svg><div><b>Сила упаковки</b><span>Целое предложение в одну строку</span></div><em>04</em></a>
+      <a href="#builder"><svg class="ic"><use href="#i-beef"></use></svg><div><b>Конструктор</b><span>Собери свой бургер</span></div><em>05</em></a>
+      <a href="#recipe"><svg class="ic"><use href="#i-lightbulb"></use></svg><div><b>Рецепт в 4 шага</b><span>Лайфхак для запоминания</span></div><em>06</em></a>
+      <a href="#ex"><svg class="ic"><use href="#i-list-checks"></use></svg><div><b>Упражнение</b><span>7 предложений с ответами</span></div><em>07</em></a>
+      <a href="#quiz"><svg class="ic"><use href="#i-trophy"></use></svg><div><b>Тест и шпаргалка</b><span>6 вопросов с разбором</span></div><em>08</em></a>
+    </nav>
+  </div>
+</section>
+
+<!-- IDEA -->
+<section id="idea" class="dk">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Анатомия бургера: что лежит между булками"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 107.594px 21.2344px; transform: translate(0px, 0px);">Анатомия</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 91.625px 21.2344px; transform: translate(0px, 0px);">бургера:</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 36.6484px 21.2344px; transform: translate(0px, 0px);">что</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 62.9844px 21.2344px; transform: translate(0px, 0px);">лежит</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 67.6094px 21.2344px; transform: translate(0px, 0px);">между</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 90.1484px 21.2344px; transform: translate(0px, 0px);">булками</div></span></h2>
+    <p class="lede">Вместо громоздкого “который” ты лепишь перед существительным причастие. Иногда с&nbsp;приправой из&nbsp;деталей. Получается конструкция, от&nbsp;которой твой немецкий звучит как у&nbsp;газетчика или научного автора.</p>
+    <div class="press">
+      <div class="pline rv" lang="de" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><small lang="ru"><svg class="ic"><use href="#i-expand"></use></svg>Было: Relativsatz</small>Der Mitarbeiter, <mark>der von seinem Chef geschätzt wird</mark>, …</div>
+      <div class="parr" aria-hidden="true"><svg class="ic"><use href="#i-arrow-down"></use></svg>прессуем</div>
+      <div class="pline after rv" lang="de" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><small lang="ru"><svg class="ic"><use href="#i-shrink"></use></svg>Стало: Partizipialattribut</small>Der <mark>von seinem Chef geschätzte</mark> Mitarbeiter …</div>
+    </div>
+    <div class="defs">
+      <div class="def rv" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><h3><svg class="ic"><use href="#i-sandwich"></use></svg>Partizipialattribut</h3><p>Простой бургер: булка, котлета, булка.</p><p class="f" lang="de">причастие (I или II) + существительное = <i>der lachende Mann</i></p></div>
+      <div class="def rv" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><h3><svg class="ic"><use href="#i-layers"></use></svg>Erweitertes Partizipialattribut</h3><p>Тот же бургер, но с начинкой: время, место, обстоятельства.</p><p class="f" lang="de">+ детали = <i>der laut lachende Mann</i></p></div>
+    </div>
+    <p class="lede" style="margin-top:22px">Правило кухни: <b>чем выше бургер, тем книжнее</b>. В&nbsp;разговоре чаще берут Relativsatz, а&nbsp;в&nbsp;газете и&nbsp;научной статье этот приём любят до&nbsp;дрожи.</p>
+    <p class="aph rv" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">Хороший бургер держится на&nbsp;булках. Хороший оборот держится на&nbsp;артикле и&nbsp;существительном.</p>
+  </div>
+</section>
+
+<div class="band-wrap" aria-hidden="true"><div class="band" style="translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px) rotate(-2.00003deg) skew(7deg, 0deg);"><div class="track" style="translate: none; rotate: none; scale: none; transform: translate(-18.8116%, 0%) translate3d(0px, 0px, 0px);">
+  <span>der lachende Mann <svg class="burst"><use href="#b"></use></svg> das gekaufte Auto <svg class="burst"><use href="#b"></use></svg> <em class="bub">stellas</em> <svg class="burst"><use href="#b"></use></svg></span>
+  <span>der lachende Mann <svg class="burst"><use href="#b"></use></svg> das gekaufte Auto <svg class="burst"><use href="#b"></use></svg> <em class="bub">stellas</em> <svg class="burst"><use href="#b"></use></svg></span>
+</div></div></div>
+
+<!-- P I -->
+<section id="p1">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Partizip I: мясо ещё на&nbsp;гриле"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 85.3438px 21.2344px; transform: translate(0px, 0px);">Partizip</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 16.4375px 21.2344px; transform: translate(0px, 0px);">I:</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 53.5938px 21.2344px; transform: translate(0px, 0px);">мясо</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 41.1719px 21.2344px; transform: translate(0px, 0px);">ещё</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 25.7656px 21.2344px; transform: translate(0px, 0px);">на</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 61.5625px 21.2344px; transform: translate(0px, 0px);">гриле</div></span></h2>
+    <p class="lede">Формула простая: <b>инфинитив + d</b>. lachen → lachend, singen → singend. Partizip I шкворчит: действие идёт, причём одновременно с&nbsp;остальным. Перед существительным склоняется как прилагательное.</p>
+    <div class="grow">
+      <div class="gl rv" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><p class="ph" lang="de"><span>der</span><span class="ins" data-grow="" style="white-space: nowrap; overflow: hidden; vertical-align: bottom; max-width: 63px;">laut</span><b>lachende</b><span>Mann</span></p><p class="ru">смеющийся мужчина → громко смеющийся мужчина</p></div>
+      <div class="gl rv" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><p class="ph" lang="de"><span>die</span><span class="ins" data-grow="" style="white-space: nowrap; overflow: hidden; vertical-align: bottom; max-width: 106px;">im Park</span><b>singende</b><span>Frau</span></p><p class="ru">поющая женщина → поющая в парке женщина</p></div>
+    </div>
+    <p class="cap">Слой из деталей то появляется, то исчезает. Без него простой бургер, с ним расширенный.</p>
+    <div class="qs"><span><svg class="ic"><use href="#i-sparkles"></use></svg>wie? как?</span><span><svg class="ic"><use href="#i-map-pin"></use></svg>wo? где?</span><span><svg class="ic"><use href="#i-clock-3"></use></svg>wann? когда?</span></div>
+    <p class="cap">Отвечаешь на любой из этих вопросов перед причастием и получаешь расширенную конструкцию. (Соус по вкусу. Но без фанатизма.)</p>
+  </div>
+</section>
+
+<!-- P II -->
+<section id="p2" class="dk">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Partizip II: блюдо готово"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 85.3438px 21.2344px; transform: translate(0px, 0px);">Partizip</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 28.1562px 21.2344px; transform: translate(0px, 0px);">II:</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 65.8672px 21.2344px; transform: translate(0px, 0px);">блюдо</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 73.4297px 21.2344px; transform: translate(0px, 0px);">готово</div></span></h2>
+    <p class="lede">Это форма из&nbsp;Perfekt. Она про результат или пассив: с&nbsp;предметом что-то&nbsp;уже сделали. Три правила грилья.</p>
+    <div class="rules stg">
+      <div class="rule" style="--i: 0; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><h3>Слабые</h3><p>ge- … -t</p><p class="f" lang="de">malen → gemalt</p></div>
+      <div class="rule" style="--i: 1; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><h3>Сильные</h3><p>ge- … -en</p><p class="f" lang="de">sehen → gesehen</p></div>
+      <div class="rule" style="--i: 2; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><h3>Без ge-</h3><p>be-, er-, ver-, ent-, emp-, -ieren</p><p class="f" lang="de">bezahlen → bezahlt</p></div>
+    </div>
+    <div class="grill">
+      <h3><svg class="ic"><use href="#i-flame"></use></svg>Гриль: нажми на&nbsp;глагол</h3>
+      <div class="vchips" id="vchips" lang="de"><button type="button" data-i="0" aria-pressed="true">malen</button><button type="button" data-i="1" aria-pressed="false">kaufen</button><button type="button" data-i="2" aria-pressed="false">bauen</button><button type="button" data-i="3" aria-pressed="false">sehen</button><button type="button" data-i="4" aria-pressed="false">schließen</button><button type="button" data-i="5" aria-pressed="false">schreiben</button><button type="button" data-i="6" aria-pressed="false">bezahlen</button><button type="button" data-i="7" aria-pressed="false">erklären</button><button type="button" data-i="8" aria-pressed="false">verkaufen</button><button type="button" data-i="9" aria-pressed="false">entdecken</button><button type="button" data-i="10" aria-pressed="false">empfehlen</button><button type="button" data-i="11" aria-pressed="false">reparieren</button></div>
+      <div class="gout" aria-live="polite"><p class="big" id="gBig" lang="de"><i>ge</i>mal<i>t</i></p><p id="gWhy">malen слабый: ge- спереди, -t сзади.</p></div>
+    </div>
+    <div class="grow">
+      <div class="gl rv" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><p class="ph" lang="de"><span>das</span><span class="ins" data-grow="" style="white-space: nowrap; overflow: hidden; vertical-align: bottom; max-width: 106px;">gestern</span><b>gekaufte</b><span>Auto</span></p><p class="ru">купленная машина → купленная вчера машина</p></div>
+      <div class="gl rv" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><p class="ph" lang="de"><span>die</span><span class="ins" data-grow="" style="white-space: nowrap; overflow: hidden; vertical-align: bottom; max-width: 145px;">vor kurzem</span><b>geschlossene</b><span>Tür</span></p><p class="ru">закрытая дверь → недавно закрытая дверь</p></div>
+    </div>
+    <p class="aph rv" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">Partizip I ещё жарится. Partizip II уже завёрнут в&nbsp;лаваш.</p>
+  </div>
+</section>
+
+<!-- POWER -->
+<section id="power">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Сила упаковки: предложение в&nbsp;один укус"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 54.9609px 21.2344px; transform: translate(0px, 0px);">Сила</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 105.5px 21.2344px; transform: translate(0px, 0px);">упаковки:</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 141.523px 21.2344px; transform: translate(0px, 0px);">предложение</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 12.1016px 21.2344px; transform: translate(0px, 0px);">в</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 51.2344px 21.2344px; transform: translate(0px, 0px);">один</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 48.75px 21.2344px; transform: translate(0px, 0px);">укус</div></span></h2>
+    <p class="lede">Расширенный оборот упаковывает целое придаточное в&nbsp;компактную фразу. Вот ещё три бургера с&nbsp;меню, у&nbsp;каждого своя начинка.</p>
+    <div class="exl">
+      <div class="row"><span class="tag">P I</span><p class="de-l" lang="de">die <b>im Wohnzimmer wartende</b> Katze</p><button class="say" type="button" data-say="die im Wohnzimmer wartende Katze" aria-label="Послушать"><svg><use href="#spk"></use></svg></button><p class="ru">кошка, которая ждёт в гостиной. (Ждёт ужин. Давно. Смотрит осуждающе.)</p></div>
+      <div class="row"><span class="tag p2">P II</span><p class="de-l" lang="de">das <b>in Berlin gebaute</b> Museum</p><button class="say" type="button" data-say="das in Berlin gebaute Museum" aria-label="Послушать"><svg><use href="#spk"></use></svg></button><p class="ru">музей, построенный в Берлине.</p></div>
+      <div class="row"><span class="tag p2">P II</span><p class="de-l" lang="de">die <b>unter schweren Bedingungen aufgewachsene</b> Autorin</p><button class="say" type="button" data-say="die unter schweren Bedingungen aufgewachsene Autorin" aria-label="Послушать"><svg><use href="#spk"></use></svg></button><p class="ru">писательница, выросшая в тяжёлых условиях. Тут начинки столько, что булка еле держится.</p></div>
+      <div class="row"><span class="tag p2">P II</span><p class="de-l" lang="de">der <b>von seinem Chef geschätzte</b> Mitarbeiter</p><button class="say" type="button" data-say="der von seinem Chef geschätzte Mitarbeiter" aria-label="Послушать"><svg><use href="#spk"></use></svg></button><p class="ru">сотрудник, которого ценит шеф. Relativsatz длиннее на слово и две запятые.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILDER -->
+<section id="builder">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Конструктор: собери свой бургер"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 144.938px 21.2344px; transform: translate(0px, 0px);">Конструктор:</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 77.7969px 21.2344px; transform: translate(0px, 0px);">собери</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50.2422px 21.2344px; transform: translate(0px, 0px);">свой</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 73.75px 21.2344px; transform: translate(0px, 0px);">бургер</div></span></h2>
+    <p class="lede">Выбери основу, добавь начинку и&nbsp;поменяй падеж. Слои встанут в&nbsp;правильном порядке сами. Внизу чек: книжный вариант и&nbsp;разговорный.</p>
+    <div class="lab">
+      <div class="ctl">
+        <p class="lbl">Основа</p>
+        <div class="chips" id="cBase"><button type="button" data-i="0" aria-pressed="false" lang="de">die Frau · P I</button><button type="button" data-i="1" aria-pressed="false" lang="de">das Auto · P II</button><button type="button" data-i="2" aria-pressed="true" lang="de">der Mitarbeiter · P II</button></div>
+        <p class="lbl">Начинка, можно несколько</p>
+        <div class="chips" id="cFill" lang="de"><button type="button" data-i="0" aria-pressed="false"><svg class="ic"><use href="#i-clock-3"></use></svg>seit Jahren</button><button type="button" data-i="1" aria-pressed="true"><svg class="ic"><use href="#i-user-round"></use></svg>von seinem Chef</button><button type="button" data-i="2" aria-pressed="false"><svg class="ic"><use href="#i-sparkles"></use></svg>sehr</button></div>
+        <p class="lbl">Падеж</p>
+        <div class="chips" id="cCase"><button type="button" data-i="0" aria-pressed="true">Nominativ</button><button type="button" data-i="1" aria-pressed="false">Akkusativ</button><button type="button" data-i="2" aria-pressed="false">Dativ</button></div>
+      </div>
+      <div class="order" aria-live="polite">
+        <div class="stack" id="bStack" lang="de"><div class="ly top" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">der</div><div class="ly det d2" data-f="1" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">von seinem Chef</div><div class="ly pat" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">geschätzte</div><div class="ly bot" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">Mitarbeiter</div></div>
+        <div class="receipt">
+          <p class="lb"><svg class="ic"><use href="#i-newspaper"></use></svg>Книжно</p>
+          <div class="row2"><p class="de" id="bAttr" lang="de" style="opacity: 1;">der <b>von seinem Chef geschätzte</b> Mitarbeiter</p><button class="say" type="button" id="bSay" aria-label="Послушать" data-say="der von seinem Chef geschätzte Mitarbeiter"><svg><use href="#spk"></use></svg></button></div>
+          <p class="lb" style="margin-top:12px"><svg class="ic"><use href="#i-message-circle"></use></svg>Разговорно</p>
+          <p class="de" id="bRel" lang="de">der Mitarbeiter, der von seinem Chef geschätzt wird</p>
+          <p class="cap" id="bNote" style="margin:6px 0 0">Nominativ: артикль der, у причастия -e. Слоёв 1. Порядок: когда, как или кто, где.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECIPE -->
+<section id="recipe" class="dk">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Рецепт в&nbsp;четыре шага"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 78.6797px 21.2344px; transform: translate(0px, 0px);">Рецепт</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 12.1016px 21.2344px; transform: translate(0px, 0px);">в</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 79.3125px 21.2344px; transform: translate(0px, 0px);">четыре</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 51.5938px 21.2344px; transform: translate(0px, 0px);">шага</div></span></h2>
+    <div class="recipe stg">
+      <div class="rs" style="--i: 0; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><span class="k">1</span><b>Тип действия</b><p>Процесс → Partizip I. Результат или пассив → Partizip II.</p></div>
+      <div class="rs" style="--i: 1; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><span class="k">2</span><b>Начинка</b><p>Добавь детали: время, место, способ.</p></div>
+      <div class="rs" style="--i: 2; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><span class="k">3</span><b>Склоняй</b><p>Как прилагательное. Род, число и падеж совпадают с существительным.</p></div>
+      <div class="rs" style="--i: 3; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><span class="k">4</span><b>Длинно? Разбери</b><p>В устной речи смело меняй на Relativsatz.</p></div>
+    </div>
+    <p class="aph rv" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">Сначала котлета, потом начинка, потом соус окончания. Наоборот не&nbsp;жарят.</p>
+  </div>
+</section>
+
+<!-- EXERCISE -->
+<section id="ex">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Упражнение: 7 заказов"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 135.273px 21.2344px; transform: translate(0px, 0px);">Упражнение:</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 13.8125px 21.2344px; transform: translate(0px, 0px);">7</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 87.4688px 21.2344px; transform: translate(0px, 0px);">заказов</div></span></h2>
+    <p class="lede">Замени выделенный Relativsatz на&nbsp;причастный оборот и&nbsp;не&nbsp;забудь окончание. Сначала в&nbsp;голове, потом открывай.</p>
+    <div class="exs">
+      <div class="ex"><p class="exq" lang="de"><span class="n">1</span><span>Die Firma sucht einen Mitarbeiter, <b>der motiviert ist</b>.</span></p><button class="exb" type="button" aria-expanded="false"><svg class="ic"><use href="#i-scan"></use></svg><span>Ответ</span></button><div class="exa" hidden=""><p lang="de">Die Firma sucht <b>einen motivierten Mitarbeiter</b>. <button class="say" type="button" data-say="Die Firma sucht einen motivierten Mitarbeiter." aria-label="Послушать"><svg><use href="#spk"></use></svg></button></p><p>motiviert = состояние, Partizip II. Akkusativ после einen → -en.</p></div></div>
+      <div class="ex"><p class="exq" lang="de"><span class="n">2</span><span>Das war ein Text, <b>der in der Zeitung gedruckt wurde</b>.</span></p><button class="exb" type="button" aria-expanded="false"><svg class="ic"><use href="#i-scan"></use></svg><span>Ответ</span></button><div class="exa" hidden=""><p lang="de">Das war <b>ein in der Zeitung gedruckter Text</b>. <button class="say" type="button" data-say="Das war ein in der Zeitung gedruckter Text." aria-label="Послушать"><svg><use href="#spk"></use></svg></button></p><p>gedruckt wurde: действие закончено, Partizip II. После ein в мужском роде прилагательное берёт -er.</p></div></div>
+      <div class="ex"><p class="exq" lang="de"><span class="n">3</span><span>Der Junge, <b>der in der Küche kocht</b>, ist mein Bruder.</span></p><button class="exb" type="button" aria-expanded="false"><svg class="ic"><use href="#i-scan"></use></svg><span>Ответ</span></button><div class="exa" hidden=""><p lang="de"><b>Der in der Küche kochende Junge</b> ist mein Bruder. <button class="say" type="button" data-say="Der in der Küche kochende Junge ist mein Bruder." aria-label="Послушать"><svg><use href="#spk"></use></svg></button></p><p>kocht прямо сейчас, процесс: Partizip I. (Брат готовит. Пожарная сигнализация наготове.)</p></div></div>
+      <div class="ex"><p class="exq" lang="de"><span class="n">4</span><span>Die Aufgabe, <b>die wir am Montag besprochen haben</b>, ist sehr wichtig.</span></p><button class="exb" type="button" aria-expanded="false"><svg class="ic"><use href="#i-scan"></use></svg><span>Ответ</span></button><div class="exa" hidden=""><p lang="de"><b>Die am Montag besprochene Aufgabe</b> ist sehr wichtig. <button class="say" type="button" data-say="Die am Montag besprochene Aufgabe ist sehr wichtig." aria-label="Послушать"><svg><use href="#spk"></use></svg></button></p><p>Действие закончено, а задание тут объект: его обсудили. Partizip II.</p></div></div>
+      <div class="ex"><p class="exq" lang="de"><span class="n">5</span><span>Das Schloss, <b>das im 17. Jahrhundert gebaut wurde</b>, ist eine Touristenattraktion.</span></p><button class="exb" type="button" aria-expanded="false"><svg class="ic"><use href="#i-scan"></use></svg><span>Ответ</span></button><div class="exa" hidden=""><p lang="de"><b>Das im 17. Jahrhundert gebaute Schloss</b> ist eine Touristenattraktion. <button class="say" type="button" data-say="Das im siebzehnten Jahrhundert gebaute Schloss ist eine Touristenattraktion." aria-label="Послушать"><svg><use href="#spk"></use></svg></button></p><p>gebaut wurde: готово, Partizip II. (Замок стоит, туристы фоткают.)</p></div></div>
+      <div class="ex"><p class="exq" lang="de"><span class="n">6</span><span>Die Frau, <b>die den ganzen Tag arbeitet</b>, ist sehr müde.</span></p><button class="exb" type="button" aria-expanded="false"><svg class="ic"><use href="#i-scan"></use></svg><span>Ответ</span></button><div class="exa" hidden=""><p lang="de"><b>Die den ganzen Tag arbeitende Frau</b> ist sehr müde. <button class="say" type="button" data-say="Die den ganzen Tag arbeitende Frau ist sehr müde." aria-label="Послушать"><svg><use href="#spk"></use></svg></button></p><p>arbeitet: процесс, Partizip I.</p></div></div>
+      <div class="ex"><p class="exq" lang="de"><span class="n">7</span><span>Die Tür, <b>die der Wind geöffnet hat</b>, ist kaputt.</span></p><button class="exb" type="button" aria-expanded="false"><svg class="ic"><use href="#i-scan"></use></svg><span>Ответ</span></button><div class="exa" hidden=""><p lang="de"><b>Die vom Wind geöffnete Tür</b> ist kaputt. <button class="say" type="button" data-say="Die vom Wind geöffnete Tür ist kaputt." aria-label="Послушать"><svg><use href="#spk"></use></svg></button></p><p>geöffnet hat: готово, Partizip II. Тот, кто сделал, переезжает в начинку с von: vom Wind.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Тест: 6 заказов"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 56.1641px 21.2344px; transform: translate(0px, 0px);">Тест:</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 15.2344px 21.2344px; transform: translate(0px, 0px);">6</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 87.4688px 21.2344px; transform: translate(0px, 0px);">заказов</div></span></h2>
+    <p class="lede">Выбери форму. После ответа разбор и&nbsp;фраза вслух.</p>
+    <div class="quiz rv" id="qz" aria-live="polite" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><div class="qbar"><i class="cur"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><p class="qn">Вопрос 1 из 6</p><p class="qq" lang="de">der laut <u id="blank">___</u> Mann</p><p class="qh">Глагол: lachen. Он смеётся прямо сейчас.</p><div class="qo"><button type="button" data-i="0" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">lachende</button><button type="button" data-i="1" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">gelachte</button><button type="button" data-i="2" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">lachend</button></div><div class="qx" id="qx"><svg class="ic"><use href="#i-brain"></use></svg><span>Выбери вариант. Шпаргалка ниже, но ты туда не смотришь.</span></div></div>
+  </div>
+</section>
+
+<!-- CHEAT -->
+<section id="cheat">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Шпаргалка на&nbsp;чеке"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 118.461px 21.2344px; transform: translate(0px, 0px);">Шпаргалка</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px) rotate(-0.0007deg);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 25.7656px 21.2344px; transform: translate(0px, 0px);">на</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 49.8281px 21.2344px; transform: translate(0px, 0px);">чеке</div></span></h2>
+    <div class="cheat stg">
+      <div class="ch" style="--i: 0; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><h3><svg class="ic"><use href="#i-sandwich"></use></svg>Схема</h3><p class="k" lang="de">Artikel + Details + Partizip + Nomen</p><p>Всё между артиклем и существительным = начинка.</p></div>
+      <div class="ch" style="--i: 1; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><h3><svg class="ic"><use href="#i-flame"></use></svg>Partizip I</h3><p class="k" lang="de">lachen + d → der lachende Mann</p><p>Процесс, одновременно. Детали: wie, wo, wann.</p></div>
+      <div class="ch" style="--i: 2; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><h3><svg class="ic"><use href="#i-cooking-pot"></use></svg>Partizip II</h3><p class="k" lang="de">gemalt · gesehen · bezahlt · repariert</p><p>Результат или пассив. Без ge- у be-, er-, ver-, ent-, emp-, -ieren.</p></div>
+      <div class="ch" style="--i: 3; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><h3><svg class="ic"><use href="#i-scissors"></use></svg>Окончание и&nbsp;запасной план</h3><p class="k" lang="de">einen motivierten · ein gedruckter</p><p>Склоняй как прилагательное. Длинно и сложно → Relativsatz.</p></div>
+    </div>
+    <p class="aph rv" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">Длинный заказ выдаёт туриста. Короткий выдаёт местного.</p>
+  </div>
+</section>
+
+
+<section class="outro">
+  <div class="wrap">
+    <h2 class="mega" aria-label="Заказ собран. Айран за&nbsp;счёт заведения."><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 66.1562px 21.2344px; transform: translate(0px, 0px);">Заказ</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 82.875px 21.2344px; transform: translate(0px, 0px);">собран.</div> <span class="hl" style="translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px) rotate(-0.0041deg) scale(1.0001, 1.0001);"><div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 68.1172px 21.2344px; transform: translate(0px, 0px);">Айран</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 24.9844px 21.2344px; transform: translate(0px, 0px);">за</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 49px 21.2344px; transform: translate(0px, 0px);">счёт</div> <div class="wd" aria-hidden="true" style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 0% 100%; transform: translate(0%, 0.0036%) translate3d(0px, 0px, 0px) rotate(0.0003deg);">заведения.</div></span></h2>
+    <p class="lede">Вернись через три дня и&nbsp;пройди тест ещё раз. Повторение держит лучше, чем новая тема.</p>
+    <div class="cta-row"><a class="btn big" href="#quiz"><svg class="ic"><use href="#i-repeat"></use></svg> К тесту</a><a class="btn ghost" href="#route"><svg class="ic"><use href="#i-route"></use></svg> Меню</a></div>
+  </div>
+</section>
+
+
+
+</main>
+
+<footer><div class="wrap"><span>Stellas · немецкий без воды</span><span>Гайд: расширенные причастия · 2026</span></div></footer>
+
+
+
+<script>
+function xInit(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var G = window.gsap && window.ScrollTrigger ? window.gsap : null;
+  var AD = !!document.getElementById('platform');
+  if(G){
+    try{ G.registerPlugin(ScrollTrigger); window.SplitText && G.registerPlugin(SplitText); window.MotionPathPlugin && G.registerPlugin(MotionPathPlugin); }catch(e){ G = null; }
+  }
+  if(G){ document.documentElement.classList.add('gs'); ScrollTrigger.config({ignoreMobileResize:true}); }
+  var MP = G && window.MotionPathPlugin, ST = G && window.SplitText;
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+
+  /* ---------- speech ---------- */
+  var tts = 'speechSynthesis' in window;
+  if(!tts) document.documentElement.classList.add('no-tts');
+  var deVoice = null;
+  function pickVoice(){ try{ var v = speechSynthesis.getVoices(); deVoice = v.find(function(x){return /^de/i.test(x.lang)}) || null; }catch(e){} }
+  if(tts){ pickVoice(); try{ speechSynthesis.onvoiceschanged = pickVoice; }catch(e){} }
+  function say(text, btn){
+    if(!tts || !text) return;
+    try{
+      speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = 'de-DE'; u.rate = .88; if(deVoice) u.voice = deVoice;
+      if(btn){ btn.classList.add('on'); u.onend = u.onerror = function(){ btn.classList.remove('on'); }; }
+      speechSynthesis.speak(u);
+    }catch(e){}
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-say]');
+    if(!b || b.hasAttribute('data-nosay')) return;
+    say(b.dataset.say, b.classList.contains('say') ? b : null);
+    if(G && !reduce && b.classList.contains('pop')) G.fromTo(b, {scale:.9, rotation:-3}, {scale:1, rotation:0, duration:.6, ease:'expo.out'});
+  });
+
+  function whenVisible(el, on, off, th){
+    if(!el) return;
+    if(!('IntersectionObserver' in window)){ on(); return; }
+    new IntersectionObserver(function(es){ es.forEach(function(en){ en.isIntersecting ? on() : (off && off()); }); }, {threshold:th||.25}).observe(el);
+  }
+
+  /* ---------- flip letters ---------- */
+  function buildFlip(el){
+    var a = el.dataset.from, b = el.dataset.to, n = Math.max(a.length, b.length), html = '';
+    for(var i=0;i<n;i++){
+      var x = a[i]||'', y = b[i]||'';
+      html += x===y ? '<span>'+x+'</span>' : '<span class="fl"><i class="fa">'+x+'</i><i class="fb">'+y+'</i></span>';
+    }
+    el.innerHTML = html;
+  }
+  $$('.flip[data-from]').forEach(buildFlip);
+  function loopFlip(host, flips){
+    var t = null;
+    function tick(){ flips.forEach(function(m){ m.classList.toggle('to'); }); }
+    if(!host || !flips.length) return;
+    if(reduce){ flips.forEach(function(m){ m.classList.add('to'); }); return; }
+    whenVisible(host, function(){ if(t) return; setTimeout(tick, 400); t = setInterval(tick, 2400); }, function(){ clearInterval(t); t=null; });
+  }
+  $$('[data-loopflip]').forEach(function(h){ loopFlip(h, $$('.flip', h)); });
+
+  /* ---------- reveal ---------- */
+  $$('.stg').forEach(function(g){ Array.prototype.forEach.call(g.children, function(c,i){ c.style.setProperty('--i', i); }); });
+  if(G && !reduce){
+    $$('.mega').forEach(function(h){
+      var targets = h;
+      if(ST){ try{ var sp = new SplitText(h, {type:'words', wordsClass:'wd'}); targets = sp.words; }catch(e){} }
+      G.from(targets, {yPercent:50, rotation:4, transformOrigin:'0% 100%', duration:.8, ease:'expo.out', stagger:.045,
+        scrollTrigger:{trigger:h, start:'top 88%', once:true}});
+      $$('.hl', h).forEach(function(hl){
+        G.from(hl, {scale:1.2, rotation:-6, duration:.9, ease:'expo.out', delay:.25, scrollTrigger:{trigger:h, start:'top 88%', once:true}});
+      });
+    });
+    G.set('.rv', {y:40});
+    ScrollTrigger.batch('.rv', {start:'top 94%', once:true, onEnter:function(b){ G.to(b, {y:0, duration:.9, ease:'power3.out', stagger:.08}); }});
+    $$('.stg').forEach(function(g){
+      G.from(g.children, {y:30, scale:.94, duration:.7, ease:'expo.out', stagger:.07, scrollTrigger:{trigger:g, start:'top 88%', once:true}});
+    });
+    ScrollTrigger.batch('.bx', {start:'top 92%', once:true, onEnter:function(b){ G.from(b, {y:50, duration:.8, ease:'expo.out', stagger:.07}); }});
+    var prog = $('#prog');
+    if(prog) G.to(prog, {scaleX:1, ease:'none', scrollTrigger:{trigger:'main', start:'top top', end:'bottom bottom', scrub:.3}});
+    $$('.track').forEach(function(tr){
+      var dir = tr.hasAttribute('data-rev') ? 1 : -1;
+      var loop = G.fromTo(tr, {xPercent: dir<0 ? 0 : -50}, {xPercent: dir<0 ? -50 : 0, duration:28, ease:'none', repeat:-1});
+      var band = tr.parentNode;
+      ScrollTrigger.create({trigger:band, start:'top bottom', end:'bottom top', onUpdate:function(self){
+        var v = self.getVelocity();
+        G.to(loop, {timeScale: 1 + Math.min(Math.abs(v)/300, 6), duration:.2, overwrite:true});
+        G.to(loop, {timeScale:1, duration:1.2, delay:.25, overwrite:false});
+        G.to(band, {skewX: G.utils.clamp(-8, 8, v/-260), duration:.4, overwrite:true});
+      }});
+    });
+    $$('.count').forEach(function(c){
+      var to = +c.dataset.to, suf = c.dataset.suf != null ? c.dataset.suf : '+', o = {v:0};
+      ScrollTrigger.create({trigger:c, start:'top 92%', once:true, onEnter:function(){
+        G.to(o, {v:to, duration:1.6, ease:'power2.out', onUpdate:function(){ c.textContent = Math.round(o.v) + suf; }});
+      }});
+      c.textContent = to + suf;
+    });
+    var steps = $$('#ladder .step'), me = $('#me');
+    if(steps.length && me){
+      G.from(steps, {scaleY:.15, duration:.9, ease:'expo.out', stagger:.1, scrollTrigger:{trigger:'#ladder', start:'top 85%', once:true}});
+      var htl = G.timeline({repeat:-1, repeatDelay:1.2, paused:true});
+      var pos = function(i){ var s = steps[i], p = s.parentNode.getBoundingClientRect(), r = s.getBoundingClientRect(); return {x:r.left - p.left + r.width/2 - 17, y:r.top - p.top - 36}; };
+      var buildHop = function(){
+        htl.clear(); var p0 = pos(0); G.set(me, {x:p0.x, y:p0.y});
+        for(var i=1;i<steps.length;i++){
+          var a = pos(i-1), b = pos(i);
+          if(MP) htl.to(me, {motionPath:{path:[{x:a.x,y:a.y},{x:(a.x+b.x)/2,y:Math.min(a.y,b.y)-50},{x:b.x,y:b.y}], curviness:1.4}, duration:.5, ease:'power1.inOut'});
+          else htl.to(me, {x:b.x, y:b.y, duration:.5});
+          htl.to(me, {scaleY:.7, scaleX:1.2, duration:.08, yoyo:true, repeat:1});
+        }
+      };
+      whenVisible($('#ladder'), function(){ buildHop(); htl.restart(); }, function(){ htl.pause(); });
+    }
+  } else if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }); }, {rootMargin:'0px 0px 8% 0px', threshold:.12});
+    $$('.rv,.stg').forEach(function(el){ io.observe(el); });
+  }
+
+  /* ---------- flow diagrams ---------- */
+  function flow(el){
+    var scen = JSON.parse(el.dataset.flow), nodes = $$('.fn', el), nos = $$('.fno', el), fq = $('.fq', el), fa = $('.fans', el), si = 0, timers = [], running = false;
+    nodes.forEach(function(n){ var r = $('.res', n); if(r){ r.dataset.def = r.textContent; r.dataset.cls = r.className; } });
+    function clear(){ timers.forEach(clearTimeout); timers = []; }
+    function reset(){
+      nodes.forEach(function(n){ n.classList.remove('chk','hit','miss'); var r = $('.res', n); if(r){ r.textContent = r.dataset.def; r.className = r.dataset.cls; } });
+      nos.forEach(function(n){ n.classList.remove('on'); });
+      fa.className = 'fans'; fa.textContent = '';
+    }
+    function run(){
+      reset(); var s = scen[si]; fq.textContent = s.t;
+      if(G) G.fromTo(fq, {y:-14, scale:.92}, {y:0, scale:1, duration:.5, ease:'expo.out'});
+      for(var i=0;i<=s.hit;i++){
+        (function(i){
+          timers.push(setTimeout(function(){
+            nodes[i].classList.add('chk');
+            if(i < s.hit){ timers.push(setTimeout(function(){ nodes[i].classList.add('miss'); nos[i] && nos[i].classList.add('on'); }, 350)); }
+            else {
+              nodes[i].classList.add('hit');
+              var r = $('.res', nodes[i]);
+              if(s.out && r) r.textContent = s.out;
+              fa.textContent = '→ ' + s.a; fa.classList.add('on');
+              if(G && r) G.fromTo(r, {scale:.6}, {scale:1.08, duration:.6, ease:'expo.out'});
+            }
+          }, 500 + i*750));
+        })(i);
+      }
+      timers.push(setTimeout(function(){ si = (si+1) % scen.length; if(running) run(); }, 500 + (s.hit+1)*750 + 2600));
+    }
+    (function(){ var s = scen[0]; fq.textContent = s.t; for(var i=0;i<s.hit;i++){ nodes[i].classList.add('miss'); nos[i] && nos[i].classList.add('on'); } nodes[s.hit].classList.add('hit'); fa.textContent = '→ ' + s.a; fa.classList.add('on'); })();
+    if(!reduce) whenVisible(el, function(){ if(running) return; running = true; run(); }, function(){ running = false; clear(); }, .2);
+  }
+  $$('.flow[data-flow]').forEach(flow);
+
+  /* ---------- exercise reveal ---------- */
+  $$('.exb').forEach(function(b){
+    b.onclick = function(){
+      var card = b.closest('.ex'), a = $('.exa', card), open = a.hidden;
+      a.hidden = !open; b.setAttribute('aria-expanded', open); card.classList.toggle('open', open);
+      $('span', b).textContent = open ? 'Скрыть' : 'Ответ';
+      if(open && G && !reduce) G.fromTo(a, {y:-10}, {y:0, duration:.4, ease:'power2.out'});
+    };
+  });
+
+  /* ---------- quiz ---------- */
+  function makeQuiz(Q, msgs){
+    var qz = $('#qz'), qi = 0, res = [];
+    if(!qz) return;
+    function bar(){ return '<div class="qbar">' + Q.map(function(_,i){ return '<i class="' + (res[i]===true?'ok':res[i]===false?'bad':i===qi?'cur':'') + '"></i>'; }).join('') + '</div>'; }
+    function drawQ(){
+      var it = Q[qi];
+      qz.innerHTML = bar() + '<p class="qn">Вопрос ' + (qi+1) + ' из ' + Q.length + '</p>' +
+        '<p class="qq" lang="de">' + it.q.replace('___','<u id="blank">___</u>') + '</p>' + (it.h ? '<p class="qh">' + it.h + '</p>' : '') +
+        '<div class="qo">' + it.o.map(function(o,i){ return '<button type="button" data-i="'+i+'">'+o+'</button>'; }).join('') + '</div>' +
+        '<div class="qx" id="qx"><svg class="ic"><use href="#i-brain"/></svg><span>Выбери вариант. Шпаргалка ниже, но ты туда не смотришь.</span></div>';
+      $$('.qo button', qz).forEach(function(b){ b.onclick = function(){ answer(+b.dataset.i); }; });
+      if(G && !reduce) G.from($$('.qo button', qz), {y:18, duration:.5, ease:'expo.out', stagger:.06});
+    }
+    function confetti(n){
+      if(!G || reduce) return;
+      var colors = window.CONF || ['#000','#888'];
+      for(var i=0;i<n;i++){
+        var c = document.createElement('i'); c.className = 'conf'; c.style.background = colors[i%colors.length]; qz.appendChild(c);
+        G.fromTo(c, {x:0, y:0, rotation:0}, {x:G.utils.random(-240,240), y:G.utils.random(-200,150), rotation:G.utils.random(-540,540), opacity:0, duration:G.utils.random(1,1.8), ease:'power3.out', onComplete:(function(el){ return function(){ el.remove(); }; })(c)});
+      }
+    }
+    function answer(i){
+      var it = Q[qi], ok = i===it.c; res[qi] = ok;
+      $$('.qo button', qz).forEach(function(b){ b.disabled = true; var k=+b.dataset.i; if(k===it.c) b.classList.add('ok'); else if(k===i) b.classList.add('bad'); });
+      var chosen = $$('.qo button', qz)[i];
+      if(G && !reduce){ ok ? G.fromTo(chosen, {scale:.88}, {scale:1, duration:.6, ease:'expo.out'}) : G.fromTo(chosen, {x:-8}, {x:0, duration:.5, ease:'expo.out'}); }
+      $('#blank').textContent = it.o[it.c];
+      var qx = $('#qx'); qx.classList.toggle('bad', !ok);
+      qx.innerHTML = '<svg class="ic"><use href="#i-' + (ok?'circle-check':'circle-x') + '"/></svg><span>' + (ok ? '<b>Верно.</b> ' : '<b>Мимо.</b> ') + it.x + '</span>';
+      if(ok) confetti(10);
+      say(it.q.replace('___', it.o[it.c]));
+      $('.qbar', qz).outerHTML = bar();
+      var nb = document.createElement('button'); nb.className = 'btn qnext'; nb.type='button';
+      nb.innerHTML = qi < Q.length-1 ? 'Дальше <svg class="ic"><use href="#i-arrow-right"/></svg>' : 'Результат <svg class="ic"><use href="#i-trophy"/></svg>';
+      nb.onclick = function(){ qi++; qi < Q.length ? drawQ() : done(); };
+      qz.appendChild(nb); nb.focus({preventScroll:true});
+    }
+    function done(){
+      var s = res.filter(Boolean).length;
+      var msg = s===Q.length ? msgs[0] : s>=4 ? msgs[1] : msgs[2];
+      var link = '<a class="btn ghost" href="#cheat">Шпаргалка <svg class="ic"><use href="#i-arrow-down"/></svg></a>';
+      qz.innerHTML = bar() + '<div class="qres"><div class="score">'+s+'/'+Q.length+' <svg class="ic"><use href="#i-trophy"/></svg></div><p class="qq" style="margin-top:6px">'+msg+'</p>' +
+        '<div class="cta-row"><button type="button" class="btn" id="again"><svg class="ic"><use href="#i-repeat"/></svg> Ещё раз</button>' + link + '</div></div>';
+      $('#again').onclick = function(){ qi = 0; res = []; drawQ(); };
+      if(G && !reduce){ G.from('.qres .score', {scale:.4, duration:1, ease:'expo.out'}); confetti(s*8); }
+    }
+    drawQ();
+  }
+
+  /* ---------- heat grid (ad) ---------- */
+  var grid = $('#grid35');
+  if(grid){
+    var lv = [0,1,2,3,3,2,0, 1,3,3,2,3,1,2, 3,3,0,3,3,3,2, 2,3,3,3,1,3,3, 3,3,3,2,3,3,3];
+    grid.innerHTML = lv.map(function(v){ return '<i class="' + (v ? 'l'+v : '') + '"></i>'; }).join('');
+    if(G && !reduce) G.from($$('i', grid), {scale:.3, duration:.5, ease:'expo.out', stagger:{each:.025, from:'start'}, scrollTrigger:{trigger:grid, start:'top 88%', once:true}});
+  }
+
+  /* ---------- videos (ad) ---------- */
+  var pio = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ var v = en.target; if(v.dataset.poster){ v.poster = v.dataset.poster; } pio.unobserve(v); } }); }, {rootMargin:'900px 0px'}) : null;
+  $$('video.vid').forEach(function(v){ pio ? pio.observe(v) : (v.poster = v.dataset.poster); });
+  $$('video.vid').forEach(function(v){
+    whenVisible(v, function(){ try{ v.preload='auto'; var p = v.play(); p && p.catch(function(){}); }catch(e){} }, function(){ try{ v.pause(); }catch(e){} });
+  });
+
+  /* ---------- sticky dock (ad) ---------- */
+  var dock = $('#dock'), priceSec = $('.prices');
+  if(dock && priceSec && 'IntersectionObserver' in window){
+    var pastHero = false, atPrice = false;
+    var upd = function(){ var s = pastHero && !atPrice; dock.classList.toggle('show', s); dock.setAttribute('aria-hidden', !s); $('a', dock).tabIndex = s ? 0 : -1; };
+    new IntersectionObserver(function(es){ es.forEach(function(en){ pastHero = !en.isIntersecting && en.boundingClientRect.top < 0; upd(); }); }).observe($('.hero'));
+    new IntersectionObserver(function(es){ es.forEach(function(en){ atPrice = en.isIntersecting; upd(); }); }).observe(priceSec);
+  }
+
+    /* ===== site 12: burger builder ===== */
+  window.CONF = ['#F28C28', '#D7263D', '#F6D7A7', '#2B1D14'];
+
+  /* hero stack: layers drop once on load, no fade */
+  var hs = $('#heroStack');
+  if(hs && G && !reduce){
+    G.from($$('.ly', hs).reverse(), {y:-60, duration:.7, ease:'expo.out', stagger:.12, delay:.15});
+  }
+
+  /* growing filling chips */
+  $$('.ins[data-grow]').forEach(function(el){
+    if(!G || reduce) return;
+    el.style.whiteSpace = 'nowrap'; el.style.overflow = 'hidden'; el.style.verticalAlign = 'bottom';
+    var w = el.offsetWidth;
+    var tl = G.timeline({repeat:-1, repeatDelay:1.6, paused:true});
+    tl.to(el, {maxWidth:0, paddingLeft:0, paddingRight:0, opacity:0, duration:.45, ease:'power2.in', delay:1.8})
+      .to(el, {maxWidth:w + 8, paddingLeft:'.3em', paddingRight:'.3em', opacity:1, duration:.6, ease:'expo.out', delay:1});
+    el.style.maxWidth = (w + 8) + 'px';
+    whenVisible(el, function(){ tl.play(); }, function(){ tl.pause(); });
+  });
+
+  /* Partizip II grill */
+  var V = [
+    ['malen','<i>ge</i>mal<i>t</i>','malen слабый: ge- спереди, -t сзади.'],
+    ['kaufen','<i>ge</i>kauf<i>t</i>','Слабый: ge- … -t. das gekaufte Auto.'],
+    ['bauen','<i>ge</i>bau<i>t</i>','Слабый: ge- … -t. das gebaute Museum.'],
+    ['sehen','<i>ge</i>seh<i>en</i>','sehen сильный: ge- … -en.'],
+    ['schließen','<i>ge</i>schloss<i>en</i>','Сильный, и корень меняется: schließen → geschlossen. die geschlossene Tür.'],
+    ['schreiben','<i>ge</i>schrieb<i>en</i>','Сильный: ge- … -en, корень ei → ie.'],
+    ['bezahlen','bezahl<i>t</i>','Без ge-: приставка be- уже сидит на месте.'],
+    ['erklären','erklär<i>t</i>','Без ge-: приставка er-.'],
+    ['verkaufen','verkauf<i>t</i>','Без ge-: приставка ver-.'],
+    ['entdecken','entdeck<i>t</i>','Без ge-: приставка ent-.'],
+    ['empfehlen','empfohl<i>en</i>','Без ge-: приставка emp-. Сильный, поэтому -en и новый корень.'],
+    ['reparieren','repar<i>iert</i>','Без ge-: все глаголы на -ieren. (ge-repariert говорит только турист.)']
+  ];
+  var vc = $('#vchips');
+  if(vc){
+    vc.innerHTML = V.map(function(v,i){ return '<button type="button" data-i="'+i+'" aria-pressed="'+(i===0)+'">'+v[0]+'</button>'; }).join('');
+    $$('button', vc).forEach(function(b){
+      b.onclick = function(){
+        var v = V[+b.dataset.i];
+        $$('button', vc).forEach(function(o){ o.setAttribute('aria-pressed', o===b); });
+        $('#gBig').innerHTML = v[1]; $('#gWhy').textContent = v[2];
+        say($('#gBig').textContent);
+        if(G && !reduce) G.fromTo('#gBig', {y:-24, opacity:0}, {y:0, opacity:1, duration:.5, ease:'power3.out'});
+      };
+    });
+  }
+
+  /* burger builder */
+  var BASE = [
+    {name:'die Frau · P I', art:['die','die','der'], noun:'Frau', part:'singend', end:['e','e','en'], rp:'die', rv:'singt',
+     fill:[['jeden Abend','clock-3'],['laut','sparkles'],['im Park','map-pin']]},
+    {name:'das Auto · P II', art:['das','das','dem'], noun:'Auto', part:'gekauft', end:['e','e','en'], rp:'das', rv:'gekauft wurde',
+     fill:[['gestern','clock-3'],['von meinem Vater','user-round'],['in Graz','map-pin']]},
+    {name:'der Mitarbeiter · P II', art:['der','den','dem'], noun:'Mitarbeiter', part:'geschätzt', end:['e','en','en'], rp:'der', rv:'geschätzt wird',
+     fill:[['seit Jahren','clock-3'],['von seinem Chef','user-round'],['sehr','sparkles']]}
+  ];
+  var CS = ['Nominativ','Akkusativ','Dativ'];
+  var bs = {b:2, f:[1], c:0};
+  var cBase = $('#cBase'), cFill = $('#cFill'), cCase = $('#cCase');
+  function drawFill(){
+    var B = BASE[bs.b];
+    cFill.innerHTML = B.fill.map(function(f,i){ return '<button type="button" data-i="'+i+'" aria-pressed="'+(bs.f.indexOf(i)>=0)+'"><svg class="ic"><use href="#i-'+f[1]+'"/></svg>'+f[0]+'</button>'; }).join('');
+    $$('button', cFill).forEach(function(b){
+      b.onclick = function(){ var i = +b.dataset.i, k = bs.f.indexOf(i); if(k>=0) bs.f.splice(k,1); else bs.f.push(i); b.setAttribute('aria-pressed', k<0); drawB(i, k<0); };
+    });
+  }
+  function drawB(changed, added){
+    var B = BASE[bs.b], c = bs.c;
+    var fills = B.fill.map(function(f,i){ return bs.f.indexOf(i)>=0 ? f[0] : null; }).filter(Boolean);
+    var part = B.part + B.end[c];
+    var st = $('#bStack'), cls = ['d1','d2','d3'];
+    var html = '<div class="ly top">' + B.art[c] + '</div>';
+    B.fill.forEach(function(f,i){ if(bs.f.indexOf(i)>=0) html += '<div class="ly det ' + cls[i] + '" data-f="'+i+'">' + f[0] + '</div>'; });
+    html += '<div class="ly pat">' + part + '</div><div class="ly bot">' + B.noun + '</div>';
+    st.innerHTML = html;
+    var attr = B.art[c] + ' ' + (fills.length ? fills.join(' ') + ' ' : '') + part + ' ' + B.noun;
+    $('#bAttr').innerHTML = B.art[c] + ' <b>' + (fills.length ? fills.join(' ') + ' ' : '') + part + '</b> ' + B.noun;
+    $('#bSay').dataset.say = attr;
+    $('#bRel').textContent = B.art[c] + ' ' + B.noun + ', ' + B.rp + ' ' + (fills.length ? fills.join(' ') + ' ' : '') + B.rv;
+    $('#bNote').textContent = CS[c] + ': артикль ' + B.art[c] + ', у причастия -' + B.end[c] + '. ' + (fills.length >= 3 ? 'Начинки много: в газете отлично, в разговоре бери Relativsatz.' : fills.length ? 'Слоёв ' + fills.length + '. Порядок: когда, как или кто, где.' : 'Простой бургер без начинки.');
+    if(G && !reduce){
+      if(changed != null && added){ var el = $('[data-f="'+changed+'"]', st); el && G.from(el, {y:-60, opacity:0, duration:.55, ease:'power3.out'}); }
+      else if(changed == null) G.from($$('.ly', st).reverse(), {y:-40, opacity:0, duration:.45, ease:'power3.out', stagger:.08});
+      G.fromTo('#bAttr', {opacity:.3}, {opacity:1, duration:.4});
+    }
+  }
+  if(cBase && cFill && cCase){
+    cBase.innerHTML = BASE.map(function(b,i){ return '<button type="button" data-i="'+i+'" aria-pressed="'+(i===bs.b)+'" lang="de">'+b.name+'</button>'; }).join('');
+    $$('button', cBase).forEach(function(b){ b.onclick = function(){ bs.b = +b.dataset.i; bs.f = [1]; $$('button', cBase).forEach(function(o){ o.setAttribute('aria-pressed', o===b); }); drawFill(); drawB(); }; });
+    cCase.innerHTML = CS.map(function(x,i){ return '<button type="button" data-i="'+i+'" aria-pressed="'+(i===bs.c)+'">'+x+'</button>'; }).join('');
+    $$('button', cCase).forEach(function(b){ b.onclick = function(){ bs.c = +b.dataset.i; $$('button', cCase).forEach(function(o){ o.setAttribute('aria-pressed', o===b); }); drawB(); }; });
+    drawFill(); drawB();
+  }
+
+  makeQuiz([
+    {q:'der laut ___ Mann', h:'Глагол: lachen. Он смеётся прямо сейчас.', o:['lachende','gelachte','lachend'], c:0, x:'Процесс → Partizip I: lachen + d. После der в Nominativ окончание -e. Без окончания перед существительным нельзя.'},
+    {q:'das gestern ___ Auto', h:'Глагол: kaufen. Машину уже купили.', o:['kaufende','gekaufte','gekauft'], c:1, x:'Результат → Partizip II: gekauft. После das окончание -e. (Машина не покупает сама себя, поэтому не kaufende.)'},
+    {q:'Die Firma sucht einen ___ Mitarbeiter.', h:'motiviert', o:['motivierte','motivierten','motivierter'], c:1, x:'Akkusativ мужского рода после einen: окончание -en, как у обычного прилагательного.'},
+    {q:'Das war ein in der Zeitung ___ Text.', h:'drucken', o:['gedruckter','gedruckte','gedruckten'], c:0, x:'После ein в мужском роде Nominativ окончание показывает прилагательное: -er.'},
+    {q:'Das Auto ist schon ___.', h:'reparieren', o:['repariert','gerepariert','reparierend'], c:0, x:'Глаголы на -ieren живут без ge-: repariert.'},
+    {q:'die im Wohnzimmer ___ Katze', h:'warten. Кошка ждёт.', o:['wartende','gewartete','wartenden'], c:0, x:'Ждёт сейчас, процесс: Partizip I. Nominativ после die: -e.'}
+  ], ['6 из 6. Мехмет ставит айран и кивает.', 'Почти. Ещё один заказ, и ты местный.', 'Мехмет вздыхает и режет лук. Загляни в шпаргалку и пройди тест ещё раз.']);
+
+
+  if(G){ window.addEventListener('load', function(){ ScrollTrigger.refresh(); }); if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ ScrollTrigger.refresh(); }); }
+}
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', xInit); else xInit();
+
+</script>
+
+
+
+</body></html>
