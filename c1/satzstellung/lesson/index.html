@@ -1,0 +1,1040 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Variationen der Satzstellung для C1: глагол на месте 2, инверсия, Topikalisierung, TeKaMoLo, Satzklammer, драматический порядок. Примеры и тест.">
+<meta property="og:title" content="Satzstellung: порядок слов как сцена">
+<meta property="og:description" content="Variationen der Satzstellung для C1: глагол на месте 2, инверсия, Topikalisierung, TeKaMoLo, Satzklammer, драматический порядок. Примеры и тест.">
+<meta name="theme-color" content="#E4E4E1">
+<link rel="icon" href="../media/logo.webp">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
+<title>Satzstellung: немецкий порядок слов как сцена · гайд C1</title>
+<link rel="preload" href="../assets/fonts/rubik-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/bagelfatone-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Bagel Fat One';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/bagelfatone-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300 700;font-display:swap;src:url(../assets/fonts/onest-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300 700;font-display:swap;src:url(../assets/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:800 900;font-display:swap;src:url(../assets/fonts/rubik-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:800 900;font-display:swap;src:url(../assets/fonts/rubik-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
+<script defer src="../assets/gsap-bundle.min.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Manrope:wght@400;600;700&display=swap">
+<style>
+/* ===== core (shared engine, restyled per site through tokens) ===== */
+:root{color-scheme:light;--gut:16px;--r:4px;--hl-rot:-1.2deg;--t-hero:clamp(34px,6.2vw,72px);--t-h2:clamp(27px,3.8vw,46px);--t-h3:clamp(19px,1.7vw,23px);--t-lede:clamp(18px,1.5vw,21px);--t-body:17px;--t-small:15px;--t-label:13px}
+@media (min-width:760px){:root{--gut:32px}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--t-body)/1.6 var(--f-body);-webkit-font-smoothing:antialiased;-webkit-hyphens:manual;hyphens:manual;overflow-wrap:break-word;font-variant-numeric:lining-nums}
+main{overflow-x:clip;position:relative}
+img,video{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:none}
+:focus-visible{outline:3px solid var(--focus,var(--a1));outline-offset:3px}
+h1,h2,h3,h4,h5{text-transform:none}
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.14em}
+.wrap{position:relative;z-index:1;max-width:1180px;margin-inline:auto;padding-inline:var(--gut)}
+section{position:relative;z-index:1;padding-block:60px;scroll-margin-top:62px}
+@media (min-width:760px){section{padding-block:96px}}
+.mega{font:var(--w-head,700) var(--t-hero)/1.18 var(--f-head);letter-spacing:-.01em;margin:0;text-wrap:balance}
+.mega.s{font-size:var(--t-h2)}
+.mega.xs{font-size:var(--t-h2);margin-top:52px}
+.mega .wd{display:inline-block}
+.hl{display:inline-block;padding:.02em .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone;margin-block:.04em;background:var(--hl-bg);color:var(--hl-ink);transform:rotate(var(--hl-rot))}
+.lede{font:400 var(--t-lede)/1.45 var(--f-body);color:var(--ink2);max-width:40ch;margin:20px 0 0}
+.copy{max-width:62ch}
+.copy p{margin:0 0 12px}
+.de{font-weight:700;color:inherit}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 14px;border-radius:999px;border:1.5px solid currentColor;font:600 var(--t-label)/1.1 var(--f-body);background:transparent;white-space:nowrap;transition:background .2s,color .2s,translate .2s}
+a.pill:hover,button.pill:hover{translate:0 -2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:var(--rb,999px);border:0;background:var(--btn-bg);color:var(--btn-ink);font:700 var(--t-body)/1 var(--f-body);text-align:center;transition:translate .2s,background .2s,color .2s,box-shadow .2s}
+.btn:hover{translate:0 -1px;background:color-mix(in srgb,var(--btn-bg) 86%,var(--ink))}
+.btn:active{translate:0 1px;scale:.985}
+.btn.alt{background:var(--btn2-bg);color:var(--btn2-ink)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.ghost:hover{background:color-mix(in srgb,currentColor 12%,transparent)}
+.btn.big{}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.say{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:0;background:var(--say-bg);color:var(--say-ink);flex:none;vertical-align:middle;transition:scale .15s,background .2s}
+.say:hover{background:var(--say-hover,var(--a1));color:var(--say-hover-ink,#fff)}
+.say svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.say.on{background:var(--a2);color:var(--on-a1)}
+.no-tts .say{display:none}
+.rv.in{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(30px)}}
+.stg.in>*{animation:pop .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*70ms)}
+@keyframes pop{from{transform:translateY(18px)}}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:30;background:var(--top-bg);color:var(--top-ink);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;transition:opacity .2s}
+.brand:hover{opacity:.75}
+.brand img{width:30px;height:30px}
+.brand b{font:var(--w-head,700) var(--t-h3)/1 var(--f-head)}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:var(--a2);transform-origin:left;transform:scaleX(0)}
+
+/* marquee */
+.band-wrap{position:relative;z-index:2;overflow:hidden;padding-block:30px}
+.band{background:var(--band-bg);color:var(--band-ink);padding-block:14px}
+.band.b2{background:var(--band2-bg);color:var(--band2-ink)}
+.track{display:flex;width:max-content;animation:slide 30s linear infinite}
+.band.b2 .track{animation-direction:reverse}
+.gs .track{animation:none}
+.track span{display:flex;align-items:center;gap:22px;padding-right:22px;font:var(--w-head,700) var(--t-h3)/1 var(--f-head);white-space:nowrap}
+.track .dot{width:.4em;height:.4em;flex:none}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* flip letters */
+.flip{display:inline-flex;perspective:400px}
+.fl{display:inline-grid}
+.fl i{grid-area:1/1;font-style:normal;transition:transform .55s cubic-bezier(.5,0,.2,1),opacity .45s;backface-visibility:hidden}
+.fl .fb{opacity:0;transform:rotateX(90deg) translateY(30%)}
+.flip.to .fl .fa{opacity:0;transform:rotateX(-90deg) translateY(-30%)}
+.flip.to .fl .fb{opacity:1;transform:none;color:var(--flip-to)}
+.flip span{white-space:pre}
+
+/* flow diagram */
+.flow{margin-top:26px;background:var(--card);padding:18px 14px;position:relative;border-radius:var(--r)}
+@media (min-width:760px){.flow{padding:28px}}
+.flow .fh{margin:0 0 14px;font:600 var(--t-small)/1.2 var(--f-body);color:var(--mute);display:flex;gap:8px;align-items:center}
+.fchip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.fq{font:700 var(--t-h3)/1.25 var(--f-body);background:var(--fq-bg);color:var(--fq-ink);padding:8px 14px;border-radius:var(--r);display:inline-block}
+.fa{font:700 var(--t-lede)/1.2 var(--f-body);color:var(--a1);opacity:0;transform:translateX(-10px);transition:all .4s}
+.fa.on{opacity:1;transform:none}
+.fn{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px}
+.fqq{border:1.5px dashed currentColor;border-radius:var(--r);padding:10px 12px;font:600 var(--t-small)/1.35 var(--f-body);display:flex;gap:8px;align-items:center;color:var(--ink2);transition:background .3s,transform .3s,color .3s}
+.fqq .ic{font-size:var(--t-lede)}
+.fy{display:flex;align-items:center;gap:6px;opacity:.28;transition:opacity .3s}
+.fy em{font:700 var(--t-label)/1 var(--f-body);font-style:normal;display:flex;align-items:center;gap:3px}
+.res{font:700 var(--t-small)/1.3 var(--f-body);padding:8px 10px;border-radius:var(--r);background:var(--a1);color:var(--on-a1);text-align:center;max-width:150px;transition:scale .4s cubic-bezier(.22,1,.36,1)}
+.res.gray{background:var(--mute);color:#fff}
+.fno{display:flex;align-items:center;gap:6px;height:28px;padding-left:22px;font:700 var(--t-small)/1 var(--f-body);color:var(--mute);transition:color .3s}
+.fno::before{content:"";width:2px;height:100%;background:currentColor}
+.fn.chk .fqq{border-style:solid;color:var(--ink);transform:scale(1.02)}
+.fn.miss .fqq{transform:none}
+.fn.hit .fqq{border-style:solid;background:var(--fq-bg);color:var(--fq-ink);border-color:var(--fq-bg)}
+.fn.hit .fy{opacity:1}
+.fn.hit .res{scale:1.04}
+.fno.on{color:var(--ink)}
+.fn.else{grid-template-columns:auto}
+.fn.else .res{max-width:none;background:transparent;color:var(--ink2);box-shadow:inset 0 0 0 1.5px currentColor}
+.fn.else.hit .res{background:var(--a1);color:var(--on-a1);box-shadow:none}
+
+/* example rows */
+.exl{margin-top:20px;border-top:1px solid var(--line)}
+.exl .row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.exl .row div{flex:1;min-width:0}
+.exl .row b{font:600 var(--t-body)/1.35 var(--f-body);display:block}
+.exl .row span{font-size:var(--t-small);color:var(--mute)}
+
+/* quiz */
+.quiz{margin-top:28px;background:var(--q-bg);color:var(--q-ink);padding:20px;position:relative;overflow:hidden;border-radius:var(--r)}
+@media (min-width:760px){.quiz{padding:32px}}
+.qbar{display:flex;gap:6px}
+.qbar i{flex:1;height:6px;border-radius:3px;background:var(--q-off);transition:background .3s}
+.qbar i.ok{background:var(--q-ok)}.qbar i.bad{background:var(--q-bad)}.qbar i.cur{background:var(--q-ink)}
+.qn{font:600 var(--t-label)/1 var(--f-body);opacity:.65;margin-top:18px}
+.qq{font:600 var(--t-h3)/1.25 var(--f-body);margin:10px 0 18px}
+.qq u{text-decoration:none;display:inline-block;min-width:2.4em;border-bottom:3px solid var(--q-ok);text-align:center;color:var(--q-ok)}
+.qo{display:grid;gap:8px}
+@media (min-width:600px){.qo{grid-template-columns:repeat(3,1fr)}}
+.qo button{display:flex;align-items:center;justify-content:center;min-height:56px;border:1.5px solid var(--q-line);background:transparent;color:inherit;padding:10px 14px;border-radius:var(--r);font:700 var(--t-lede)/1.15 var(--f-body);text-align:center;transition:translate .2s,background .2s,border-color .2s}
+.qo button:hover:not(:disabled){border-color:currentColor;translate:0 -2px}
+.qo button.ok{background:var(--q-ok);color:var(--q-okink);border-color:var(--q-ok)}
+.qo button.bad{background:var(--q-bad);color:#fff;border-color:var(--q-bad)}
+.qx{margin-top:16px;padding:14px 16px;border:1.5px solid var(--q-ok);border-radius:var(--r);font-size:var(--t-small);min-height:3.2em;display:flex;gap:10px;align-items:flex-start}
+.qx .ic{font-size:var(--t-h3);color:var(--q-ok);margin-top:1px}
+.qx.bad{border-color:var(--q-bad)}
+.qx.bad .ic{color:var(--q-bad)}
+.qnext{margin-top:16px}
+.qres .score{font:var(--w-head,700) var(--t-h2)/.9 var(--f-head);color:var(--q-ok);display:flex;align-items:center;gap:14px}
+.qres .score .ic{font-size:.5em}
+.conf{position:absolute;width:10px;height:14px;left:50%;top:40%;pointer-events:none;border-radius:2px}
+
+/* cheat sheet */
+.cheat{margin-top:26px;border-top:1.5px solid currentColor}
+.ch{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:14px 8px;border-bottom:1px solid var(--line);align-items:start;transition:background .2s}
+.ch:hover{background:var(--ch-hover)}
+.ch .ic{font-size:var(--t-h3);grid-row:1/span 2;color:var(--a1);margin-top:2px}
+@media (min-width:700px){.ch{grid-template-columns:34px 240px 1fr}.ch .ic{grid-row:auto}}
+.ch b{font:700 var(--t-body)/1.3 var(--f-body)}
+.ch span{font:400 var(--t-body)/1.45 var(--f-body)}
+.ch span i{font-style:normal;color:var(--a1);font-weight:700}
+
+/* outro / footer */
+.outro{background:var(--dark);color:var(--on-dark)}
+.outro .lede{color:inherit;opacity:.85}
+footer{position:relative;z-index:1;background:var(--dark);color:var(--on-dark);opacity:1;padding:28px 0 110px;font-size:var(--t-label)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;opacity:.7}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}
+}
+.flip.to .fl:has(.fb:empty),.flip:not(.to) .fl:has(.fa:empty){display:none}
+.outro .mega{font-size:var(--t-h2)}
+.stop:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* typography system (BRIEF, Типографика) */
+h1,h2,h3,.mega,.btn,button{-webkit-hyphens:manual;hyphens:manual;text-wrap:balance}
+p,li,dd,blockquote{text-wrap:pretty;max-width:66ch}
+.lede{max-width:48ch;line-height:1.48}
+@media (max-width:833px){p,li,dd,blockquote{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:8 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}}
+.qn,.qres .score,.drill-score,.prog,[class*="score"],[class*="count"]{font-variant-numeric:tabular-nums}
+.track i{font-style:normal}
+.mega,h3{max-width:100%;width:fit-content}
+.ch>span{max-width:62ch}
+.qq,.big-de{-webkit-hyphens:manual;hyphens:manual}
+
+/* ===== site 37: theatre stage ===== */
+:root{
+  --bg:#0D0D0D; --card:#1A1A1A; --ink:#FFF3C4; --ink2:#E9D9A6; --mute:#B8A890; --line:rgba(255,243,196,.18);
+  --velvet:#8B0000; --velvet2:#5C0000; --black:#0D0D0D; --light:#FFF3C4; --gold:#C9A227; --gold2:#E0B83A;
+  --a1:#C9A227; --a2:#C9A227; --on-a1:#0D0D0D;
+  --hl-bg:#FFF3C4; --hl-ink:#0D0D0D; --hl-rot:0deg;
+  --btn-bg:#C9A227; --btn-ink:#0D0D0D; --btn-sh:#8B0000; --rb:6px;
+  --say-bg:#C9A227; --say-ink:#0D0D0D; --say-hover:#FFF3C4; --say-hover-ink:#0D0D0D;
+  --top-bg:#0D0D0D; --top-ink:#FFF3C4;
+  --band-bg:#8B0000; --band-ink:#FFF3C4;
+  --flip-to:#C9A227; --fq-bg:#8B0000; --fq-ink:#FFF3C4;
+  --q-bg:#0D0D0D; --q-ink:#FFF3C4; --q-off:rgba(255,243,196,.22); --q-ok:#C9A227; --q-okink:#0D0D0D; --q-bad:#8B0000; --q-line:rgba(255,243,196,.4);
+  --ch-hover:#1A1A1A; --dark:#0D0D0D; --on-dark:#FFF3C4; --focus:#E0B83A;
+  --f-head:"Forum",Georgia,serif; --w-head:400;
+  --f-body:"Manrope","Helvetica Neue",Arial,sans-serif;
+  --r:10px;
+}
+body{letter-spacing:.01em}
+.mega{letter-spacing:0;line-height:1.18}
+.hl{border-radius:4px}
+.topbar .pill{color:var(--light)}
+a.pill:hover{background:var(--light);color:var(--black);border-color:var(--light)}
+.track .dot{color:var(--gold2)}
+.copy{margin-top:18px}
+.two{display:grid;gap:30px}
+@media (min-width:980px){.two{grid-template-columns:1fr 1fr;align-items:center;gap:56px}}
+.sub{margin:52px 0 0;font:var(--w-head) var(--t-h3)/1.25 var(--f-head)}
+.lit{--ink:#0D0D0D;--ink2:#2B2416;--mute:#5E5440;--line:rgba(13,13,13,.16);--card:#FFFFFF;--a1:#8B0000;--hl-bg:#8B0000;--hl-ink:#FFF3C4;--say-bg:#0D0D0D;--say-ink:#FFF3C4;--say-hover:#8B0000;--say-hover-ink:#FFF3C4;--focus:#8B0000;--btn-bg:#0D0D0D;--btn-ink:#FFF3C4;--ch-hover:#F6E7AE;background:var(--light);color:var(--ink);letter-spacing:0}
+.velvet{--ink:#FFF3C4;--ink2:#FFF3C4;--line:rgba(255,243,196,.25);--card:#5C0000;--a1:#E0B83A;--hl-bg:#E0B83A;--hl-ink:#0D0D0D;--say-bg:#E0B83A;--say-ink:#0D0D0D;--focus:#E0B83A;background:var(--velvet);color:var(--ink)}
+
+/* hero */
+.hero{padding-top:34px}
+.hero-grid{display:grid;gap:34px}
+@media (min-width:980px){.hero-grid{grid-template-columns:1fr 1fr;align-items:center}.hero{padding-top:64px}}
+.hero h1{font-size:var(--t-hero)}
+.meta .pill{color:var(--ink2);border-color:var(--line)}
+.meta .pill .ic{color:var(--gold2)}
+.stage{position:relative;background:var(--card);border-radius:18px;padding:44px 18px 18px;overflow:hidden;width:min(520px,100%);margin-inline:auto;border:1px solid var(--line)}
+.valance{position:absolute;left:0;right:0;top:0;height:26px;background:var(--velvet);border-bottom:3px solid var(--gold)}
+.curtain{position:absolute;top:26px;bottom:0;width:22px;background:var(--velvet2)}
+.curtain.l{left:0}.curtain.r{right:0}
+.boards{position:relative;padding:22px 18px 18px;border-radius:12px;background:#121212;margin-inline:10px}
+.beam{position:absolute;left:6%;top:6px;width:46%;height:86%;border-radius:50%;background:rgba(255,243,196,.08)}
+.slots{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.slot{display:flex;flex-direction:column;gap:6px;padding:10px 14px;border-radius:8px;border:1.5px solid var(--line)}
+.slot i{font:600 var(--t-label)/1 var(--f-body);font-style:normal;color:var(--mute)}
+.slot b{font:700 var(--t-lede)/1.2 var(--f-body)}
+.slot.s1{background:var(--light);color:var(--black);border-color:var(--light)}
+.slot.s1 i{color:#5E5440}
+.slot.s2{border-color:var(--gold);border-width:2px}
+.slot.s2 b{color:var(--gold2)}
+.st-note{position:relative;margin:14px 0 0;font-size:var(--t-small);line-height:1.5;color:var(--ink2)}
+.stage-btns{display:flex;gap:10px;align-items:center;margin:16px 10px 0}
+
+/* story */
+.acts{display:grid;gap:14px;margin-top:28px}
+@media (min-width:900px){.acts{grid-template-columns:repeat(3,1fr)}}
+.act{background:#FFFFFF;border:1.5px solid rgba(13,13,13,.16);border-radius:var(--r);padding:20px;transition:translate .2s,border-color .2s}
+.act:hover{translate:0 -2px;border-color:var(--velvet)}
+.act.dark-act{background:var(--black);color:var(--light);border-color:var(--black)}
+.act.dark-act b{color:var(--gold2)}
+.act-no{display:inline-flex;align-items:center;gap:6px;font:700 var(--t-label)/1 var(--f-body);color:var(--velvet)}
+.act.dark-act .act-no{color:var(--gold2)}
+.act h3{margin:10px 0 8px;font:var(--w-head) var(--t-h3)/1.25 var(--f-head)}
+.act p{margin:0;line-height:1.6}
+
+/* route */
+.route{display:grid;gap:10px;margin-top:26px}
+@media (min-width:760px){.route{grid-template-columns:1fr 1fr}}
+@media (min-width:1120px){.route{grid-template-columns:repeat(4,1fr)}}
+.stop{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:14px;border-radius:var(--r);border:1.5px solid var(--line);background:var(--card);transition:translate .2s,border-color .2s}
+.stop:hover{translate:0 -2px;border-color:var(--gold)}
+.stop .dot{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--velvet);color:var(--light);font:700 var(--t-lede)/1 var(--f-body);font-variant-numeric:tabular-nums}
+.stop b{display:block;font:700 var(--t-body)/1.3 var(--f-body);margin-bottom:2px}
+.stop>span:last-child{font-size:var(--t-small);color:var(--ink2);line-height:1.4}
+
+/* map */
+.map{display:grid;gap:8px;margin-top:26px;grid-template-columns:1fr 1fr}
+@media (min-width:900px){.map{grid-template-columns:1fr .8fr 2.2fr 1fr}}
+.zone{display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:var(--r);border:1.5px solid var(--line);background:var(--card)}
+.zone i{font:600 var(--t-label)/1.2 var(--f-body);font-style:normal;color:var(--mute)}
+.zone b{font:700 var(--t-lede)/1.3 var(--f-body)}
+.zone.z1{background:var(--light);color:var(--black);border-color:var(--light)}
+.zone.z1 i{color:#5E5440}
+.zone.z2{border:2px solid var(--gold)}
+.zone.z2 b{color:var(--gold2)}
+.zone.z3{grid-column:1/-1}
+@media (min-width:900px){.zone.z3{grid-column:auto}}
+.zone.z4{grid-column:1/-1;background:var(--velvet2);border-color:var(--velvet2)}
+@media (min-width:900px){.zone.z4{grid-column:auto}}
+.map-cap{display:flex;gap:12px;align-items:center;margin:16px 0 0;font-size:var(--t-small);line-height:1.5}
+
+/* spotlights */
+.spots{display:grid;gap:14px;margin-top:26px}
+@media (min-width:860px){.spots{grid-template-columns:repeat(3,1fr)}}
+.spot{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:var(--r);padding:20px;transition:translate .2s,border-color .2s}
+.spot:hover{translate:0 -2px;border-color:var(--velvet)}
+.spot .big{font-size:var(--t-h3);color:var(--velvet)}
+.spot h3{margin:10px 0 8px;font:var(--w-head) var(--t-h3)/1.25 var(--f-head)}
+.sp-de{margin:0;font:700 var(--t-body)/1.45 var(--f-body)}
+.sp-de b{color:var(--velvet)}
+.sp-ru{margin:6px 0 12px;font-size:var(--t-small);color:var(--ink2);line-height:1.5}
+.tip{display:flex;gap:12px;align-items:flex-start;margin:22px 0 0;padding:14px 16px;border-radius:var(--r);background:var(--card);border:1.5px solid var(--line);max-width:none}
+.tip .ic{font-size:var(--t-h3);color:var(--a1);margin-top:1px}
+.tip span{max-width:66ch;line-height:1.55}
+
+/* swap */
+.swapcard{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:20px 18px}
+.sw-head{display:flex;align-items:center;gap:8px;margin:0 0 12px;font:600 var(--t-small)/1.3 var(--f-body);color:var(--ink2)}
+.sw-head b{color:var(--gold2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border-radius:8px;background:#262626;font:700 var(--t-lede)/1 var(--f-body)}
+.chip[data-k="b"]{background:var(--light);color:var(--black)}
+.chip.v{border:2px solid var(--gold);background:transparent;color:var(--gold2)}
+.chip.plain{background:transparent;padding:0 4px}
+.sw-foot{display:flex;gap:12px;align-items:center;margin:16px 0 0;font-size:var(--t-small);line-height:1.5}
+
+/* cast */
+.cast{background:var(--black);color:var(--light);border-radius:14px;padding:20px 18px;display:grid;gap:14px}
+.cast-s{margin:0;font:700 var(--t-lede)/1.6 var(--f-body)}
+.gap{display:inline-block;min-width:2.4em;padding:0 8px;border-bottom:2px dashed var(--gold);color:var(--gold2)}
+.gap.on{border-bottom-style:solid}
+.cast-btns{display:flex;flex-wrap:wrap;gap:8px}
+.cb{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 14px;border-radius:8px;border:1.5px solid rgba(255,243,196,.4);background:transparent;color:var(--light);font:700 var(--t-body)/1 var(--f-body);transition:translate .15s,background .15s,border-color .15s}
+.cb:hover:not(:disabled){translate:0 -1px;border-color:var(--light)}
+.cb:active:not(:disabled){translate:0 1px}
+.cb em{font:700 var(--t-label)/1 var(--f-body);font-style:normal;padding:4px 7px;border-radius:4px;background:var(--velvet);color:var(--light)}
+.cb.done{background:var(--light);color:var(--black);border-color:var(--light);cursor:default}
+.cb.no{border-color:var(--velvet);background:var(--velvet2)}
+.cast-msg{margin:0;font:600 var(--t-small)/1.5 var(--f-body);color:var(--gold2)}
+.cast-foot{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.cast .btn.ghost{color:var(--light);min-height:48px}
+
+/* clamp */
+.clamp{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:20px 18px;display:grid;gap:12px}
+.cl-s{margin:0;font:700 var(--t-lede)/1.9 var(--f-body)}
+.wing{display:inline-block;padding:2px 10px;border-radius:6px;background:var(--velvet);color:var(--light)}
+.fill{display:inline-block;padding:0 6px;border-radius:6px;background:#262626;line-height:1.5}
+.cl-ru{margin:0;font-size:var(--t-small);line-height:1.5;color:var(--ink2)}
+.cl-btns{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+
+/* drama + goals */
+.drama{display:grid;gap:14px;margin-top:26px}
+@media (min-width:860px){.drama{grid-template-columns:repeat(3,1fr)}}
+.dm{background:var(--velvet2);border-radius:var(--r);padding:20px;border:1.5px solid transparent;transition:translate .2s,border-color .2s}
+.dm:hover{translate:0 -2px;border-color:var(--gold2)}
+.dm-de{margin:0;font:var(--w-head) var(--t-h3)/1.3 var(--f-head)}
+.dm-de b{color:var(--gold2);font-weight:400}
+.dm-ru{margin:8px 0 12px;font-size:var(--t-small);line-height:1.5}
+.goals{margin-top:18px;border-top:1.5px solid var(--line)}
+.goal{display:grid;gap:4px 16px;padding:14px 4px;border-bottom:1px solid var(--line);transition:background .2s}
+.goal:hover{background:var(--velvet2)}
+@media (min-width:860px){.goal{grid-template-columns:240px 200px 1fr;align-items:center}}
+.g-aim{display:flex;gap:8px;align-items:center;font:700 var(--t-body)/1.3 var(--f-body)}
+.g-aim .ic{color:var(--gold2)}
+.g-how{font-size:var(--t-small);color:var(--ink2)}
+.g-de{font:600 var(--t-body)/1.45 var(--f-body);color:var(--gold2)}
+
+/* drill */
+.drill{display:grid;gap:14px;margin-top:24px}
+@media (min-width:900px){.drill{grid-template-columns:1fr 1fr}}
+.dcard{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r);padding:18px 16px 16px;transition:translate .2s,border-color .2s}
+.dcard:hover{translate:0 -2px;border-color:var(--gold)}
+.dcard.solved{border-color:var(--gold)}
+.dtop{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.dno{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--velvet);color:var(--light);font:700 var(--t-small)/1 var(--f-body);font-variant-numeric:tabular-nums}
+.dtask{font:600 var(--t-label)/1.3 var(--f-body);padding:6px 10px;border-radius:999px;background:#262626;color:var(--ink2)}
+.ds{margin:0 0 12px;font:700 var(--t-lede)/1.45 var(--f-body)}
+.dopts{display:grid;gap:8px}
+.dopts button{display:flex;align-items:center;justify-content:flex-start;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);background:transparent;border-radius:8px;font:600 var(--t-body)/1.4 var(--f-body);text-align:left;transition:background .15s,border-color .15s,translate .15s}
+.dopts button:hover:not(:disabled){border-color:var(--light);translate:0 -1px}
+.dopts button:active:not(:disabled){translate:0 1px}
+.dopts button.ok{background:var(--gold);border-color:var(--gold);color:var(--black)}
+.dopts button.bad{background:var(--velvet);border-color:var(--velvet);color:var(--light)}
+.dopts button:disabled{cursor:default}
+.dans{display:flex;gap:10px;align-items:flex-start;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:var(--t-small);line-height:1.5}
+.dans[hidden]{display:none}
+.dans .ic{font-size:var(--t-lede);color:var(--gold2);margin-top:2px}
+.drill-score{margin:18px 0 0;font:700 var(--t-lede)/1.3 var(--f-body);color:var(--gold2)}
+
+/* quiz, cheat, outro */
+.quiz{border-radius:14px}
+.quiz .btn{--btn-bg:#C9A227;--btn-ink:#0D0D0D;--ink:#0D0D0D}
+.quiz .btn.ghost{color:var(--light)}
+.quiz .qx{border-color:var(--q-ok)}
+.cheat{border-color:var(--gold)}
+.ch .ic{color:var(--gold2)}
+.ch span i{color:var(--gold2)}
+.outro{background:var(--velvet)}
+.outro .hl{background:var(--light);color:var(--black)}
+.outro .btn{--btn-bg:#FFF3C4;--btn-ink:#0D0D0D;--ink:#0D0D0D}
+.outro .btn.ghost{color:var(--light)}
+footer{background:var(--black);border-top:1px solid var(--line)}
+.mega.s,.outro .mega{font-size:var(--t-h2)}
+.brand img{background:var(--light);border-radius:50%;padding:3px;box-sizing:content-box;width:26px;height:26px}
+.hero .hl{display:inline}
+.cast{--ink:#FFF3C4;--ink2:#E9D9A6;--say-bg:#C9A227;--say-ink:#0D0D0D;--say-hover:#FFF3C4;--say-hover-ink:#0D0D0D;--focus:#E0B83A}
+
+</style>
+
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mk" viewBox="0 0 24 24"><path d="M12 2l2.6 6.6L21 9.3l-5 4.5 1.5 6.9L12 17l-5.5 3.7L8 13.8 3 9.3l6.4-.7Z" fill="currentColor"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+<symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="i-list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
+<symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol>
+<symbol id="i-drama" viewBox="0 0 24 24"><path d="M10 11h.01"/><path d="M14 6h.01"/><path d="M18 6h.01"/><path d="M6.5 13.1h.01"/><path d="M22 5c0 9-4 12-6 12s-6-3-6-12c0-2 2-3 6-3s6 1 6 3"/><path d="M17.4 9.9c-.8.8-2 .8-2.8 0"/><path d="M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7"/><path d="M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4"/></symbol>
+<symbol id="i-signpost" viewBox="0 0 24 24"><path d="M12 13v8"/><path d="M12 3v3"/><path d="M18 6a2 2 0 0 1 1.387.56l2.307 2.22a1 1 0 0 1 0 1.44l-2.307 2.22A2 2 0 0 1 18 13H6a2 2 0 0 1-1.387-.56l-2.306-2.22a1 1 0 0 1 0-1.44l2.306-2.22A2 2 0 0 1 6 6z"/></symbol>
+<symbol id="i-shuffle" viewBox="0 0 24 24"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></symbol>
+<symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></symbol>
+<symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-cloud-rain" viewBox="0 0 24 24"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M16 14v6"/><path d="M8 14v6"/><path d="M12 16v6"/></symbol>
+<symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+<symbol id="i-arrow-left-right" viewBox="0 0 24 24"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></symbol>
+<symbol id="i-undo-2" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+<symbol id="i-list-ordered" viewBox="0 0 24 24"><path d="M10 12h11"/><path d="M10 18h11"/><path d="M10 6h11"/><path d="M4 10h2"/><path d="M4 6h1v4"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></symbol>
+<symbol id="i-anchor" viewBox="0 0 24 24"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/></symbol>
+<symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-brackets" viewBox="0 0 24 24"><path d="M16 3h3v18h-3"/><path d="M8 21H5V3h3"/></symbol>
+<symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+<symbol id="i-clipboard-list" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-circle-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="../media/logo.webp" alt="Stellas" width="30" height="30"><b>stellas</b></a>
+    <nav class="pills" style="margin:0" aria-label="Быстрые ссылки">
+      <a class="pill" href="#quiz"><svg class="ic"><use href="#i-trophy"/></svg> Тест</a>
+    </nav>
+  </div>
+  <i class="prog" id="prog"></i>
+</header>
+
+<main id="top" lang="ru">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1 class="mega">Глагол держит место 2, <span class="hl">остальные меняются ролями</span></h1>
+      <p class="lede">Немецкое предложение = сцена. Глагол стоит на втором месте и никуда не уходит. Всё остальное можно выкатить под прожектор: время, место, причину, даже объект. Так в немецком ставят акцент, контраст и драму.</p>
+      <div class="pills meta"><span class="pill"><svg class="ic"><use href="#i-graduation-cap"/></svg> Уровень C1</span><span class="pill"><svg class="ic"><use href="#i-list-checks"/></svg> 6 вопросов</span><span class="pill"><svg class="ic"><use href="#i-timer"/></svg> 12 минут</span></div>
+      <div class="cta-row">
+        <a class="btn" href="#idea"><svg class="ic"><use href="#i-drama"/></svg> На сцену</a>
+        <a class="btn ghost" href="#route"><svg class="ic"><use href="#i-signpost"/></svg> Маршрут</a>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <div class="valance" aria-hidden="true"></div>
+      <div class="curtain l" aria-hidden="true"></div><div class="curtain r" aria-hidden="true"></div>
+      <div class="boards">
+        <div class="beam" aria-hidden="true"></div>
+        <div class="slots" lang="de" aria-live="polite">
+          <span class="slot s1"><i>место 1</i><b id="stV">Ich</b></span>
+          <span class="slot s2"><i>место 2</i><b>lese</b></span>
+          <span class="slot s3"><i>дальше</i><b id="stR">heute ein Buch.</b></span>
+        </div>
+        <p class="st-note" id="stNote">Нейтрально: подлежащее впереди, SVO.</p>
+      </div>
+      <div class="stage-btns">
+        <button type="button" class="btn" id="stBtn"><svg class="ic"><use href="#i-shuffle"/></svg> Сменить актёра</button>
+        <button type="button" class="say" id="stSay" data-say="Ich lese heute ein Buch." aria-label="Послушать предложение"><svg><use href="#i-volume-2"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story lit" id="story">
+  <div class="wrap">
+    <h2 class="mega s">Одна реплика <span class="hl">в театре Оттакринга</span></h2>
+    <div class="acts stg">
+      <article class="act">
+        <span class="act-no"><svg class="ic"><use href="#i-ticket"/></svg> Акт 1</span>
+        <h3>Афиша</h3>
+        <p>У меня была соседка в Вене. Соседка играла в любительском театре в Оттакринге. В театре не хватало актёра на одну реплику. Реплику дали мне.</p>
+      </article>
+      <article class="act dark-act">
+        <span class="act-no"><svg class="ic"><use href="#i-megaphone"/></svg> Акт 2</span>
+        <h3>Репетиция</h3>
+        <p>Реплика была: <b lang="de">Gestern habe ich ihn gesehen.</b> Я выхожу и говорю: <b lang="de">Gestern ich habe ihn gesehen.</b> Режиссёр говорит: стоп. Я говорю: что не так? Он говорит: глагол на второе место, или со сцены.</p>
+      </article>
+      <article class="act">
+        <span class="act-no"><svg class="ic"><use href="#i-eye"/></svg> Акт 3</span>
+        <h3>Премьера</h3>
+        <p>На премьере я сказал правильно. Зал ничего не заметил. Режиссёр заметил и кивнул. Лучшая рецензия в моей жизни.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="route-sec" id="route">
+  <div class="wrap">
+    <h2 class="mega s">Программка <span class="hl">спектакля</span></h2>
+    <div class="route">
+      <a class="stop" href="#idea"><span class="dot">1</span><span><b>Главное правило</b>Глагол на месте 2</span></a>
+      <a class="stop" href="#inversion"><span class="dot">2</span><span><b>SVO и инверсия</b>Время, место, причина впереди</span></a>
+      <a class="stop" href="#topik"><span class="dot">3</span><span><b>Topikalisierung</b>Объект под прожектор</span></a>
+      <a class="stop" href="#tekamolo"><span class="dot">4</span><span><b>TeKaMoLo</b>Порядок в середине</span></a>
+      <a class="stop" href="#klammer"><span class="dot">5</span><span><b>Satzklammer</b>Глагол разрывает фразу</span></a>
+      <a class="stop" href="#drama"><span class="dot">6</span><span><b>Драма и цели</b>Эффектный выход</span></a>
+      <a class="stop" href="#practice"><span class="dot">7</span><span><b>Упражнение</b>Пять перестановок</span></a>
+      <a class="stop" href="#quiz"><span class="dot">8</span><span><b>Тест и шпаргалка</b>Шесть вопросов</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="band-wrap" aria-hidden="true"><div class="band"><div class="track">
+  <span><i>Vorfeld</i> <svg class="dot"><use href="#mk"/></svg> <i>Verb auf Position 2</i> <svg class="dot"><use href="#mk"/></svg> <i>Mittelfeld</i> <svg class="dot"><use href="#mk"/></svg> <i>TeKaMoLo</i> <svg class="dot"><use href="#mk"/></svg> <i>Satzklammer</i> <svg class="dot"><use href="#mk"/></svg> <i>Topikalisierung</i> <svg class="dot"><use href="#mk"/></svg></span>
+  <span><i>Vorfeld</i> <svg class="dot"><use href="#mk"/></svg> <i>Verb auf Position 2</i> <svg class="dot"><use href="#mk"/></svg> <i>Mittelfeld</i> <svg class="dot"><use href="#mk"/></svg> <i>TeKaMoLo</i> <svg class="dot"><use href="#mk"/></svg> <i>Satzklammer</i> <svg class="dot"><use href="#mk"/></svg> <i>Topikalisierung</i> <svg class="dot"><use href="#mk"/></svg></span>
+</div></div></div>
+
+<section id="idea">
+  <div class="wrap">
+    <h2 class="mega s">Карта сцены: <span class="hl">кто где стоит</span></h2>
+    <div class="copy rv">
+      <p>Порядок слов в немецком больше, чем “подлежащее, сказуемое, дополнение”. Переставляя слова, ты меняешь фокус, добавляешь драму или подчёркиваешь время, место и причину.</p>
+      <p>Главное правило одно: <b>в главном предложении спрягаемый глагол всегда на втором месте</b>. Всё остальное крутится. Место 1 = авансцена под прожектором (Vorfeld). Дальше середина сцены (Mittelfeld). Вторая часть сказуемого уходит в кулису, в самый конец.</p>
+    </div>
+    <div class="map rv" id="map" lang="de">
+      <div class="zone z1"><i>Vorfeld · место 1</i><b>Gestern</b></div>
+      <div class="zone z2"><i>Verb · место 2</i><b>hat</b></div>
+      <div class="zone z3"><i>Mittelfeld</i><b>er in Berlin ein neues Auto</b></div>
+      <div class="zone z4"><i>конец · кулиса</i><b>gekauft.</b></div>
+    </div>
+    <p class="map-cap rv"><button type="button" class="say" data-say="Gestern hat er in Berlin ein neues Auto gekauft." aria-label="Послушать пример"><svg><use href="#i-volume-2"/></svg></button><span>Вчера он купил в Берлине новую машину. Прожектор на <b lang="de">Gestern</b>, глагол <b lang="de">hat</b> на своём месте.</span></p>
+  </div>
+</section>
+
+<section id="inversion" class="lit">
+  <div class="wrap">
+    <h2 class="mega s">SVO и инверсия: <span class="hl">кто выходит первым</span></h2>
+    <p class="lede">Стандарт = Subjekt, Verb, Objekt: <span lang="de">Ich lese ein Buch.</span> Так пишут нейтрально и в учебниках. Поставь на место 1 время, место или причину, и подлежащее уйдёт за глагол.</p>
+    <div class="spots stg">
+      <article class="spot">
+        <svg class="ic big"><use href="#i-clock"/></svg>
+        <h3>Время</h3>
+        <p class="sp-de" lang="de"><b>Heute</b> gehe ich ins Kino.</p>
+        <p class="sp-ru">Сегодня я иду в кино.</p>
+        <button type="button" class="say" data-say="Heute gehe ich ins Kino." aria-label="Послушать: время"><svg><use href="#i-volume-2"/></svg></button>
+      </article>
+      <article class="spot">
+        <svg class="ic big"><use href="#i-map-pin"/></svg>
+        <h3>Место</h3>
+        <p class="sp-de" lang="de"><b>In Berlin</b> findet die Konferenz statt.</p>
+        <p class="sp-ru">В Берлине проходит конференция.</p>
+        <button type="button" class="say" data-say="In Berlin findet die Konferenz statt." aria-label="Послушать: место"><svg><use href="#i-volume-2"/></svg></button>
+      </article>
+      <article class="spot">
+        <svg class="ic big"><use href="#i-cloud-rain"/></svg>
+        <h3>Причина</h3>
+        <p class="sp-de" lang="de"><b>Wegen des Wetters</b> bleiben wir zu Hause.</p>
+        <p class="sp-ru">Из-за погоды мы остаёмся дома.</p>
+        <button type="button" class="say" data-say="Wegen des Wetters bleiben wir zu Hause." aria-label="Послушать: причина"><svg><use href="#i-volume-2"/></svg></button>
+      </article>
+    </div>
+    <p class="tip rv"><svg class="ic"><use href="#i-lightbulb"/></svg><span>Инверсия живёт в письмах и новостях. Пять предложений подряд с Ich в начале читаются как пять одинаковых выходов одного актёра. Зритель зевает.</span></p>
+  </div>
+</section>
+
+<section id="topik">
+  <div class="wrap two">
+    <div>
+      <h2 class="mega s">Topikalisierung: <span class="hl">объект под прожектор</span></h2>
+      <div class="copy rv">
+        <p>На место 1 можно вывести даже объект или дополнение. Так выделяют главное: <span lang="de"><b>Dieses Buch</b> habe ich schon dreimal gelesen.</span> Эту книгу я уже трижды читал.</p>
+        <p>Работает для контраста: <span lang="de"><b>Den Film</b> mag ich, das Buch aber nicht.</span> Фильм нравится, книга нет. (Режиссёр обиделся, автор книги тоже.)</p>
+      </div>
+    </div>
+    <div class="swapcard rv" data-swap data-labels="подлежащее впереди|объект под прожектором">
+      <p class="sw-head"><svg class="ic"><use href="#i-arrow-left-right"/></svg> Сейчас: <b data-swl>подлежащее впереди</b></p>
+      <div class="chips" lang="de">
+        <span class="chip" data-k="a">Ich</span>
+        <span class="chip v">habe</span>
+        <span class="chip" data-k="b">dieses Buch</span>
+        <span class="chip plain">schon dreimal gelesen.</span>
+      </div>
+      <p class="sw-foot"><button type="button" class="say" data-say="Dieses Buch habe ich schon dreimal gelesen." aria-label="Послушать пример"><svg><use href="#i-volume-2"/></svg></button><span>Глагол <b lang="de">habe</b> не двигается. Меняются только актёры вокруг него.</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="tekamolo" class="lit">
+  <div class="wrap two">
+    <div>
+      <h2 class="mega s">TeKaMoLo: <span class="hl">порядок в середине</span></h2>
+      <div class="copy rv">
+        <p>В середине сцены обстоятельства выходят по очереди: <b>Te</b>mporal (когда), <b>Ka</b>usal (почему), <b>Mo</b>dal (как), <b>Lo</b>kal (куда, где).</p>
+        <p>Иногда ради стиля порядок меняют, но так, чтобы фраза читалась. Расставь четырёх актёров по очереди: нажимай в порядке Te, Ka, Mo, Lo.</p>
+      </div>
+    </div>
+    <div class="cast rv" id="cast">
+      <p class="cast-s" lang="de" id="castS">Ich fahre <span class="gap">…</span> <span class="gap">…</span> <span class="gap">…</span> <span class="gap">…</span>.</p>
+      <div class="cast-btns" id="castBtns"></div>
+      <p class="cast-msg" id="castMsg" aria-live="polite">Кто выходит первым? Когда.</p>
+      <div class="cast-foot"><button type="button" class="say" id="castSay" data-say="Ich fahre morgen wegen eines Termins mit dem Auto nach München." aria-label="Послушать готовое предложение"><svg><use href="#i-volume-2"/></svg></button><button type="button" class="btn ghost" id="castReset"><svg class="ic"><use href="#i-undo-2"/></svg> Заново</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="klammer">
+  <div class="wrap two">
+    <div>
+      <h2 class="mega s">Satzklammer: <span class="hl">глагол разрывает фразу</span></h2>
+      <div class="copy rv">
+        <p>Сказуемое из двух частей встаёт как две кулисы: <b lang="de">hat</b> на месте 2, <b lang="de">gekauft</b> в самом конце. Между ними вся начинка.</p>
+        <p>В сложных текстах начинка бывает огромной. Добавляй актёров и смотри, как растягивается сцена. Следи, чтобы читатель дождался второй кулисы.</p>
+      </div>
+    </div>
+    <div class="clamp rv" id="clamp">
+      <p class="cl-s" lang="de"><span class="wing">Er hat</span> <span id="clFill"><span class="fill">gestern</span> <span class="fill">in Berlin</span></span> <span class="fill">ein neues Auto</span> <span class="wing">gekauft.</span></p>
+      <p class="cl-ru" id="clRu">Он вчера в Берлине купил новую машину.</p>
+      <div class="cl-btns">
+        <button type="button" class="btn" id="clAdd"><svg class="ic"><use href="#i-plus"/></svg> Добавить начинку</button>
+        <button type="button" class="say" id="clSay" data-say="Er hat gestern in Berlin ein neues Auto gekauft." aria-label="Послушать предложение"><svg><use href="#i-volume-2"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="drama" class="velvet">
+  <div class="wrap">
+    <h2 class="mega s">Драматический выход: <span class="hl">эффект с первого слова</span></h2>
+    <p class="lede">В художественной речи и на эмоциях фразу начинают с обстоятельства, дополнения или даже с причастия. Глагол всё равно второй.</p>
+    <div class="drama stg">
+      <article class="dm"><p class="dm-de" lang="de"><b>Plötzlich</b> stand er vor mir.</p><p class="dm-ru">Вдруг он оказался передо мной.</p><button type="button" class="say" data-say="Plötzlich stand er vor mir." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></article>
+      <article class="dm"><p class="dm-de" lang="de"><b>Gefallen</b> hat mir der Film nicht.</p><p class="dm-ru">Фильм мне не понравился. Причастие впереди, как пощёчина.</p><button type="button" class="say" data-say="Gefallen hat mir der Film nicht." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></article>
+      <article class="dm"><p class="dm-de" lang="de"><b>Plötzlich</b> kam er herein.</p><p class="dm-ru">Вдруг он вошёл. Стильная подача для рассказа.</p><button type="button" class="say" data-say="Plötzlich kam er herein." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></article>
+    </div>
+    <h3 class="sub">Какой приём под какую цель</h3>
+    <div class="goals">
+      <div class="goal"><span class="g-aim"><svg class="ic"><use href="#i-clock"/></svg>Акцент на времени</span><span class="g-how">Инверсия с Temporal</span><span class="g-de" lang="de">Heute gehe ich ins Kino.</span></div>
+      <div class="goal"><span class="g-aim"><svg class="ic"><use href="#i-map-pin"/></svg>Акцент на месте</span><span class="g-how">Инверсия с Lokal</span><span class="g-de" lang="de">In Berlin findet die Messe statt.</span></div>
+      <div class="goal"><span class="g-aim"><svg class="ic"><use href="#i-film"/></svg>Контраст</span><span class="g-how">Topikalisierung</span><span class="g-de" lang="de">Diesen Film mag ich, das Buch nicht.</span></div>
+      <div class="goal"><span class="g-aim"><svg class="ic"><use href="#i-zap"/></svg>Стильная подача</span><span class="g-how">Dramatische Form</span><span class="g-de" lang="de">Plötzlich kam er herein.</span></div>
+      <div class="goal"><span class="g-aim"><svg class="ic"><use href="#i-list-ordered"/></svg>Логичная структура</span><span class="g-how">TeKaMoLo</span><span class="g-de" lang="de">Ich fahre morgen wegen der Arbeit mit dem Zug nach Köln.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="practice">
+  <div class="wrap">
+    <h2 class="mega s">Упражнение: <span class="hl">пять перестановок</span></h2>
+    <p class="lede">Перед тобой предложение в стандартном порядке и задача. Выбери вариант, который ставит акцент и не ломает немецкий.</p>
+    <div class="drill" id="drill"></div>
+    <p class="drill-score" id="drillScore" aria-live="polite">Сыграно 0 из 5</p>
+  </div>
+</section>
+
+<section id="quiz" class="quiz-sec lit">
+  <div class="wrap">
+    <h2 class="mega s">Тест на <span class="hl">шесть вопросов</span></h2>
+    <p class="lede">Инверсия, топикализация, TeKaMoLo, рамка и драма. Разбор после каждого ответа.</p>
+    <div class="quiz rv" id="qz"></div>
+  </div>
+</section>
+
+<section id="cheat">
+  <div class="wrap">
+    <h2 class="mega s">Шпаргалка: <span class="hl">вся программка</span></h2>
+    <div class="cheat">
+      <div class="ch"><svg class="ic"><use href="#i-anchor"/></svg><b>Главное правило</b><span>Спрягаемый глагол в главном предложении на месте 2. Всегда.</span></div>
+      <div class="ch"><svg class="ic"><use href="#i-book-open"/></svg><b lang="de">SVO</b><span>Нейтрально: <i lang="de">Ich lese ein Buch.</i></span></div>
+      <div class="ch"><svg class="ic"><use href="#i-clock"/></svg><b>Инверсия</b><span>Время, место, причина на месте 1, подлежащее за глаголом: <i lang="de">Heute gehe ich ins Kino.</i></span></div>
+      <div class="ch"><svg class="ic"><use href="#i-film"/></svg><b lang="de">Topikalisierung</b><span>Объект впереди ради акцента и контраста: <i lang="de">Den Film mag ich, das Buch aber nicht.</i></span></div>
+      <div class="ch"><svg class="ic"><use href="#i-list-ordered"/></svg><b lang="de">TeKaMoLo</b><span>Когда, почему, как, куда: <i lang="de">morgen wegen eines Termins mit dem Auto nach München</i>.</span></div>
+      <div class="ch"><svg class="ic"><use href="#i-brackets"/></svg><b lang="de">Satzklammer</b><span>Части сказуемого по краям, начинка внутри: <i lang="de">hat … gekauft</i>.</span></div>
+      <div class="ch"><svg class="ic"><use href="#i-zap"/></svg><b>Драма</b><span>Обстоятельство или причастие впереди: <i lang="de">Gefallen hat mir der Film nicht.</i></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="outro">
+  <div class="wrap">
+    <h2 class="mega">Глагол держит сцену. <span class="hl">Остальные играют роли.</span></h2>
+    <p class="lede">Выбирай, кого вывести под прожектор, и следи, чтобы глагол стоял вторым. Вернись через три дня и пройди тест ещё раз.</p>
+    <div class="cta-row"><a class="btn" href="#quiz"><svg class="ic"><use href="#i-rotate-ccw"/></svg> К тесту</a><a class="btn ghost" href="#cheat"><svg class="ic"><use href="#i-clipboard-list"/></svg> Шпаргалка</a></div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><span>Stellas · немецкий без воды</span><span>Гайд: Variationen der Satzstellung · 2026</span></div></footer>
+
+<script>
+window.QUIZ = {
+  hint: 'Найди глагол. Он должен стоять вторым, кто бы ни вышел первым.',
+  hintIcon: 'i-lightbulb',
+  colors: ['#C9A227','#8B0000','#FFF3C4','#E0B83A'],
+  msgs: ['Шесть из шести. Режиссёр кивает, зал встаёт.', 'Почти премьера. Проверь TeKaMoLo и рамку hat … gekauft.', 'Пока репетиция. Пройди программку ещё раз и выходи снова.'],
+  items: [
+    {q:'Heute ___ ins Kino.', o:['gehe ich','ich gehe','gehen ich'], c:0, x:'Heute на месте 1, глагол gehe второй, ich уходит за него. Инверсия.'},
+    {q:'Wegen des Wetters ___ zu Hause.', o:['wir bleiben','bleiben wir','bleiben uns'], c:1, x:'Причина впереди, глагол bleiben на месте 2, подлежащее wir третье.'},
+    {q:'Dieses Buch ___ schon dreimal gelesen.', o:['ich habe','hat ich','habe ich'], c:2, x:'Topikalisierung: объект на месте 1, глагол habe второй. (Книга довольна, ей дали главную роль.)'},
+    {q:'По схеме TeKaMoLo: Ich fahre morgen ___ nach München.', o:['wegen eines Termins mit dem Auto','mit dem Auto wegen eines Termins','nach dem Auto wegen Termin'], c:0, x:'Te morgen, Ka wegen eines Termins, Mo mit dem Auto, Lo nach München. Базовый порядок без перестановок.'},
+    {q:'Er hat gestern in Berlin ein neues Auto ___.', o:['kaufte','gekauft','kauft'], c:1, x:'Satzklammer: hat на месте 2, причастие gekauft в самом конце, начинка между ними.'},
+    {q:'___ hat mir der Film nicht.', o:['Gefällt','Gefiel','Gefallen'], c:2, x:'Драматический выход: причастие Gefallen на месте 1, hat второй. Фильм мне не понравился, и все это услышали.'}
+  ]
+};
+
+window.siteInit = function(api){
+  var G = api.G, reduce = api.reduce, $ = api.$, $$ = api.$$, say = api.say, whenVisible = api.whenVisible;
+
+  function swapNodes(a, b){
+    var t = document.createElement('span');
+    a.parentNode.insertBefore(t, a); b.parentNode.insertBefore(a, b); t.parentNode.insertBefore(b, t); t.remove();
+  }
+
+  /* hero stage */
+  var S = [
+    {v:'Ich', r:'heute ein Buch.', n:'Нейтрально: подлежащее впереди, SVO.'},
+    {v:'Heute', r:'ich ein Buch.', n:'Инверсия: время под прожектором, ich ушёл за глагол.'},
+    {v:'Ein Buch', r:'ich heute.', n:'Topikalisierung: объект впереди, акцент на книге.'}
+  ];
+  var si = 0, stV = $('#stV'), stR = $('#stR'), stN = $('#stNote'), stSay = $('#stSay'), stBtn = $('#stBtn');
+  function showStage(anim){
+    var s = S[si];
+    stV.textContent = s.v; stR.textContent = s.r; stN.textContent = s.n;
+    stSay.dataset.say = s.v + ' lese ' + s.r;
+    if(anim && G && !reduce){ G.fromTo([stV, stR], {y:14}, {y:0, duration:.45, ease:'power3.out', stagger:.08}); }
+  }
+  if(stBtn) stBtn.addEventListener('click', function(){ si = (si + 1) % S.length; showStage(true); });
+  if(G && !reduce){ G.from('.slot', {y:18, duration:.6, ease:'power3.out', stagger:.1, delay:.2}); }
+
+  /* swap card */
+  $$('[data-swap]').forEach(function(card){
+    var box = $('.chips', card), lbl = $('[data-swl]', card), names = (card.dataset.labels || '|').split('|'), st = 0, t = null;
+    function swap(animate){
+      var a = $('[data-k="a"]', box), b = $('[data-k="b"]', box);
+      var ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+      swapNodes(a, b);
+      // capitalisation follows the slot
+      var first = box.firstElementChild;
+      [a, b].forEach(function(x){ var w = x.textContent; x.textContent = x === first ? w.charAt(0).toUpperCase() + w.slice(1) : (w === 'Ich' ? 'ich' : w.charAt(0).toLowerCase() + w.slice(1)); });
+      st = 1 - st; if(lbl) lbl.textContent = names[st];
+      if(animate && G){
+        var na = a.getBoundingClientRect(), nb = b.getBoundingClientRect();
+        G.fromTo(a, {x:ra.left - na.left, y:ra.top - na.top}, {x:0, y:0, duration:.7, ease:'power3.inOut'});
+        G.fromTo(b, {x:rb.left - nb.left, y:rb.top - nb.top}, {x:0, y:0, duration:.7, ease:'power3.inOut'});
+      }
+    }
+    if(reduce || !G){ swap(false); return; }
+    whenVisible(card, function(){ if(t) return; t = setInterval(function(){ swap(true); }, 2600); }, function(){ clearInterval(t); t = null; });
+  });
+
+  /* TeKaMoLo casting */
+  var CAST = [{k:2, t:'mit dem Auto', g:'Mo'}, {k:0, t:'morgen', g:'Te'}, {k:3, t:'nach München', g:'Lo'}, {k:1, t:'wegen eines Termins', g:'Ka'}];
+  var HINT = ['Кто выходит первым? Когда.', 'Дальше почему.', 'Теперь как.', 'И последний: куда.'];
+  var cb = $('#castBtns'), cs = $('#castS'), cm = $('#castMsg'), step = 0;
+  function castDraw(){
+    step = 0;
+    cs.innerHTML = 'Ich fahre <span class="gap">…</span> <span class="gap">…</span> <span class="gap">…</span> <span class="gap">…</span>.';
+    cb.innerHTML = CAST.map(function(c){ return '<button type="button" class="cb" lang="de" data-k="' + c.k + '"><em>' + c.g + '</em>' + c.t + '</button>'; }).join('');
+    cm.textContent = HINT[0];
+    $$('.cb', cb).forEach(function(b){
+      b.addEventListener('click', function(){
+        var k = +b.dataset.k;
+        if(k !== step){
+          b.classList.add('no'); setTimeout(function(){ b.classList.remove('no'); }, 500);
+          if(G && !reduce) G.fromTo(b, {x:-6}, {x:0, duration:.45, ease:'power3.out'});
+          cm.textContent = 'Не тот выход. ' + HINT[step]; return;
+        }
+        var gap = $$('.gap', cs)[step]; gap.textContent = CAST.filter(function(c){ return c.k === k; })[0].t; gap.classList.add('on');
+        b.classList.add('done'); b.disabled = true;
+        if(G && !reduce) G.fromTo(gap, {y:-10}, {y:0, duration:.4, ease:'power3.out'});
+        step++;
+        if(step === 4){ cm.textContent = 'Te, Ka, Mo, Lo: все на своих местах.'; say('Ich fahre morgen wegen eines Termins mit dem Auto nach München.'); }
+        else cm.textContent = HINT[step];
+      });
+    });
+  }
+  if(cb && cs){ castDraw(); $('#castReset').addEventListener('click', castDraw); }
+
+  /* Satzklammer */
+  var CL = [
+    {m:['gestern','in Berlin'], ru:'Он вчера в Берлине купил новую машину.'},
+    {m:['gestern','nach langem Überlegen','in Berlin'], ru:'Он вчера после долгих раздумий купил в Берлине новую машину.'},
+    {m:['gestern','nach langem Überlegen','mit seiner Schwester','in Berlin'], ru:'Он вчера после долгих раздумий вместе с сестрой купил в Берлине новую машину.'},
+    {m:['gestern','nach langem Überlegen','mit seiner Schwester','in Berlin','bei einem kleinen Händler'], ru:'Он вчера после долгих раздумий вместе с сестрой купил в Берлине у маленького дилера новую машину.'}
+  ];
+  var ci = 0, clAdd = $('#clAdd');
+  function clDraw(added){
+    var s = CL[ci];
+    $('#clFill').innerHTML = s.m.map(function(x){ return '<span class="fill">' + x + '</span>'; }).join(' ');
+    $('#clRu').textContent = s.ru;
+    $('#clSay').dataset.say = 'Er hat ' + s.m.join(' ') + ' ein neues Auto gekauft.';
+    clAdd.innerHTML = ci === CL.length - 1 ? '<svg class="ic"><use href="#i-undo-2"/></svg> Сбросить' : '<svg class="ic"><use href="#i-plus"/></svg> Добавить начинку';
+    if(added && G && !reduce){ var f = $$('#clFill .fill'); G.fromTo(f[added], {y:-12, scale:.9}, {y:0, scale:1, duration:.5, ease:'power3.out'}); }
+  }
+  if(clAdd){
+    clAdd.addEventListener('click', function(){
+      var prev = CL[ci].m;
+      ci = ci === CL.length - 1 ? 0 : ci + 1;
+      var idx = null; if(ci){ CL[ci].m.forEach(function(x, i){ if(prev.indexOf(x) < 0) idx = i; }); }
+      clDraw(idx);
+    });
+  }
+
+  /* drill (Notion exercise) */
+  var D = [
+    {s:'Ich trinke morgens Kaffee.', t:'акцент на времени', o:['Morgens trinke ich Kaffee.','Morgens ich trinke Kaffee.','Kaffee morgens trinke ich.'], c:0, x:'Инверсия: время на месте 1, глагол trinke второй, ich за ним.'},
+    {s:'Wir treffen uns im Park.', t:'акцент на месте', o:['Im Park wir treffen uns.','Im Park treffen wir uns.','Uns treffen wir im Park.'], c:1, x:'Инверсия: место впереди, treffen на месте 2. Во втором варианте глагол съехал на третье место.'},
+    {s:'Ich mag diesen Film nicht.', t:'контраст: фильм и книга', o:['Diesen Film ich mag nicht, das Buch schon.','Diesen Film mag ich nicht, das Buch aber schon.','Mag ich diesen Film nicht, das Buch aber schon.'], c:1, x:'Топикализация для контраста: объект впереди, mag второй, вторая половина с aber.'},
+    {s:'Er hat gestern ein neues Handy gekauft.', t:'TeKaMoLo полностью', o:['Er hat gestern wegen eines Sonderangebots günstig im Elektromarkt ein neues Handy gekauft.','Er hat im Elektromarkt günstig wegen eines Sonderangebots gestern ein neues Handy gekauft.','Er hat gestern ein neues Handy wegen eines Sonderangebots günstig im Elektromarkt gekauft hat.'], c:0, x:'Temporal gestern, Kausal wegen eines Sonderangebots, Modal günstig, Lokal im Elektromarkt. В третьем варианте глагол hat сыграл дважды.'},
+    {s:'Der Hund schläft auf dem Sofa.', t:'драматический эффект', o:['Auf dem Sofa der Hund schläft.','Schläft auf dem Sofa der Hund.','Auf dem Sofa schläft der Hund.'], c:2, x:'Место впереди для эффекта, schläft на месте 2. (Собаке всё равно, она спит в любом порядке слов.)'}
+  ];
+  var host = $('#drill'), score = $('#drillScore'), doneN = 0;
+  if(host){
+    host.innerHTML = D.map(function(d, i){
+      return '<article class="dcard" data-i="' + i + '"><div class="dtop"><span class="dno">' + (i + 1) + '</span><span class="dtask">' + d.t + '</span></div>' +
+        '<p class="ds" lang="de">' + d.s + '</p>' +
+        '<div class="dopts">' + d.o.map(function(o, k){ return '<button type="button" lang="de" data-k="' + k + '">' + o + '</button>'; }).join('') + '</div>' +
+        '<div class="dans" hidden></div></article>';
+    }).join('');
+    $$('.dcard', host).forEach(function(card){
+      var d = D[+card.dataset.i], ans = $('.dans', card);
+      $$('.dopts button', card).forEach(function(b){
+        b.addEventListener('click', function(){
+          var ok = +b.dataset.k === d.c;
+          b.classList.add(ok ? 'ok' : 'bad');
+          if(!ok){ if(G && !reduce) G.fromTo(b, {x:-6}, {x:0, duration:.45, ease:'power3.out'}); return; }
+          $$('.dopts button', card).forEach(function(x){ x.disabled = true; });
+          ans.hidden = false;
+          ans.innerHTML = '<svg class="ic"><use href="#i-circle-check"/></svg><span>' + d.x + '</span>';
+          card.classList.add('solved'); say(d.o[d.c]);
+          doneN++; score.textContent = 'Сыграно ' + doneN + ' из ' + D.length + (doneN === D.length ? '. Браво.' : '');
+          if(G && !reduce) G.from(ans, {y:-8, duration:.4, ease:'power2.out'});
+        });
+      });
+    });
+  }
+};
+
+function guideInit(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var G = window.gsap && window.ScrollTrigger ? window.gsap : null;
+  if(G){
+    try{ G.registerPlugin(ScrollTrigger); window.SplitText && G.registerPlugin(SplitText); window.MotionPathPlugin && G.registerPlugin(MotionPathPlugin); }catch(e){ G = null; }
+  }
+  if(G){ document.documentElement.classList.add('gs'); ScrollTrigger.config({ignoreMobileResize:true}); }
+  var MP = G && window.MotionPathPlugin, ST = G && window.SplitText;
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+
+  /* speech */
+  var tts = 'speechSynthesis' in window;
+  if(!tts) document.documentElement.classList.add('no-tts');
+  var deVoice = null;
+  function pickVoice(){ try{ var v = speechSynthesis.getVoices(); deVoice = v.find(function(x){return /^de/i.test(x.lang)}) || null; }catch(e){} }
+  if(tts){ pickVoice(); try{ speechSynthesis.onvoiceschanged = pickVoice; }catch(e){} }
+  function say(text, btn){
+    if(!tts || !text) return;
+    try{
+      speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = 'de-DE'; u.rate = .88; if(deVoice) u.voice = deVoice;
+      if(btn){ btn.classList.add('on'); u.onend = u.onerror = function(){ btn.classList.remove('on'); }; }
+      speechSynthesis.speak(u);
+    }catch(e){}
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-say]');
+    if(!b) return;
+    e.stopPropagation && b.classList.contains('say') && e.stopPropagation();
+    say(b.dataset.say, b.classList.contains('say') ? b : null);
+  }, true);
+
+  function whenVisible(el, on, off, th){
+    if(!el) return;
+    if(!('IntersectionObserver' in window)){ on(); return; }
+    new IntersectionObserver(function(es){ es.forEach(function(en){ en.isIntersecting ? on() : (off && off()); }); }, {threshold:th||.25}).observe(el);
+  }
+
+  /* flip letters */
+  function buildFlip(el){
+    var a = el.dataset.from, b = el.dataset.to, n = Math.max(a.length, b.length), html = '';
+    for(var i=0;i<n;i++){
+      var x = a[i]||'', y = b[i]||'';
+      html += x===y ? '<span>'+x+'</span>' : '<span class="fl"><i class="fa">'+x+'</i><i class="fb">'+y+'</i></span>';
+    }
+    el.innerHTML = html;
+  }
+  $$('.flip[data-from]').forEach(buildFlip);
+  function loopFlip(host, flips, lbl, names){
+    var t = null;
+    function tick(){ flips.forEach(function(m){ m.classList.toggle('to'); }); if(lbl && names) lbl.textContent = flips[0].classList.contains('to') ? names[1] : names[0]; }
+    if(reduce){ flips.forEach(function(m){ m.classList.add('to'); }); if(lbl && names) lbl.textContent = names[1]; return; }
+    whenVisible(host, function(){ if(t) return; setTimeout(tick, 400); t = setInterval(tick, 2400); }, function(){ clearInterval(t); t=null; });
+  }
+  $$('[data-fliphost]').forEach(function(h){
+    var names = h.dataset.fliphost ? h.dataset.fliphost.split('|') : null;
+    loopFlip(h, $$('.flip', h), $('[data-lbl]', h), names);
+  });
+
+  /* reveal */
+  $$('.stg').forEach(function(g){ Array.prototype.forEach.call(g.children, function(c,i){ c.style.setProperty('--i', i); }); });
+  if(G && !reduce){
+    $$('.mega').forEach(function(h){
+      var targets = h;
+      if(ST){ try{ var sp = new SplitText(h, {type:'words', wordsClass:'wd'}); targets = sp.words; }catch(e){} }
+      G.from(targets, {yPercent:30, duration:.7, ease:'power3.out', stagger:.04, scrollTrigger:{trigger:h, start:'top 90%', once:true}});
+      $$('.hl', h).forEach(function(hl){
+        G.from(hl, {scale:1.08, duration:.8, ease:'power3.out', delay:.25, scrollTrigger:{trigger:h, start:'top 90%', once:true}});
+      });
+    });
+    G.set('.rv', {y:40});
+    ScrollTrigger.batch('.rv', {start:'top 95%', once:true, onEnter:function(b){ G.to(b, {y:0, duration:.9, ease:'power3.out', stagger:.08}); }});
+    $$('.stg').forEach(function(g){
+      G.from(g.children, {y:30, duration:.7, ease:'power3.out', stagger:.07, scrollTrigger:{trigger:g, start:'top 90%', once:true}});
+    });
+  } else if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }); }, {rootMargin:'0px 0px 8% 0px', threshold:.12});
+    $$('.rv,.stg').forEach(function(el){ io.observe(el); });
+  }
+
+  if(G && !reduce){
+    var pg = $('#prog'); if(pg) G.to(pg, {scaleX:1, ease:'none', scrollTrigger:{trigger:'main', start:'top top', end:'bottom bottom', scrub:.3}});
+    var rf = $('#rtFill'); if(rf) G.fromTo(rf, {scaleY:0}, {scaleY:1, ease:'none', scrollTrigger:{trigger:'#route', start:'top 75%', end:'bottom 40%', scrub:.5}});
+    if($('#route')) G.from('#route .stop .dot', {scale:.3, duration:.6, ease:'power3.out', stagger:.08, scrollTrigger:{trigger:'#route', start:'top 85%', once:true}});
+    $$('.track').forEach(function(tr){
+      var dir = tr.closest('.band.b2') ? 1 : -1;
+      var loop = G.fromTo(tr, {xPercent: dir<0 ? 0 : -50}, {xPercent: dir<0 ? -50 : 0, duration:28, ease:'none', repeat:-1});
+      var band = tr.parentNode;
+      ScrollTrigger.create({trigger:band, start:'top bottom', end:'bottom top', onUpdate:function(self){
+        var v = self.getVelocity();
+        G.to(loop, {timeScale: 1 + Math.min(Math.abs(v)/300, 5), duration:.2, overwrite:true});
+        G.to(loop, {timeScale:1, duration:1.2, delay:.25, overwrite:false});
+      }});
+    });
+    $$('.count').forEach(function(c){
+      var to = +c.dataset.to, o = {v:0};
+      ScrollTrigger.create({trigger:c, start:'top 92%', once:true, onEnter:function(){
+        G.to(o, {v:to, duration:1.6, ease:'power2.out', onUpdate:function(){ c.textContent = Math.round(o.v) + '+'; }});
+      }});
+      c.textContent = to + '+';
+    });
+  }
+
+  /* flow diagrams */
+  function flow(el){
+    var scen = JSON.parse(el.dataset.flow), nodes = $$('.fn', el), nos = $$('.fno', el), fq = $('.fq', el), fa = $('.fa', el), si = 0, timers = [], running = false;
+    nodes.forEach(function(n){ var r = $('.res', n); if(r){ r.dataset.def = r.textContent; r.dataset.cls = r.className; } });
+    function clear(){ timers.forEach(clearTimeout); timers = []; }
+    function reset(){
+      nodes.forEach(function(n){ n.classList.remove('chk','hit','miss'); var r = $('.res', n); if(r){ r.textContent = r.dataset.def; r.className = r.dataset.cls; } });
+      nos.forEach(function(n){ n.classList.remove('on'); });
+      fa.className = 'fa'; fa.textContent = '';
+    }
+    function run(){
+      reset(); var s = scen[si]; fq.textContent = s.t;
+      if(G) G.fromTo(fq, {y:-14, scale:.92}, {y:0, scale:1, duration:.5, ease:'power3.out'});
+      for(var i=0;i<=s.hit;i++){
+        (function(i){
+          timers.push(setTimeout(function(){
+            nodes[i].classList.add('chk');
+            if(i < s.hit){ timers.push(setTimeout(function(){ nodes[i].classList.add('miss'); nos[i] && nos[i].classList.add('on'); }, 350)); }
+            else {
+              nodes[i].classList.add('hit');
+              var r = $('.res', nodes[i]);
+              if(s.out && r){ r.textContent = s.out; }
+              fa.textContent = '→ ' + s.a; fa.classList.add('on');
+              if(G && r) G.fromTo(r, {scale:.6}, {scale:1.1, duration:.6, ease:'power3.out'});
+            }
+          }, 500 + i*750));
+        })(i);
+      }
+      timers.push(setTimeout(function(){ si = (si+1) % scen.length; if(running) run(); }, 500 + (s.hit+1)*750 + 2600));
+    }
+    (function(){ var s = scen[0]; fq.textContent = s.t; for(var i=0;i<s.hit;i++){ nodes[i].classList.add('miss'); nos[i] && nos[i].classList.add('on'); } nodes[s.hit].classList.add('hit'); if(s.out){ var r=$('.res', nodes[s.hit]); if(r) r.textContent = s.out; } fa.textContent = '→ ' + s.a; fa.classList.add('on'); })();
+    if(!reduce) whenVisible(el, function(){ if(running) return; running = true; run(); }, function(){ running = false; clear(); }, .2);
+  }
+  $$('.flow[data-flow]').forEach(flow);
+
+  /* quiz (data in window.QUIZ) */
+  var C = window.QUIZ || {items:[]}, Q = C.items;
+  var qz = $('#qz'), qi = 0, res = [];
+  function bar(){ return '<div class="qbar">' + Q.map(function(_,i){ return '<i class="' + (res[i]===true?'ok':res[i]===false?'bad':i===qi?'cur':'') + '"></i>'; }).join('') + '</div>'; }
+  function drawQ(){
+    var it = Q[qi];
+    qz.innerHTML = bar() + '<p class="qn">Вопрос ' + (qi+1) + ' из ' + Q.length + '</p>' +
+      '<p class="qq" lang="de">' + it.q.replace('___','<u id="blank">___</u>') + '</p>' +
+      '<div class="qo">' + it.o.map(function(o,i){ return '<button type="button" lang="de" data-i="'+i+'">'+o+'</button>'; }).join('') + '</div>' +
+      '<div class="qx" id="qx"><svg class="ic"><use href="#'+(C.hintIcon||'i-lightbulb')+'"/></svg><span>' + (C.hint||'Выбери вариант.') + '</span></div>';
+    $$('.qo button', qz).forEach(function(b){ b.onclick = function(){ answer(+b.dataset.i); }; });
+    if(G && !reduce) G.from($$('.qo button', qz), {y:16, scale:.94, duration:.5, ease:'power3.out', stagger:.06});
+  }
+  function burstConfetti(n){
+    if(!G || reduce) return;
+    var colors = C.colors || ['#888'];
+    for(var i=0;i<n;i++){
+      var c = document.createElement('i'); c.className = 'conf'; c.style.background = colors[i%colors.length]; qz.appendChild(c);
+      G.fromTo(c, {x:0, y:0, rotation:0}, {x:G.utils.random(-240,240), y:G.utils.random(-200,150), rotation:G.utils.random(-540,540), opacity:0, duration:G.utils.random(1,1.8), ease:'power3.out', onComplete:(function(el){ return function(){ el.remove(); }; })(c)});
+    }
+  }
+  function answer(i){
+    var it = Q[qi], ok = i===it.c; res[qi] = ok;
+    $$('.qo button', qz).forEach(function(b){ b.disabled = true; var k=+b.dataset.i; if(k===it.c) b.classList.add('ok'); else if(k===i) b.classList.add('bad'); });
+    var chosen = $$('.qo button', qz)[i];
+    if(G && !reduce){ ok ? G.fromTo(chosen, {scale:.88}, {scale:1, duration:.6, ease:'power3.out'}) : G.fromTo(chosen, {x:-8}, {x:0, duration:.5, ease:'power3.out'}); }
+    $('#blank').textContent = it.o[it.c];
+    var qx = $('#qx'); qx.classList.toggle('bad', !ok);
+    qx.innerHTML = '<svg class="ic"><use href="#i-' + (ok?'circle-check':'circle-x') + '"/></svg><span>' + (ok ? '<b>Верно.</b> ' : '<b>Мимо.</b> ') + it.x + '</span>';
+    if(ok) burstConfetti(10);
+    say(it.q.replace('___', it.o[it.c]));
+    $('.qbar', qz).outerHTML = bar();
+    var nb = document.createElement('button'); nb.className = 'btn qnext'; nb.type='button';
+    nb.innerHTML = qi < Q.length-1 ? 'Дальше <svg class="ic"><use href="#i-arrow-right"/></svg>' : 'Результат <svg class="ic"><use href="#i-trophy"/></svg>';
+    nb.onclick = function(){ qi++; qi < Q.length ? drawQ() : done(); };
+    qz.appendChild(nb); nb.focus({preventScroll:true});
+  }
+  function done(){
+    var s = res.filter(Boolean).length, n = Q.length;
+    var msg = s===n ? C.msgs[0] : s>=n-2 ? C.msgs[1] : C.msgs[2];
+    var link = '<a class="btn ghost" href="#cheat">Шпаргалка <svg class="ic"><use href="#i-arrow-right"/></svg></a>';
+    qz.innerHTML = bar() + '<div class="qres"><div class="score">'+s+'/'+n+' <svg class="ic"><use href="#i-trophy"/></svg></div><p class="qq" style="margin-top:6px">'+msg+'</p>' +
+      '<div class="cta-row"><button type="button" class="btn" id="again"><svg class="ic"><use href="#i-rotate-ccw"/></svg> Ещё раз</button>' + link + '</div></div>';
+    $('#again').onclick = function(){ qi = 0; res = []; drawQ(); };
+    if(G && !reduce){ G.from('.qres .score', {scale:.4, duration:1, ease:'power3.out'}); burstConfetti(s*6); }
+  }
+  if(qz && Q.length) drawQ();
+
+  /* site-specific */
+  if(typeof window.siteInit === 'function'){
+    try{ window.siteInit({G:G, reduce:reduce, $:$, $$:$$, say:say, whenVisible:whenVisible, MP:MP}); }catch(e){ console.warn(e); }
+  }
+
+  if(G){ window.addEventListener('load', function(){ ScrollTrigger.refresh(); }); if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ ScrollTrigger.refresh(); }); }
+}
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', guideInit); else guideInit();
+</script>
+
+</body>
+</html>
