@@ -1,0 +1,1178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Нереальные следственные предложения для C1: zu + Adjektiv, als dass + Konjunktiv II и um … zu, с играми и тестом.">
+<meta property="og:title" content="Mission failed: zu ... als dass и um ... zu">
+<meta property="og:description" content="Нереальные следственные предложения для C1: zu + Adjektiv, als dass + Konjunktiv II и um … zu, с играми и тестом.">
+<meta name="theme-color" content="#E4E4E1">
+<link rel="icon" href="media/logo.webp">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
+<title>Mission failed: zu ... als dass и um ... zu · C1</title>
+<link rel="preload" href="assets/fonts/rubik-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bagelfatone-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Bagel Fat One';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/bagelfatone-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300 700;font-display:swap;src:url(assets/fonts/onest-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300 700;font-display:swap;src:url(assets/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:800 900;font-display:swap;src:url(assets/fonts/rubik-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Rubik';font-style:normal;font-weight:800 900;font-display:swap;src:url(assets/fonts/rubik-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
+<script defer src="assets/gsap-bundle.min.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;600;700&display=swap">
+<style>
+/* ===== core (shared engine, restyled per site through tokens) ===== */
+:root{color-scheme:light;--gut:16px;--r:4px;--hl-rot:-1.2deg;--t-hero:clamp(34px,6.2vw,72px);--t-h2:clamp(27px,3.8vw,46px);--t-h3:clamp(19px,1.7vw,23px);--t-lede:clamp(18px,1.5vw,21px);--t-body:17px;--t-small:15px;--t-label:13px}
+@media (min-width:760px){:root{--gut:32px}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--t-body)/1.6 var(--f-body);-webkit-font-smoothing:antialiased;-webkit-hyphens:manual;hyphens:manual;overflow-wrap:break-word;font-variant-numeric:lining-nums}
+main{overflow-x:clip;position:relative}
+img,video{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:none}
+:focus-visible{outline:3px solid var(--focus,var(--a1));outline-offset:3px}
+h1,h2,h3,h4,h5{text-transform:none}
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.14em}
+.wrap{position:relative;z-index:1;max-width:1180px;margin-inline:auto;padding-inline:var(--gut)}
+section{position:relative;z-index:1;padding-block:60px;scroll-margin-top:62px}
+@media (min-width:760px){section{padding-block:96px}}
+.mega{font:var(--w-head,700) var(--t-hero)/1.18 var(--f-head);letter-spacing:-.01em;margin:0;text-wrap:balance}
+.mega.s{font-size:var(--t-h2)}
+.mega.xs{font-size:var(--t-h2);margin-top:52px}
+.mega .wd{display:inline-block}
+.hl{display:inline-block;padding:.02em .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone;margin-block:.04em;background:var(--hl-bg);color:var(--hl-ink);transform:rotate(var(--hl-rot))}
+.lede{font:400 var(--t-lede)/1.45 var(--f-body);color:var(--ink2);max-width:40ch;margin:20px 0 0}
+.copy{max-width:62ch}
+.copy p{margin:0 0 12px}
+.de{font-weight:700;color:inherit}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 14px;border-radius:999px;border:1.5px solid currentColor;font:600 var(--t-label)/1.1 var(--f-body);background:transparent;white-space:nowrap;transition:background .2s,color .2s,translate .2s}
+a.pill:hover,button.pill:hover{translate:0 -2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:var(--rb,999px);border:0;background:var(--btn-bg);color:var(--btn-ink);font:700 var(--t-body)/1 var(--f-body);text-align:center;transition:translate .2s,background .2s,color .2s,box-shadow .2s}
+.btn:hover{translate:0 -3px;box-shadow:0 6px 0 var(--btn-sh)}
+.btn.alt{background:var(--btn2-bg);color:var(--btn2-ink)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.ghost:hover{box-shadow:inset 0 0 0 2px currentColor,0 6px 0 var(--btn-sh)}
+.btn.big{}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.say{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;border:0;background:var(--say-bg);color:var(--say-ink);flex:none;vertical-align:middle;transition:scale .15s,background .2s}
+.say:hover{scale:1.12}
+.say svg{width:14px;height:14px}
+.say.on{background:var(--a2);animation:pulse .6s ease infinite alternate}
+@keyframes pulse{to{scale:1.15}}
+.no-tts .say{display:none}
+.rv.in{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(30px)}}
+.stg.in>*{animation:pop .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*70ms)}
+@keyframes pop{from{transform:translateY(18px)}}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:30;background:var(--top-bg);color:var(--top-ink);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;transition:opacity .2s}
+.brand:hover{opacity:.75}
+.brand img{width:30px;height:30px}
+.brand b{font:var(--w-head,700) var(--t-h3)/1 var(--f-head)}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:var(--a2);transform-origin:left;transform:scaleX(0)}
+
+/* marquee */
+.band-wrap{position:relative;z-index:2;overflow:hidden;padding-block:30px}
+.band{background:var(--band-bg);color:var(--band-ink);transform:rotate(-2.5deg);width:112%;margin-left:-6%;padding-block:14px}
+.band.b2{background:var(--band2-bg);color:var(--band2-ink);transform:rotate(2deg)}
+.track{display:flex;width:max-content;animation:slide 30s linear infinite}
+.band.b2 .track{animation-direction:reverse}
+.gs .track{animation:none}
+.track span{display:flex;align-items:center;gap:22px;padding-right:22px;font:var(--w-head,700) var(--t-h3)/1 var(--f-head);white-space:nowrap}
+.track .dot{width:.4em;height:.4em;flex:none}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* flip letters */
+.flip{display:inline-flex;perspective:400px}
+.fl{display:inline-grid}
+.fl i{grid-area:1/1;font-style:normal;transition:transform .55s cubic-bezier(.5,0,.2,1),opacity .45s;backface-visibility:hidden}
+.fl .fb{opacity:0;transform:rotateX(90deg) translateY(30%)}
+.flip.to .fl .fa{opacity:0;transform:rotateX(-90deg) translateY(-30%)}
+.flip.to .fl .fb{opacity:1;transform:none;color:var(--flip-to)}
+.flip span{white-space:pre}
+
+/* flow diagram */
+.flow{margin-top:26px;background:var(--card);padding:18px 14px;position:relative;border-radius:var(--r)}
+@media (min-width:760px){.flow{padding:28px}}
+.flow .fh{margin:0 0 14px;font:600 var(--t-small)/1.2 var(--f-body);color:var(--mute);display:flex;gap:8px;align-items:center}
+.fchip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.fq{font:700 var(--t-h3)/1.25 var(--f-body);background:var(--fq-bg);color:var(--fq-ink);padding:8px 14px;border-radius:var(--r);display:inline-block}
+.fa{font:700 var(--t-lede)/1.2 var(--f-body);color:var(--a1);opacity:0;transform:translateX(-10px);transition:all .4s}
+.fa.on{opacity:1;transform:none}
+.fn{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px}
+.fqq{border:1.5px dashed currentColor;border-radius:var(--r);padding:10px 12px;font:600 var(--t-small)/1.35 var(--f-body);display:flex;gap:8px;align-items:center;color:var(--ink2);transition:background .3s,transform .3s,color .3s}
+.fqq .ic{font-size:var(--t-lede)}
+.fy{display:flex;align-items:center;gap:6px;opacity:.28;transition:opacity .3s}
+.fy em{font:700 var(--t-label)/1 var(--f-body);font-style:normal;display:flex;align-items:center;gap:3px}
+.res{font:700 var(--t-small)/1.3 var(--f-body);padding:8px 10px;border-radius:var(--r);background:var(--a1);color:var(--on-a1);text-align:center;max-width:150px;transition:scale .4s cubic-bezier(.3,1.7,.5,1),rotate .4s}
+.res.gray{background:var(--mute);color:#fff}
+.fno{display:flex;align-items:center;gap:6px;height:28px;padding-left:22px;font:700 var(--t-small)/1 var(--f-body);color:var(--mute);transition:color .3s}
+.fno::before{content:"";width:2px;height:100%;background:currentColor}
+.fn.chk .fqq{border-style:solid;color:var(--ink);transform:scale(1.02)}
+.fn.miss .fqq{transform:none}
+.fn.hit .fqq{border-style:solid;background:var(--fq-bg);color:var(--fq-ink);border-color:var(--fq-bg)}
+.fn.hit .fy{opacity:1}
+.fn.hit .res{scale:1.1;rotate:-2deg}
+.fno.on{color:var(--ink)}
+.fn.else{grid-template-columns:auto}
+.fn.else .res{max-width:none;background:transparent;color:var(--ink2);box-shadow:inset 0 0 0 1.5px currentColor}
+.fn.else.hit .res{background:var(--a1);color:var(--on-a1);box-shadow:none}
+
+/* example rows */
+.exl{margin-top:20px;border-top:1px solid var(--line)}
+.exl .row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.exl .row div{flex:1;min-width:0}
+.exl .row b{font:600 var(--t-body)/1.35 var(--f-body);display:block}
+.exl .row span{font-size:var(--t-small);color:var(--mute)}
+
+/* quiz */
+.quiz{margin-top:28px;background:var(--q-bg);color:var(--q-ink);padding:20px;position:relative;overflow:hidden;border-radius:var(--r)}
+@media (min-width:760px){.quiz{padding:32px}}
+.qbar{display:flex;gap:6px}
+.qbar i{flex:1;height:6px;border-radius:3px;background:var(--q-off);transition:background .3s}
+.qbar i.ok{background:var(--q-ok)}.qbar i.bad{background:var(--q-bad)}.qbar i.cur{background:var(--q-ink)}
+.qn{font:600 var(--t-label)/1 var(--f-body);opacity:.65;margin-top:18px}
+.qq{font:600 var(--t-h3)/1.25 var(--f-body);margin:10px 0 18px}
+.qq u{text-decoration:none;display:inline-block;min-width:2.4em;border-bottom:3px solid var(--q-ok);text-align:center;color:var(--q-ok)}
+.qo{display:grid;gap:8px}
+@media (min-width:600px){.qo{grid-template-columns:repeat(3,1fr)}}
+.qo button{display:flex;align-items:center;justify-content:center;min-height:56px;border:1.5px solid var(--q-line);background:transparent;color:inherit;padding:10px 14px;border-radius:var(--r);font:700 var(--t-lede)/1.15 var(--f-body);text-align:center;transition:translate .2s,background .2s,border-color .2s}
+.qo button:hover:not(:disabled){border-color:currentColor;translate:0 -2px}
+.qo button.ok{background:var(--q-ok);color:var(--q-okink);border-color:var(--q-ok)}
+.qo button.bad{background:var(--q-bad);color:#fff;border-color:var(--q-bad)}
+.qx{margin-top:16px;padding:14px 16px;border:1.5px solid var(--q-ok);border-radius:var(--r);font-size:var(--t-small);min-height:3.2em;display:flex;gap:10px;align-items:flex-start}
+.qx .ic{font-size:var(--t-h3);color:var(--q-ok);margin-top:1px}
+.qx.bad{border-color:var(--q-bad)}
+.qx.bad .ic{color:var(--q-bad)}
+.qnext{margin-top:16px}
+.qres .score{font:var(--w-head,700) var(--t-h2)/.9 var(--f-head);color:var(--q-ok);display:flex;align-items:center;gap:14px}
+.qres .score .ic{font-size:.5em}
+.conf{position:absolute;width:10px;height:14px;left:50%;top:40%;pointer-events:none;border-radius:2px}
+
+/* cheat sheet */
+.cheat{margin-top:26px;border-top:1.5px solid currentColor}
+.ch{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:14px 8px;border-bottom:1px solid var(--line);align-items:start;transition:background .2s}
+.ch:hover{background:var(--ch-hover)}
+.ch .ic{font-size:var(--t-h3);grid-row:1/span 2;color:var(--a1);margin-top:2px}
+@media (min-width:700px){.ch{grid-template-columns:34px 240px 1fr}.ch .ic{grid-row:auto}}
+.ch b{font:700 var(--t-body)/1.3 var(--f-body)}
+.ch span{font:400 var(--t-body)/1.45 var(--f-body)}
+.ch span i{font-style:normal;color:var(--a1);font-weight:700}
+
+/* outro / footer */
+.outro{background:var(--dark);color:var(--on-dark)}
+.outro .lede{color:inherit;opacity:.85}
+footer{position:relative;z-index:1;background:var(--dark);color:var(--on-dark);opacity:1;padding:28px 0 110px;font-size:var(--t-label)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;opacity:.7}
+
+/* ===== platform block (content from the skill template, recoloured) ===== */
+.plat{background:var(--dark);color:var(--on-dark)}
+.plat .lede{color:inherit;opacity:.85}
+.plat .mega .hl{background:var(--ad-hl);color:var(--ad-hl-ink)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+.num{border-top:2px solid var(--ad-acc);padding-top:10px;text-align:center}
+.num b{font:var(--w-head,700) var(--t-h2)/1 var(--f-head);color:var(--ad-acc);display:block}
+.num span{font:600 var(--t-label)/1.3 var(--f-body);opacity:.8}
+.plat .story{margin-top:30px;max-width:60ch;font:400 var(--t-lede)/1.55 var(--f-body);opacity:.92}
+.plat .story p{margin:0 0 10px}
+.pain{display:grid;gap:14px;margin-top:30px}
+@media (min-width:900px){.pain{grid-template-columns:1fr 1fr;gap:40px}}
+.pain .ph{margin:0;font:600 var(--t-small)/1 var(--f-body);opacity:.65}
+.pain h3{margin:8px 0 12px;font:var(--w-head,700) var(--t-h3)/1 var(--f-head)}
+.pain ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ad-line)}
+.pain li{padding:13px 0;border-bottom:1px solid var(--ad-line);font:400 var(--t-body)/1.45 var(--f-body);display:flex;gap:12px;align-items:flex-start}
+.pain li .ic{font-size:var(--t-h3);color:var(--ad-bad);margin-top:1px}
+.pain .yes li .ic,.pain .yes h3{color:var(--ad-acc)}
+.ladder{margin-top:34px;background:var(--ad-card);padding:20px 16px 14px;border-radius:var(--r)}
+.ladder .lh{margin:0;font:600 var(--t-small)/1 var(--f-body);opacity:.7;display:flex;gap:8px;align-items:center}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;align-items:end;height:190px;margin-top:18px;position:relative}
+.step{border-radius:var(--r) var(--r) 0 0;display:flex;align-items:flex-start;justify-content:center;padding-top:8px;font:700 var(--t-lede)/1 var(--f-body);transform-origin:bottom}
+.me{position:absolute;left:0;top:0;width:30px;height:30px;z-index:3;border-radius:50%;background:var(--ad-acc);box-shadow:0 0 0 3px var(--dark)}
+.boxes{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:34px}
+@media (min-width:900px){.boxes{grid-template-columns:repeat(4,1fr)}}
+.bx{position:relative;min-height:clamp(180px,48vw,250px);padding:14px 12px;overflow:hidden;display:flex;flex-direction:column;gap:8px;transition:scale .25s}
+.bx:hover{scale:1.03;z-index:2}
+.bx .bxi{font-size:var(--t-h2)}
+.bx h4{margin:0;font:var(--w-head,700) var(--t-h2)/1 var(--f-head);max-width:calc(100% - 30px);position:relative;z-index:1}
+.bx p{margin:auto 0 0;font:600 var(--t-label)/1.35 var(--f-body);max-width:78%;position:relative;z-index:1}
+.bx .vert{position:absolute;right:2px;top:40px;bottom:8px;writing-mode:vertical-rl;font:var(--w-head,700) var(--t-h2)/1 var(--f-head);opacity:.9}
+.heat{margin-top:34px;display:grid;gap:18px}
+@media (min-width:900px){.heat{grid-template-columns:1fr 1fr;align-items:center}}
+.grid35{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.grid35 i{aspect-ratio:1;border-radius:6px;background:var(--ad-card)}
+.grid35 i.l1{background:var(--ad-l1)}.grid35 i.l2{background:var(--ad-l2)}.grid35 i.l3{background:var(--ad-acc)}
+.showcase{display:grid;gap:18px;margin-top:36px}
+@media (min-width:900px){.showcase{grid-template-columns:.7fr 1.3fr;align-items:center;gap:36px}}
+.phone{width:min(270px,72vw);margin-inline:auto;aspect-ratio:858/1352;border:10px solid #1a1a1a;border-radius:40px;overflow:hidden;background:#000;position:relative;rotate:-3deg}
+.phone video{width:100%;height:100%;object-fit:cover}
+.frames{display:grid;gap:14px}
+.browser{border-radius:14px;overflow:hidden;background:#fff}
+.browser .bar{height:26px;background:#E9E9E6;display:flex;align-items:center;gap:6px;padding-inline:10px}
+.browser .bar i{width:9px;height:9px;border-radius:50%;background:#FF5F57}
+.browser .bar i:nth-child(2){background:#FEBC2E}.browser .bar i:nth-child(3){background:#28C840}
+.browser .bar span{margin-left:8px;font:600 var(--t-label)/1 var(--f-body);color:#777}
+.browser video{width:100%;height:auto;background:#f6f6f6}
+.fcap{font:400 var(--t-small)/1.45 var(--f-body);opacity:.85;margin:8px 2px 0}
+.gem{margin-top:34px;display:grid;gap:22px}
+@media (min-width:900px){.gem{grid-template-columns:1fr 1fr;gap:40px;align-items:start}}
+.spec{margin:18px 0 0;border-top:1px solid var(--ad-line)}
+.spec div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--ad-line);align-items:baseline}
+.spec dt{font:600 var(--t-small)/1.25 var(--f-body);display:flex;gap:8px;align-items:center}
+.spec dt .ic{color:var(--ad-acc)}
+.spec dd{margin:0;font:400 var(--t-small)/1.4 var(--f-body);opacity:.92}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:30px}
+@media (min-width:900px){.shots{grid-template-columns:repeat(4,1fr)}}
+.shot{padding:10px;margin:0;border-radius:var(--r);transition:scale .25s}
+.shot:hover{scale:1.03}
+.shot img{border-radius:6px;width:100%;height:auto}
+.shot figcaption{font:700 var(--t-label)/1.3 var(--f-body);margin-top:10px}
+.revs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:26px;align-items:start}
+@media (min-width:900px){.revs{grid-template-columns:repeat(5,1fr)}}
+.revs img{border-radius:12px;width:100%;height:auto;transition:scale .25s}
+.revs img:hover{scale:1.03}
+.prices{display:grid;gap:14px;margin-top:30px}
+@media (min-width:900px){.prices{grid-template-columns:1fr 1fr 1.15fr}}
+.price{padding:22px 20px 18px;position:relative;overflow:hidden;display:flex;flex-direction:column;border-radius:var(--r);transition:translate .25s}
+.price:hover{translate:0 -4px}
+.price h3{margin:0;font:var(--w-head,700) var(--t-h3)/.95 var(--f-head)}
+.price .pill{color:inherit}
+.price .amount{display:flex;align-items:baseline;gap:10px;margin-top:18px;font:var(--w-head,700) var(--t-h2)/.9 var(--f-head)}
+.price .amount s{font:700 var(--t-h3)/1 var(--f-body);opacity:.55}
+.price .spec{border-color:currentColor}
+.price .spec div{border-color:rgba(0,0,0,.2);grid-template-columns:110px 1fr}
+.price .btn{margin-top:auto;width:100%}
+.price .spec{margin-bottom:18px}
+.flag{position:absolute;top:16px;right:-38px;rotate:35deg;background:var(--ad-bad);color:#fff;font:700 var(--t-label)/1 var(--f-body);padding:8px 44px}
+.fine{margin-top:18px;font:400 var(--t-small)/1.5 var(--f-body);opacity:.8;max-width:62ch}
+.fine a{color:var(--ad-acc);font-weight:700;transition:opacity .2s}
+.fine a:hover{opacity:.7}
+.final{margin-top:64px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom,0px));background:var(--dark);color:var(--on-dark);display:flex;align-items:center;gap:12px;justify-content:space-between;transform:translateY(110%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.dock.show{transform:none}
+.dock p{margin:0;font:600 var(--t-label)/1.3 var(--f-body)}
+.dock p b{font:var(--w-head,700) var(--t-h3)/1 var(--f-head);color:var(--ad-acc);display:block}
+.dock .btn{min-height:46px;padding:0 18px;font-size:var(--t-small)}
+@media (min-width:900px){.dock{left:auto;right:24px;bottom:24px;border-radius:999px;padding:8px 8px 8px 22px}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}
+}
+.flip.to .fl:has(.fb:empty),.flip:not(.to) .fl:has(.fa:empty){display:none}
+.outro .mega{font-size:var(--t-h2)}
+.stop:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* typography system (BRIEF, Типографика) */
+h1,h2,h3,.mega,.btn,button{-webkit-hyphens:manual;hyphens:manual;text-wrap:balance}
+p,li,dd,blockquote{text-wrap:pretty;max-width:66ch}
+.lede{max-width:48ch;line-height:1.48}
+@media (max-width:833px){p,li,dd,blockquote{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:8 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}}
+.qn,.qres .score,.drill-score,.prog,[class*="score"],[class*="count"]{font-variant-numeric:tabular-nums}
+.track i{font-style:normal}
+.mega,h3{max-width:100%;width:fit-content}
+.ch>span{max-width:62ch}
+.qq,.big-de{-webkit-hyphens:manual;hyphens:manual}
+
+/* ===== site 28: arcade, mission failed ===== */
+:root{
+  --bg:#0B1D3A; --card:#13294D; --ink:#EEF2FB; --ink2:#C9D3E8; --mute:#A5B4D1; --line:rgba(238,242,251,.18);
+  --a1:#FF4FA3; --a2:#FFE14D; --a3:#3DDBD9; --on-a1:#0B1D3A; --dark:#07142B; --on-dark:#EEF2FB;
+  --hl-bg:#FFE14D; --hl-ink:#0B1D3A; --hl-rot:0deg;
+  --btn-bg:#FF4FA3; --btn-ink:#0B1D3A; --btn-sh:#3DDBD9; --btn2-bg:#3DDBD9; --btn2-ink:#0B1D3A; --rb:0px;
+  --say-bg:#3DDBD9; --say-ink:#0B1D3A;
+  --top-bg:#0B1D3A; --top-ink:#EEF2FB;
+  --band-bg:#FF4FA3; --band-ink:#0B1D3A; --band2-bg:#FFE14D; --band2-ink:#0B1D3A;
+  --flip-to:#FFE14D; --fq-bg:#FF4FA3; --fq-ink:#0B1D3A;
+  --q-bg:#13294D; --q-ink:#EEF2FB; --q-off:rgba(238,242,251,.22); --q-ok:#3DDBD9; --q-okink:#0B1D3A; --q-bad:#FF4FA3; --q-line:rgba(238,242,251,.42);
+  --ch-hover:rgba(61,219,217,.1);
+  --f-head:"Rubik",system-ui,sans-serif; --w-head:700; --f-body:"Rubik",system-ui,sans-serif; --f-px:"Press Start 2P","Rubik",monospace;
+  --r:0px; --focus:#FFE14D;
+}
+::selection{background:#FFE14D;color:#0B1D3A}
+.px{font-family:var(--f-px);font-weight:400;letter-spacing:0;line-height:1.5}
+.mega{line-height:1.18;letter-spacing:-.005em}
+.hl{padding:.02em .16em}
+p,li{max-width:60ch}
+
+/* top bar, pills, buttons */
+.topbar .pill,.tnav .pill{min-height:44px;padding:0 16px;color:var(--a2);border-color:var(--a2);font-size:var(--t-small)}
+.topbar .pill:hover{background:var(--a2);color:var(--on-a1)}
+.btn{min-height:52px;box-shadow:4px 4px 0 var(--btn-sh)}
+.btn:hover{translate:-1px -1px;box-shadow:6px 6px 0 var(--btn-sh)}
+.btn:active{translate:2px 2px;box-shadow:1px 1px 0 var(--btn-sh)}
+.btn.ghost{color:var(--a2);box-shadow:inset 0 0 0 2px var(--a2),4px 4px 0 var(--a1)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 2px var(--a2),6px 6px 0 var(--a1)}
+.btn.alt{--btn-sh:#FF4FA3}
+.say{width:44px;height:44px;border-radius:0}
+.say svg{width:18px;height:18px}
+.say:hover{scale:1;background:var(--a2);translate:0 -2px}
+.res{transition:scale .4s cubic-bezier(.2,.8,.2,1),rotate .4s}
+.panel{background:var(--card)}
+.panel .flow,.panel .ccard{background:var(--bg)}
+
+/* hero */
+.hero{padding-top:34px}
+.hero-grid{display:grid;gap:34px}
+@media (min-width:980px){.hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px}.hero{padding-top:72px}}
+.hero h1{font-size:var(--t-hero)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.meta .pill{font-size:var(--t-label);color:var(--a3);border-color:var(--a3)}
+.cab{background:#13294D;border:4px solid #EEF2FB;padding:14px 14px 12px;box-shadow:8px 8px 0 #FF4FA3}
+.screen{background:#050E1F;border:3px solid #3DDBD9;padding:16px 14px 18px;min-height:280px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.hud{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--a2);font-size:var(--t-label);flex-wrap:wrap}
+.hud .px{font-size:var(--t-lede)}
+.lives{display:flex;gap:6px}
+.hrt{width:22px;height:19px;color:#FF4FA3;transition:color .3s,scale .3s}
+.hrt.lost{color:#3A4B6E}
+.sent{margin:6px 0 0;font:600 var(--t-lede)/1.5 var(--f-body);color:#EEF2FB;max-width:none}
+.sent span,.legend span,.formula span,.schema i{display:inline-block}
+.z{color:#FFE14D}.a{color:#FF4FA3}.k{color:#3DDBD9}
+.sent .z,.sent .a,.sent .k{padding:0 .18em;outline:2px solid currentColor;outline-offset:-1px}
+.str{margin:0;font-size:var(--t-small);color:var(--ink2)}
+.over{margin-top:auto;font-size:var(--t-lede);color:#FF4FA3;align-self:flex-start;background:#FF4FA3;color:#050E1F;padding:8px 12px}
+.deck{display:flex;align-items:center;gap:14px;padding:14px 6px 4px}
+.stick{width:16px;height:30px;background:#EEF2FB;position:relative;margin-left:10px}
+.stick::before{content:"";position:absolute;left:-6px;top:-12px;width:28px;height:16px;background:#FF4FA3}
+.bt{width:24px;height:24px;background:#FFE14D}
+.bt.b2{background:#3DDBD9}.bt.b3{background:#FF4FA3}
+.slot{margin-left:auto;width:34px;height:34px;display:grid;place-items:center;background:#050E1F;color:#FFE14D}
+.slot svg{width:18px;height:18px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin:10px 0 0;font:600 var(--t-label)/1.3 var(--f-body);max-width:none}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;background:currentColor;margin-right:6px;vertical-align:0}
+
+/* story */
+.cards3{display:grid;gap:18px;margin-top:30px}
+@media (min-width:860px){.cards3{grid-template-columns:repeat(3,1fr)}}
+.icard{position:relative;background:var(--card);border:2px solid var(--line);padding:30px 20px 22px;transition:translate .2s,border-color .2s}
+.icard:hover{translate:0 -2px;border-color:var(--a3)}
+.icard .tab{position:absolute;top:-14px;left:18px;background:var(--a2);color:var(--on-a1);font-size:var(--t-lede);padding:6px 10px}
+.icard .big{font-size:var(--t-h2);color:var(--a3)}
+.icard h3{font:700 var(--t-h3)/1.3 var(--f-head);margin:10px 0}
+.icard p{margin:0;line-height:1.6}
+.icard b{color:var(--a2);font-weight:600}
+
+/* route */
+.route{position:relative;margin-top:28px;display:grid;gap:4px;max-width:720px}
+.rt-line{position:absolute;left:21px;top:22px;bottom:22px;width:4px;background:var(--line)}
+#rtFill{position:absolute;inset:0;background:var(--a1);transform-origin:top}
+.stop{position:relative;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;padding:10px 10px 10px 0;transition:background .2s,translate .2s}
+.stop:hover{background:var(--ch-hover);translate:4px 0}
+.stop .dot{display:grid;place-items:center;width:44px;height:44px;background:var(--bg);border:3px solid var(--a3);font-size:var(--t-lede);color:var(--a2);position:relative;z-index:1}
+.stop b{display:block;font:700 var(--t-h3)/1.2 var(--f-head)}
+.stop>span:last-child{font-size:var(--t-small);color:var(--ink2)}
+
+/* band */
+.band{transform:none;width:100%;margin:0}
+.band.b2{transform:none}
+.track .dot{color:var(--bg)}
+
+/* idea */
+.two{display:grid;gap:30px}
+@media (min-width:980px){.two{grid-template-columns:1fr 1fr;align-items:center;gap:56px}}
+.copy{margin-top:18px}
+.formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.formula span{padding:10px 12px;border:2px solid currentColor;font:700 var(--t-h3)/1 var(--f-body);background:var(--bg)}
+.formula b{font:700 var(--t-h3)/1 var(--f-body);color:var(--ink2)}
+.note-line{margin-top:14px;color:var(--ink2)}
+.morphcard{background:var(--card);border:3px solid var(--a3);padding:20px 18px;transition:translate .2s}
+.morphcard:hover{translate:0 -2px}
+.mc-head{display:flex;align-items:center;gap:8px;font-size:var(--t-small);color:var(--ink2);margin-bottom:10px}
+.mc-head b{color:var(--a2);font-weight:600}
+.mrow{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.mrow .pp{font:600 var(--t-lede)/1 var(--f-body);color:var(--a1)}
+.mrow .flip{font:700 var(--t-h3)/1.1 var(--f-body)}
+.mc-foot{margin:14px 0 0;font-size:var(--t-small);color:var(--ink2)}
+
+/* modes */
+.modes{display:grid;gap:18px;margin-top:28px}
+@media (min-width:900px){.modes{grid-template-columns:1fr 1fr}}
+.mode{background:var(--bg);border:2px solid var(--line);padding:20px 18px;display:flex;flex-direction:column;transition:translate .2s,border-color .2s}
+.mode:hover{translate:0 -2px;border-color:var(--a1)}
+.mode header{display:flex;justify-content:space-between;align-items:center}
+.tagm{font-size:var(--t-lede);color:var(--on-a1);background:var(--a2);padding:6px 10px}
+.mode header .ic{font-size:var(--t-h3);color:var(--a3)}
+.mode h3{margin:14px 0 10px;font:700 var(--t-h3)/1.3 var(--f-head)}
+.schema{display:grid;gap:6px;margin:0 0 12px;font-size:var(--t-small);color:var(--ink2)}
+.schema i{font-style:normal;font-weight:600}
+.ex{list-style:none;margin:0;padding:0}
+.ex li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px dashed var(--line);font-weight:600}
+.tip{margin:auto 0 0;padding-top:12px;font-size:var(--t-small);color:var(--ink2);border-top:1px solid var(--line)}
+
+/* versus */
+.vs{display:grid;gap:12px;margin:26px 0 0}
+.vrow{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:16px;background:var(--card);border:2px solid var(--line);transition:border-color .2s,translate .2s}
+.vrow:hover{border-color:var(--a3);translate:0 -2px}
+.vk{display:grid;place-items:center;width:44px;height:44px;background:var(--a1);color:var(--on-a1);font-size:var(--t-lede)}
+.vrow b{display:block;font:700 var(--t-h3)/1.25 var(--f-body)}
+.vrow div>span{display:block;font-size:var(--t-small);color:var(--ink2);margin-top:2px}
+.vrow p{margin:8px 0 0;font-weight:600;color:var(--a2)}
+.flow{border:2px solid var(--line)}
+.fn.hit .res{rotate:0deg}
+
+/* obstacles */
+.tiles{display:grid;gap:12px;margin-top:26px}
+@media (min-width:640px){.tiles{grid-template-columns:1fr 1fr}}
+@media (min-width:1080px){.tiles{grid-template-columns:repeat(4,1fr)}}
+.tile{display:flex;flex-direction:column;gap:8px;align-items:flex-start;text-align:left;background:var(--bg);border:2px solid var(--line);padding:16px;min-height:44px;transition:translate .2s,border-color .2s,background .2s}
+.tile:hover{translate:0 -2px;border-color:var(--a2)}
+.tile .ic{font-size:var(--t-h3);color:var(--a2)}
+.tile b{font:700 var(--t-h3)/1.2 var(--f-body);color:var(--ink)}
+.tile span{font-size:var(--t-small);line-height:1.5;color:var(--ink2)}
+.sub{margin:44px 0 0;font:700 var(--t-h3)/1.3 var(--f-head)}
+.bonus{display:grid;gap:12px;margin-top:18px}
+@media (min-width:760px){.bonus{grid-template-columns:1fr 1fr}}
+.bn{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:2px dashed var(--a3);transition:background .2s}
+.bn:hover{background:rgba(61,219,217,.08)}
+.bn .ic{font-size:var(--t-h3);color:var(--a3);margin-top:2px}
+.bn p{margin:0}
+
+/* past */
+.timeline{display:grid;gap:12px}
+.tl{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center;padding:14px 16px;background:var(--card);border:2px solid var(--line);transition:border-color .2s,translate .2s}
+.tl:hover{border-color:var(--a3);translate:0 -2px}
+.tlk{grid-column:1/-1;font-size:var(--t-lede);color:var(--a2)}
+.tl p{margin:0;font-weight:600}
+.tl-foot{display:flex;gap:10px;align-items:flex-start;margin:4px 0 0;font-size:var(--t-small);color:var(--ink2)}
+.tl-foot .ic{color:var(--a3);margin-top:3px}
+
+/* drill */
+.drill{display:grid;gap:16px;margin-top:26px}
+@media (min-width:980px){.drill{grid-template-columns:1fr 1fr}}
+.dcard{background:var(--bg);border:2px solid var(--line);padding:18px 16px;transition:border-color .2s,translate .2s}
+.dcard:hover{border-color:var(--a2);translate:0 -2px}
+.dcard.solved{border-color:var(--a3)}
+.dhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.dno{font-size:var(--t-lede);color:var(--a2)}
+.dlives{display:flex;gap:4px}
+.dlives svg{width:18px;height:16px;color:var(--a1)}
+.dlives svg.lost{color:#3A4B6E}
+.ds{margin:0 0 12px;font:600 var(--t-body)/1.5 var(--f-body);color:var(--ink2)}
+.ds b{color:var(--a2);font-weight:600}
+.dopts{display:grid;gap:8px}
+.dopts button{display:flex;align-items:center;min-height:48px;padding:10px 14px;border:2px solid var(--q-line);background:transparent;color:var(--ink);text-align:left;font:600 var(--t-small)/1.4 var(--f-body);transition:background .2s,border-color .2s,translate .2s}
+.dopts button:hover:not(:disabled){border-color:var(--a2);translate:0 -2px}
+.dopts button.ok{background:var(--a3);border-color:var(--a3);color:var(--on-a1)}
+.dopts button.bad{background:var(--a1);border-color:var(--a1);color:var(--on-a1)}
+.dopts button:disabled{cursor:default}
+.dans{display:flex;gap:10px;align-items:flex-start;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:var(--t-small)}
+.dans .ic{font-size:var(--t-lede);color:var(--a3);margin-top:2px}
+.dans[hidden]{display:none}
+.drill-score{margin:18px 0 0;font:600 var(--t-lede)/1.3 var(--f-body);color:var(--a2)}
+
+/* switch */
+.sw{display:grid;gap:16px;margin-top:26px}
+@media (min-width:900px){.sw{grid-template-columns:1fr 1fr}}
+.swc{background:var(--card);border:2px solid var(--line);padding:18px 16px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,translate .2s}
+.swc:hover{border-color:var(--a1);translate:0 -2px}
+.swc p{margin:0}
+.swa,.swb{font:600 var(--t-body)/1.5 var(--f-body)}
+.swb{color:var(--a3)}
+.swb.fail{font-family:var(--f-px);font-size:var(--t-lede);font-weight:400;color:var(--a1)}
+.swx{font-size:var(--t-small);color:var(--ink2)}
+.swc .btn{align-self:flex-start;margin-top:auto}
+.swc.on .swa{color:var(--mute);text-decoration:line-through;text-decoration-thickness:2px}
+.swb[hidden],.swx[hidden]{display:none}
+
+/* quiz */
+.quiz{border:3px solid var(--a3)}
+.qo button.bad{color:var(--on-a1)}
+.qq u{border-bottom-width:4px}
+.qres .score{font-family:var(--f-px);font-weight:400;font-size:var(--t-h3)}
+.quiz .btn.ghost{color:var(--a2)}
+
+/* cheat */
+.cheat{border-top:3px solid var(--a3)}
+.ch .ic{color:var(--a3)}
+.ch span i{color:var(--a2);font-weight:600}
+
+/* outro, footer */
+.outro{background:var(--dark);border-top:4px solid var(--a1)}
+.outro .btn.ghost{color:var(--a2)}
+footer{background:var(--dark);border-top:2px solid var(--line)}
+footer .wrap{opacity:1;color:var(--mute)}
+
+@media (prefers-reduced-motion:reduce){.btn:hover,.btn:active,.icard:hover,.tile:hover,.stop:hover{translate:none}}
+.brand img{filter:brightness(0) invert(1)}
+html{scroll-behavior:auto}
+.topbar .pill,.tnav .pill{border-radius:0}
+.fchip .fa{color:var(--a2)}
+
+</style>
+
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="px-heart" viewBox="0 0 7 6"><path shape-rendering="crispEdges" fill="currentColor" d="M1 0h2v1H1zM4 0h2v1H4zM0 1h7v2H0zM1 3h5v1H1zM2 4h3v1H2zM3 5h1v1H3z"/></symbol>
+  <symbol id="px-coin" viewBox="0 0 6 6"><path shape-rendering="crispEdges" fill="currentColor" d="M2 0h2v1H2zM1 1h4v1H1zM0 2h6v2H0zM1 4h4v1H1zM2 5h2v1H2z"/></symbol>
+<symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-circle-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+<symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+<symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
+<symbol id="i-signpost" viewBox="0 0 24 24"><path d="M12 13v8"/><path d="M12 3v3"/><path d="M18 6a2 2 0 0 1 1.387.56l2.307 2.22a1 1 0 0 1 0 1.44l-2.307 2.22A2 2 0 0 1 18 13H6a2 2 0 0 1-1.387-.56l-2.306-2.22a1 1 0 0 1 0-1.44l2.306-2.22A2 2 0 0 1 6 6z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+<symbol id="i-list-checks" viewBox="0 0 24 24"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
+<symbol id="i-gamepad-2" viewBox="0 0 24 24"><line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></symbol>
+<symbol id="i-joystick" viewBox="0 0 24 24"><path d="M21 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2Z"/><path d="M6 15v-2"/><path d="M12 15V9"/><circle cx="12" cy="6" r="3"/></symbol>
+<symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></symbol>
+<symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+<symbol id="i-repeat-2" viewBox="0 0 24 24"><path d="m2 9 3-3 3 3"/><path d="M13 18H7a2 2 0 0 1-2-2V6"/><path d="m22 15-3 3-3-3"/><path d="M11 6h6a2 2 0 0 1 2 2v10"/></symbol>
+<symbol id="i-scan-search" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/><path d="m16 16-1.9-1.9"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+<symbol id="i-triangle-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
+<symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></symbol>
+<symbol id="i-mountain" viewBox="0 0 24 24"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></symbol>
+<symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></symbol>
+<symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></symbol>
+<symbol id="i-minimize-2" viewBox="0 0 24 24"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" x2="21" y1="10" y2="3"/><line x1="3" x2="10" y1="21" y2="14"/></symbol>
+<symbol id="i-maximize-2" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+<symbol id="i-user-round" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol>
+<symbol id="i-toggle-left" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="6" ry="6"/><circle cx="8" cy="12" r="2"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M17.599 6.5a3 3 0 0 0 .399-1.375"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M19.938 10.5a4 4 0 0 1 .585.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M19.967 17.484A4 4 0 0 1 18 18"/></symbol>
+<symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+<symbol id="i-train-front" viewBox="0 0 24 24"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/><path d="m9 15-1-1"/><path d="m15 15 1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3"/><path d="m16 19 2 3"/></symbol>
+<symbol id="i-footprints" viewBox="0 0 24 24"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4"/><path d="M4 13h4"/></symbol>
+<symbol id="i-sofa" viewBox="0 0 24 24"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z"/><path d="M4 18v2"/><path d="M20 18v2"/><path d="M12 4v9"/></symbol>
+<symbol id="i-arrow-left-right" viewBox="0 0 24 24"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></symbol>
+
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="media/logo.webp" alt="Stellas" width="30" height="30"><b>stellas</b></a>
+    <nav class="tnav" aria-label="Быстрый переход">
+      <a class="pill" href="#quiz"><svg class="ic"><use href="#i-trophy"/></svg> Тест</a>
+    </nav>
+  </div>
+  <i class="prog" id="prog"></i>
+</header>
+
+<main id="top" lang="ru">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="mega">Zu schwer, als dass: <span class="hl">миссия невыполнима</span></h1>
+      <p class="lede">Слишком дорого, чтобы купить. Слишком громко, чтобы поговорить. Причина такая большая, что результат уже не случится. Для этого в немецком две конструкции, и обе звучат на C1.</p>
+      <div class="meta"><span class="pill"><svg class="ic"><use href="#i-clock"/></svg>9 минут</span><span class="pill"><svg class="ic"><use href="#i-list-checks"/></svg>6 вопросов</span><span class="pill"><svg class="ic"><use href="#i-gamepad-2"/></svg>2 режима</span></div>
+      <div class="cta-row">
+        <a class="btn" href="#modes"><svg class="ic"><use href="#i-joystick"/></svg> Начать игру</a>
+        <a class="btn ghost" href="#route"><svg class="ic"><use href="#i-signpost"/></svg> Уровни</a>
+      </div>
+    </div>
+    <div class="cab" aria-label="Игровой экран: причина делает результат невозможным">
+      <div class="screen" id="scr">
+        <div class="hud">
+          <span class="px">Leben</span>
+          <span class="lives" id="lives"><svg class="hrt"><use href="#px-heart"/></svg><svg class="hrt"><use href="#px-heart"/></svg><svg class="hrt lost"><use href="#px-heart"/></svg></span>
+          <span class="px" id="lvl">1/3</span>
+        </div>
+        <p class="sent" lang="de" id="sent">Der Text ist <span class="z">zu kompliziert</span>, <span class="a">als dass</span> Anfänger ihn verstehen <span class="k">könnten</span>.</p>
+        <p class="str" id="str">Текст слишком сложный: новички его не поймут.</p>
+        <div class="over px" id="over">Mission failed</div>
+      </div>
+      <div class="deck" aria-hidden="true">
+        <span class="stick"></span>
+        <span class="bt b1"></span><span class="bt b2"></span><span class="bt b3"></span>
+        <span class="slot"><svg><use href="#px-coin"/></svg></span>
+      </div>
+      <p class="legend"><span class="z">zu + Adjektiv</span><span class="a">als dass</span><span class="k">Konjunktiv II</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <h2 class="mega s">Последний жетон <span class="hl">в Пратере</span></h2>
+    <div class="cards3 stg">
+      <article class="icard">
+        <span class="tab px">1-1</span>
+        <svg class="ic big"><use href="#i-coins"/></svg>
+        <h3>Жетон</h3>
+        <p>У меня был жетон. Жетон на автомат в Пратере, последний из пяти. Автомат был старый, с гонками. Гонки я проиграл четыре раза подряд. На экране каждый раз одно и то же: Mission failed.</p>
+      </article>
+      <article class="icard">
+        <span class="tab px">1-2</span>
+        <svg class="ic big"><use href="#i-users"/></svg>
+        <h3>Смотритель</h3>
+        <p>Подходит смотритель. Смотрит на мой экран. Говорит: <b lang="de">Das Spiel ist zu schwer, als dass Anfänger es schaffen könnten.</b> Я понял слово Anfänger. Остальное понял по лицу.</p>
+      </article>
+      <article class="icard">
+        <span class="tab px">1-3</span>
+        <svg class="ic big"><use href="#i-flag"/></svg>
+        <h3>Последняя попытка</h3>
+        <p>Говорю: <b lang="de">ein Versuch noch.</b> Говорит: <b lang="de">bitte.</b> Кидаю последний жетон. Вылетаю на втором повороте. Смотритель кивает. Получается, он сказал правду. Причём с Konjunktiv II.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="route-sec" id="route">
+  <div class="wrap">
+    <h2 class="mega s">Выбор <span class="hl">уровня</span></h2>
+    <div class="route">
+      <i class="rt-line"><i id="rtFill"></i></i>
+      <a class="stop" href="#idea"><span class="dot px">1</span><span><b>Главная идея</b>Причина ломает результат</span></a>
+      <a class="stop" href="#modes"><span class="dot px">2</span><span><b>Два режима</b>als dass и um&nbsp;…&nbsp;zu</span></a>
+      <a class="stop" href="#versus"><span class="dot px">3</span><span><b>Какой режим когда</b>Подлежащее решает</span></a>
+      <a class="stop" href="#obstacles"><span class="dot px">4</span><span><b>Препятствия</b>Семь прилагательных с zu</span></a>
+      <a class="stop" href="#past"><span class="dot px">5</span><span><b>Прошлое</b>hätte&nbsp;…&nbsp;können</span></a>
+      <a class="stop" href="#build"><span class="dot px">6</span><span><b>Собери уровень</b>Пять предложений</span></a>
+      <a class="stop" href="#switch"><span class="dot px">7</span><span><b>Смена режима</b>Четыре перевода</span></a>
+      <a class="stop" href="#quiz"><span class="dot px">8</span><span><b>Тест и шпаргалка</b>Шесть вопросов</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="band-wrap" aria-hidden="true"><div class="band"><div class="track">
+  <span><i>zu teuer</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu laut</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu schwierig</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu kompliziert</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu gefährlich</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu klein</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu groß</i> <svg class="dot"><use href="#px-heart"/></svg></span>
+  <span><i>zu teuer</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu laut</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu schwierig</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu kompliziert</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu gefährlich</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu klein</i> <svg class="dot"><use href="#px-heart"/></svg> <i>zu groß</i> <svg class="dot"><use href="#px-heart"/></svg></span>
+</div></div></div>
+
+<section id="idea">
+  <div class="wrap two">
+    <div>
+      <h2 class="mega s">Причина <span class="hl">ломает результат</span></h2>
+      <div class="copy rv">
+        <p>Irreale Folgesätze: следствие, которое не наступит. Причина такая большая, что результат уже невозможен. Условие не выполняется. Или невыполнимо в принципе.</p>
+        <p>Как в игре: стена слишком высокая, персонаж не перепрыгнет. Сколько жетонов ни кидай.</p>
+      </div>
+      <div class="formula rv"><span class="z">zu + Adjektiv</span><b>,</b><span class="a">als dass</span><b>+</b><span class="k">Konjunktiv II</span></div>
+      <p class="copy rv note-line">Konjunktiv II тут обязателен. Результат нереальный, значит и глагол в нереальной форме: könnte, wäre, hätte.</p>
+    </div>
+    <div class="morphcard rv" data-fliphost="Реальность|Нереальность">
+      <div class="mc-head"><svg class="ic"><use href="#i-arrow-left-right"/></svg> Сейчас: <b data-lbl>Реальность</b></div>
+      <div class="mrow"><span class="pp">wir</span><span class="flip" data-from="können " data-to="könnten"></span><button type="button" class="say" data-say="als dass wir es kaufen könnten" aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></div>
+      <div class="mrow"><span class="pp">man</span><span class="flip" data-from="kann  " data-to="könnte"></span><button type="button" class="say" data-say="als dass man sich unterhalten könnte" aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></div>
+      <div class="mrow"><span class="pp">es</span><span class="flip" data-from="ist " data-to="wäre"></span><button type="button" class="say" data-say="als dass es möglich wäre" aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></div>
+      <div class="mrow"><span class="pp">ich</span><span class="flip" data-from="habe " data-to="hätte"></span><button type="button" class="say" data-say="als dass ich Zeit dafür hätte" aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></div>
+      <p class="mc-foot">Реальность говорит kann и ist. После als dass включается нереальность: könnte и wäre.</p>
+    </div>
+  </div>
+</section>
+
+<section id="modes" class="panel">
+  <div class="wrap">
+    <h2 class="mega s">Два режима <span class="hl">одной игры</span></h2>
+    <p class="lede">Один и тот же смысл: слишком, чтобы. Режим A длинный и формальный. Режим B короткий и проще. Выбор зависит от того, кто действует во второй части.</p>
+    <div class="modes stg">
+      <article class="mode">
+        <header><span class="px tagm">Mode A</span><svg class="ic"><use href="#i-brain"/></svg></header>
+        <h3 lang="de">zu + Adj, als dass + Konj. II</h3>
+        <p class="schema" lang="de"><span>Hauptsatz: … <i class="z">zu + Adjektiv</i></span><span>Nebensatz: <i class="a">als dass</i> + Subjekt + … + <i class="k">Konj. II</i></span></p>
+        <ul class="ex">
+          <li><span lang="de">Der Text ist zu kompliziert, als dass Anfänger ihn verstehen könnten.</span><button type="button" class="say" data-say="Der Text ist zu kompliziert, als dass Anfänger ihn verstehen könnten." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></li>
+          <li><span lang="de">Die Aufgabe ist zu schwer, als dass Schüler sie lösen könnten.</span><button type="button" class="say" data-say="Die Aufgabe ist zu schwer, als dass Schüler sie lösen könnten." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></li>
+        </ul>
+        <p class="tip">Письменная формальная речь, научные и экзаменационные тексты. Подчёркивает: результат невозможен. Новички текст не поймут. Точка.</p>
+      </article>
+      <article class="mode">
+        <header><span class="px tagm">Mode B</span><svg class="ic"><use href="#i-zap"/></svg></header>
+        <h3 lang="de">zu + Adj, um&nbsp;…&nbsp;zu</h3>
+        <p class="schema" lang="de"><span>Hauptsatz: … <i class="z">zu + Adjektiv</i></span><span>Infinitivsatz: <i class="a">um</i> + … + <i class="k">zu + Infinitiv</i></span></p>
+        <ul class="ex">
+          <li><span lang="de">Der Text ist zu kompliziert, um ihn zu verstehen.</span><button type="button" class="say" data-say="Der Text ist zu kompliziert, um ihn zu verstehen." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></li>
+          <li><span lang="de">Er ist zu müde, um weiterzuarbeiten.</span><button type="button" class="say" data-say="Er ist zu müde, um weiterzuarbeiten." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></li>
+        </ul>
+        <p class="tip">Компактнее и разговорнее. Konjunktiv не нужен. Работает, когда действует тот же, кто в главной части, или неопределённое man.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="versus">
+  <div class="wrap">
+    <h2 class="mega s">Какой режим <span class="hl">когда</span></h2>
+    <p class="lede">Смотри, кто действует во второй части. Конкретный другой человек, значит als dass. Тот же или man, значит можно um&nbsp;…&nbsp;zu.</p>
+    <div class="vs stg">
+      <div class="vrow">
+        <span class="vk px">A</span>
+        <div><b>als dass + Konj. II</b><span>формально, во второй части конкретное другое лицо</span><p lang="de">Die Aufgabe ist zu schwer, als dass Schüler sie lösen könnten.</p></div>
+        <button type="button" class="say" data-say="Die Aufgabe ist zu schwer, als dass Schüler sie lösen könnten." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button>
+      </div>
+      <div class="vrow">
+        <span class="vk px">B</span>
+        <div><b>um&nbsp;…&nbsp;zu</b><span>нейтрально, то же подлежащее или man</span><p lang="de">Die Aufgabe ist zu schwer, um sie zu lösen.</p></div>
+        <button type="button" class="say" data-say="Die Aufgabe ist zu schwer, um sie zu lösen." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button>
+      </div>
+    </div>
+    <div class="flow rv" data-flow='[{"t":"Das Auto ist zu teuer. Wir kaufen es nicht.","hit":0,"out":"als dass","a":"Das Auto ist zu teuer, als dass wir es kaufen könnten."},{"t":"Er ist zu müde. Er arbeitet nicht weiter.","hit":1,"out":"um&nbsp;…&nbsp;zu","a":"Er ist zu müde, um weiterzuarbeiten."},{"t":"Die Musik ist zu laut. Man unterhält sich nicht.","hit":2,"out":"оба режима","a":"Die Musik ist zu laut, als dass man sich unterhalten könnte."},{"t":"Der Film ist zu kompliziert. Kinder verstehen ihn nicht.","hit":0,"out":"als dass","a":"Der Film ist zu kompliziert, als dass Kinder ihn verstehen könnten."},{"t":"Der Berg ist zu steil. Man besteigt ihn nicht.","hit":2,"out":"оба режима","a":"Der Berg ist zu steil, um ihn zu besteigen."}]'>
+      <p class="fh"><svg class="ic"><use href="#i-scan-search"/></svg>Выбор режима</p>
+      <div class="fchip"><span class="fq" lang="de">Das Auto ist zu teuer. Wir kaufen es nicht.</span><span class="fa" lang="de"></span></div>
+      <div class="fn"><div class="fqq"><svg class="ic"><use href="#i-users"/></svg>Во второй части действует другой конкретный человек?</div><span class="res">als dass</span></div>
+      <div class="fno">нет</div>
+      <div class="fn"><div class="fqq"><svg class="ic"><use href="#i-user-round"/></svg>Действует тот же, кто в главной части?</div><span class="res">um&nbsp;…&nbsp;zu</span></div>
+      <div class="fno">нет</div>
+      <div class="fn else"><span class="res">Значит, man: подходят оба режима</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="obstacles" class="panel">
+  <div class="wrap">
+    <h2 class="mega s">Препятствия: <span class="hl">семь прилагательных</span></h2>
+    <p class="lede">Самые частые стены на пути к результату. Нажми на плитку, и она скажет свою фразу.</p>
+    <div class="tiles stg">
+      <button type="button" class="tile" data-say="Die Aufgabe ist zu schwierig, um sie allein zu lösen."><svg class="ic"><use href="#i-puzzle"/></svg><b lang="de">zu schwierig</b><span lang="de">Die Aufgabe ist zu schwierig, um sie allein zu lösen.</span></button>
+      <button type="button" class="tile" data-say="Der Vertrag ist zu kompliziert, als dass ich ihn unterschreiben würde."><svg class="ic"><use href="#i-book-open"/></svg><b lang="de">zu kompliziert</b><span lang="de">Der Vertrag ist zu kompliziert, als dass ich ihn unterschreiben würde.</span></button>
+      <button type="button" class="tile" data-say="Die Wohnung in Wien ist zu teuer, als dass wir sie mieten könnten."><svg class="ic"><use href="#i-house"/></svg><b lang="de">zu teuer</b><span lang="de">Die Wohnung in Wien ist zu teuer, als dass wir sie mieten könnten.</span></button>
+      <button type="button" class="tile" data-say="Der Weg ist zu gefährlich, um ihn im Winter zu gehen."><svg class="ic"><use href="#i-triangle-alert"/></svg><b lang="de">zu gefährlich</b><span lang="de">Der Weg ist zu gefährlich, um ihn im Winter zu gehen.</span></button>
+      <button type="button" class="tile" data-say="Der Zug ist zu laut, als dass man schlafen könnte."><svg class="ic"><use href="#i-train-front"/></svg><b lang="de">zu laut</b><span lang="de">Der Zug ist zu laut, als dass man schlafen könnte.</span></button>
+      <button type="button" class="tile" data-say="Das Zimmer ist zu klein, um dort zu arbeiten."><svg class="ic"><use href="#i-minimize-2"/></svg><b lang="de">zu klein</b><span lang="de">Das Zimmer ist zu klein, um dort zu arbeiten.</span></button>
+      <button type="button" class="tile" data-say="Der Schrank ist zu groß, als dass er in den Lift passen würde."><svg class="ic"><use href="#i-sofa"/></svg><b lang="de">zu groß</b><span lang="de">Der Schrank ist zu groß, als dass er in den Lift passen würde.</span></button>
+    </div>
+    <h3 class="sub">Четыре бонуса, которые спасают жизнь</h3>
+    <div class="bonus stg">
+      <div class="bn"><svg class="ic"><use href="#i-target"/></svg><p>В als dass почти всегда Konjunktiv II: könnte, wäre, hätte. Речь о нереальном действии.</p></div>
+      <div class="bn"><svg class="ic"><use href="#i-ban"/></svg><p>В um&nbsp;…&nbsp;zu Konjunktiv не нужен. Просто инфинитив с zu.</p></div>
+      <div class="bn"><svg class="ic"><use href="#i-repeat-2"/></svg><p>Подлежащее совпадает или это неопределённое man: можно um&nbsp;…&nbsp;zu.</p></div>
+      <div class="bn"><svg class="ic"><use href="#i-info"/></svg><p>Во второй части конкретное другое лицо (wir, ich, Anfänger): als dass.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="past">
+  <div class="wrap two">
+    <div>
+      <h2 class="mega s">Прошлое: <span class="hl">hätte&nbsp;…&nbsp;können</span></h2>
+      <div class="copy rv">
+        <p>Когда игра уже проиграна, Konjunktiv II переезжает в прошлое. С модальным глаголом получается двойной инфинитив, а hätte встаёт перед ним.</p>
+        <p>Порядок жёсткий: hätte, потом основной глагол, потом können. (Немецкий любит, когда в конце очередь из глаголов.)</p>
+      </div>
+    </div>
+    <div class="timeline rv">
+      <div class="tl"><span class="px tlk">Jetzt</span><p lang="de">…, als dass ich sie <b class="k">bestehen könnte</b>.</p><button type="button" class="say" data-say="Die Prüfung ist zu schwer, als dass ich sie bestehen könnte." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></div>
+      <div class="tl"><span class="px tlk">Damals</span><p lang="de">…, als dass ich sie <b class="k">hätte bestehen können</b>.</p><button type="button" class="say" data-say="Die Prüfung war zu schwer, als dass ich sie hätte bestehen können." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></div>
+      <div class="tl"><span class="px tlk">Damals</span><p lang="de">Der Berg war zu steil, als dass man ihn <b class="k">hätte besteigen können</b>.</p><button type="button" class="say" data-say="Der Berg war zu steil, als dass man ihn hätte besteigen können." aria-label="Послушать"><svg><use href="#i-volume-2"/></svg></button></div>
+      <p class="tl-foot"><svg class="ic"><use href="#i-history"/></svg>Die Prüfung war zu schwer. Экзамен уже был, и результат уже невозможен.</p>
+    </div>
+  </div>
+</section>
+
+<section id="build" class="panel">
+  <div class="wrap">
+    <h2 class="mega s">Собери уровень: <span class="hl">пять предложений</span></h2>
+    <p class="lede">Задание из урока. Выбери правильную сборку. Неверный вариант снимает жизнь, но игра продолжается.</p>
+    <div class="drill" id="drill"></div>
+    <p class="drill-score" id="drillScore" aria-live="polite">Пройдено 0 из 5</p>
+  </div>
+</section>
+
+<section id="switch">
+  <div class="wrap">
+    <h2 class="mega s">Смена режима: <span class="hl">A ↔ B</span></h2>
+    <p class="lede">Второе задание урока. Переключи режим и посмотри, получится ли перевод. Иногда не получается, и это тоже ответ.</p>
+    <div class="sw stg">
+      <article class="swc">
+        <p class="swa" lang="de">Die Wohnung ist zu klein, um dort mit drei Personen zu wohnen.</p>
+        <p class="swb" lang="de" hidden>Die Wohnung ist zu klein, als dass man dort mit drei Personen wohnen könnte.</p>
+        <p class="swx" hidden>Подлежащее не названо, подразумевается man. Значит, можно перейти на als dass с man и Konjunktiv II.</p>
+        <button type="button" class="btn ghost swbtn"><svg class="ic"><use href="#i-toggle-left"/></svg><span>Сменить режим</span></button>
+      </article>
+      <article class="swc">
+        <p class="swa" lang="de">Das Buch ist zu langweilig, als dass ich es zu Ende lesen würde.</p>
+        <p class="swb" lang="de" hidden>Das Buch ist zu langweilig, um es zu Ende zu lesen.</p>
+        <p class="swx" hidden>Перевод возможен, если говорить обобщённо. Конкретное ich пропадает, и фраза звучит как суждение для любого читателя.</p>
+        <button type="button" class="btn ghost swbtn"><svg class="ic"><use href="#i-toggle-left"/></svg><span>Сменить режим</span></button>
+      </article>
+      <article class="swc">
+        <p class="swa" lang="de">Der Berg war zu steil, um ihn zu besteigen.</p>
+        <p class="swb" lang="de" hidden>Der Berg war zu steil, als dass man ihn hätte besteigen können.</p>
+        <p class="swx" hidden>Подлежащее не названо, это man. Прошлое, поэтому hätte&nbsp;…&nbsp;können.</p>
+        <button type="button" class="btn ghost swbtn"><svg class="ic"><use href="#i-toggle-left"/></svg><span>Сменить режим</span></button>
+      </article>
+      <article class="swc">
+        <p class="swa" lang="de">Der Film war zu kompliziert, als dass Kinder ihn verstehen könnten.</p>
+        <p class="swb px fail" hidden>Mission failed</p>
+        <p class="swx" hidden>Перевод невозможен. Подлежащие разные: der Film и Kinder. Режим B потеряет детей, поэтому als dass обязателен.</p>
+        <button type="button" class="btn ghost swbtn"><svg class="ic"><use href="#i-toggle-left"/></svg><span>Сменить режим</span></button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="quiz" class="quiz-sec">
+  <div class="wrap">
+    <h2 class="mega s">Финальный босс: <span class="hl">шесть вопросов</span></h2>
+    <p class="lede">Три вопроса про режим, три про форму глагола. После каждого ответа короткий разбор.</p>
+    <div class="quiz rv" id="qz"></div>
+  </div>
+</section>
+
+<section id="cheat" class="panel">
+  <div class="wrap">
+    <h2 class="mega s">Шпаргалка <span class="hl">на один экран</span></h2>
+    <div class="cheat">
+      <div class="ch"><svg class="ic"><use href="#i-brain"/></svg><b lang="de">zu + Adj, als dass + Konj. II</b><span>формально, другое лицо: <i lang="de">zu teuer, als dass wir es kaufen könnten</i></span></div>
+      <div class="ch"><svg class="ic"><use href="#i-zap"/></svg><b lang="de">zu + Adj, um&nbsp;…&nbsp;zu</b><span>то же подлежащее или man: <i lang="de">zu müde, um weiterzuarbeiten</i></span></div>
+      <div class="ch"><svg class="ic"><use href="#i-target"/></svg><b>Konjunktiv II</b><span>только в als dass: <i lang="de">könnte, wäre, hätte, würde</i></span></div>
+      <div class="ch"><svg class="ic"><use href="#i-history"/></svg><b>Прошлое</b><span><i lang="de">als dass ich sie hätte bestehen können</i></span></div>
+      <div class="ch"><svg class="ic"><use href="#i-users"/></svg><b>Разные подлежащие</b><span>только als dass: <i lang="de">zu kompliziert, als dass Kinder ihn verstehen könnten</i></span></div>
+      <div class="ch"><svg class="ic"><use href="#i-repeat-2"/></svg><b>man</b><span>оба режима: <i lang="de">um sie zu lösen</i> или <i lang="de">als dass man sie lösen könnte</i></span></div>
+      <div class="ch"><svg class="ic"><use href="#i-puzzle"/></svg><b>Частые стены</b><span><i lang="de">zu schwierig, kompliziert, teuer, gefährlich, laut, klein, groß</i></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="outro">
+  <div class="wrap">
+    <h2 class="mega">Результату game over. <span class="hl">Тебе level up.</span></h2>
+    <p class="lede">Слишком сложно, чтобы выучить за вечер? Уже нет. Вернись через три дня и пройди босса ещё раз. Повтор работает лучше новых жетонов.</p>
+    <div class="cta-row"><a class="btn" href="#quiz"><svg class="ic"><use href="#i-rotate-ccw"/></svg> К тесту</a><a class="btn ghost" href="#route"><svg class="ic"><use href="#i-signpost"/></svg> Уровни</a></div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><span>Stellas · немецкий без воды</span><span>Гайд: нереальные следственные предложения · 2026</span></div></footer>
+
+<script>
+window.QUIZ = {
+  hint: 'Выбери вариант. Смотри, кто действует во второй части.',
+  hintIcon: 'i-lightbulb',
+  colors: ['#FF4FA3','#FFE14D','#3DDBD9','#EEF2FB'],
+  msgs: ['Шесть из шести. Босс повержен, жизни целы.', 'Почти. Перечитай уровень про Konjunktiv II и прошлое.', 'Game over, но жетоны бесконечные. Пролистай режимы и попробуй ещё раз.'],
+  items: [
+    {q:'Die Musik ist zu laut, ___ man sich unterhalten könnte.', o:['als dass','um','damit'], c:0, x:'В конце könnte, значит Konjunktiv II. Konjunktiv II живёт только в als dass.'},
+    {q:'Er ist zu müde, ___ weiterzuarbeiten.', o:['als dass','um','dass'], c:1, x:'Устал он, работать дальше тоже он. Подлежащее то же, в конце zu + Infinitiv: um … zu.'},
+    {q:'Das Auto ist zu teuer, als dass wir es kaufen ___.', o:['können','könnten','konnten'], c:1, x:'После als dass нереальность: könnten. (Машину всё равно не купим. Хотя бы грамматика будет дорогая.)'},
+    {q:'Die Prüfung war zu schwer, als dass ich sie ___ bestehen können.', o:['hätte','wäre','würde'], c:0, x:'Прошлое с модальным глаголом: hätte + bestehen + können. hätte стоит перед двойным инфинитивом.'},
+    {q:'Der Film war zu kompliziert, ___ Kinder ihn verstehen könnten.', o:['um','als dass','ob'], c:1, x:'Фильм и дети, подлежащие разные. В режиме B дети потерялись бы, поэтому только als dass.'},
+    {q:'Der Kaffee ist zu heiß, um ihn sofort ___.', o:['trinken','zu trinken','getrunken'], c:1, x:'Режим B заканчивается на zu + Infinitiv: um ihn sofort zu trinken.'}
+  ]
+};
+
+window.siteInit = function(api){
+  var G = api.G, reduce = api.reduce, $ = api.$, $$ = api.$$, say = api.say, whenVisible = api.whenVisible;
+  var HEART = '<svg class="hrt"><use href="#px-heart"/></svg>';
+
+  /* hero: three levels, each one costs a life */
+  var L = [
+    {s:'Der Text ist <span class="z">zu kompliziert</span>, <span class="a">als dass</span> Anfänger ihn verstehen <span class="k">könnten</span>.', t:'Текст слишком сложный: новички его не поймут.'},
+    {s:'Das Auto ist <span class="z">zu teuer</span>, <span class="a">als dass</span> wir es kaufen <span class="k">könnten</span>.', t:'Машина слишком дорогая: купить её не выйдет.'},
+    {s:'Die Musik ist <span class="z">zu laut</span>, <span class="a">als dass</span> man sich unterhalten <span class="k">könnte</span>.', t:'Музыка слишком громкая: поговорить не получится.'}
+  ];
+  var sent = $('#sent'), str = $('#str'), over = $('#over'), lvl = $('#lvl'), hearts = $$('#lives .hrt'), scr = $('#scr');
+  if(G && !reduce && sent){
+    var li = 0, tl = null;
+    var play = function(){
+      var d = L[li];
+      sent.innerHTML = d.s; str.textContent = d.t; lvl.textContent = (li+1) + '/3';
+      hearts.forEach(function(h, k){ h.classList.toggle('lost', k < li); });
+      tl = G.timeline({onComplete:function(){ li = (li+1) % L.length; play(); }});
+      tl.set(over, {clipPath:'inset(0 100% 0 0)'})
+        .from($$('span', sent), {scale:.5, duration:.45, ease:'power3.out', stagger:.45, delay:.3})
+        .to(hearts[li], {scale:1.4, duration:.2, ease:'power2.out'}, '+=.4')
+        .call(function(){ hearts[li].classList.add('lost'); })
+        .to(hearts[li], {scale:1, duration:.3, ease:'power3.out'})
+        .to(over, {clipPath:'inset(0 0% 0 0)', duration:.6, ease:'steps(8)'})
+        .to({}, {duration:2.4});
+    };
+    whenVisible(scr, function(){ if(!tl) play(); else tl.resume(); }, function(){ tl && tl.pause(); }, .2);
+  }
+  if(scr) scr.addEventListener('click', function(){ say(sent.textContent); });
+
+  /* build the level: exercise 1 */
+  var D = [
+    {s:'Das Auto ist (zu teuer), (dass wir es kaufen).', o:['Das Auto ist zu teuer, um wir es zu kaufen.','Das Auto ist zu teuer, als dass wir es kaufen könnten.','Das Auto ist zu teuer, als dass wir es kaufen können.'], c:1, x:'Подлежащие разные: das Auto и wir. В um … zu конкретное wir потерялось бы, поэтому als dass и Konjunktiv II: könnten.'},
+    {s:'Die Musik ist (zu laut), (dass man sich unterhalten kann).', o:['Die Musik ist zu laut, dass man sich unterhalten könnte.','Die Musik ist zu laut, als dass man sich unterhalten kann.','Die Musik ist zu laut, als dass man sich unterhalten könnte.'], c:2, x:'Музыка в главной части, man в придаточной. als dass и Konjunktiv II: könnte. Без als союз ломается.'},
+    {s:'Die Prüfung war (zu schwer), (ich bestand sie nicht).', o:['Die Prüfung war zu schwer, als dass ich sie hätte bestehen können.','Die Prüfung war zu schwer, als dass ich sie bestanden könnte.','Die Prüfung war zu schwer, um ich sie zu bestehen.'], c:0, x:'Экзамен и ich, подлежащие разные. Прошлое, поэтому Konjunktiv II прошедшего: hätte bestehen können.'},
+    {s:'Der Kaffee ist (zu heiß), (man trinkt ihn nicht sofort).', o:['Der Kaffee ist zu heiß, als dass man ihn sofort trinkt.','Der Kaffee ist zu heiß, als dass man ihn sofort trinken könnte.','Der Kaffee ist zu heiß, als man ihn sofort trinken könnte.'], c:1, x:'Кофе и man. als dass, в конце Konjunktiv II: trinken könnte. Indikativ trinkt тут звучит как реальность, а результат нереальный.'},
+    {s:'Das Problem ist (zu komplex), (dass die Regierung es in kurzer Zeit löst).', o:['Das Problem ist zu komplex, um die Regierung es in kurzer Zeit zu lösen.','Das Problem ist zu komplex, als dass die Regierung es in kurzer Zeit lösen kann.','Das Problem ist zu komplex, als dass die Regierung es in kurzer Zeit lösen könnte.'], c:2, x:'Проблема и правительство. Конкретное другое лицо, значит als dass + lösen könnte.'}
+  ];
+  var host = $('#drill'), score = $('#drillScore'), doneN = 0;
+  if(host){
+    host.innerHTML = D.map(function(d, i){
+      return '<article class="dcard" data-i="'+i+'"><div class="dhead"><span class="dno px">'+(i+1)+'/5</span><span class="dlives" aria-label="Жизни">'+HEART+HEART+HEART+'</span></div>' +
+        '<p class="ds" lang="de">' + d.s + '</p>' +
+        '<div class="dopts">' + d.o.map(function(o, k){ return '<button type="button" lang="de" data-k="'+k+'">'+o+'</button>'; }).join('') + '</div>' +
+        '<div class="dans" hidden></div></article>';
+    }).join('');
+    $$('.dcard', host).forEach(function(card){
+      var d = D[+card.dataset.i], ans = $('.dans', card), lost = 0;
+      $$('.dopts button', card).forEach(function(b){
+        b.addEventListener('click', function(){
+          var ok = +b.dataset.k === d.c;
+          b.classList.add(ok ? 'ok' : 'bad');
+          if(!ok){
+            var hs = $$('.dlives .hrt', card); if(lost < hs.length){ hs[hs.length-1-lost].classList.add('lost'); lost++; }
+            b.disabled = true;
+            if(G && !reduce) G.fromTo(b, {x:-6}, {x:0, duration:.45, ease:'power3.out'});
+            return;
+          }
+          $$('.dopts button', card).forEach(function(x){ x.disabled = true; });
+          ans.hidden = false;
+          ans.innerHTML = '<svg class="ic"><use href="#i-circle-check"/></svg><span>' + d.x + '</span>';
+          card.classList.add('solved'); say(d.o[d.c]);
+          doneN++; score.textContent = 'Пройдено ' + doneN + ' из ' + D.length + (doneN === D.length ? '. Уровень пройден.' : '');
+          if(G && !reduce) G.from(ans, {y:-8, duration:.4, ease:'power3.out'});
+        });
+      });
+    });
+  }
+
+  /* mode switch: exercise 2 */
+  $$('.swc').forEach(function(c){
+    var b = $('.swbtn', c), on = false;
+    b.addEventListener('click', function(){
+      on = !on; c.classList.toggle('on', on);
+      $('.swb', c).hidden = !on; $('.swx', c).hidden = !on;
+      $('span', b).textContent = on ? 'Вернуть режим' : 'Сменить режим';
+      var nb = $('.swb', c);
+      if(on && !nb.classList.contains('fail')) say(nb.textContent);
+      if(on && G && !reduce) G.from([nb, $('.swx', c)], {y:10, duration:.4, ease:'power3.out', stagger:.08});
+    });
+  });
+};
+
+function guideInit(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var G = window.gsap && window.ScrollTrigger ? window.gsap : null;
+  if(G){
+    try{ G.registerPlugin(ScrollTrigger); window.SplitText && G.registerPlugin(SplitText); window.MotionPathPlugin && G.registerPlugin(MotionPathPlugin); }catch(e){ G = null; }
+  }
+  if(G){ document.documentElement.classList.add('gs'); ScrollTrigger.config({ignoreMobileResize:true}); }
+  var MP = G && window.MotionPathPlugin, ST = G && window.SplitText;
+  function $(s,r){ return (r||document).querySelector(s); }
+  function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+
+  /* speech */
+  var tts = 'speechSynthesis' in window;
+  if(!tts) document.documentElement.classList.add('no-tts');
+  var deVoice = null;
+  function pickVoice(){ try{ var v = speechSynthesis.getVoices(); deVoice = v.find(function(x){return /^de/i.test(x.lang)}) || null; }catch(e){} }
+  if(tts){ pickVoice(); try{ speechSynthesis.onvoiceschanged = pickVoice; }catch(e){} }
+  function say(text, btn){
+    if(!tts || !text) return;
+    try{
+      speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = 'de-DE'; u.rate = .88; if(deVoice) u.voice = deVoice;
+      if(btn){ btn.classList.add('on'); u.onend = u.onerror = function(){ btn.classList.remove('on'); }; }
+      speechSynthesis.speak(u);
+    }catch(e){}
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-say]');
+    if(!b) return;
+    e.stopPropagation && b.classList.contains('say') && e.stopPropagation();
+    say(b.dataset.say, b.classList.contains('say') ? b : null);
+  }, true);
+
+  function whenVisible(el, on, off, th){
+    if(!el) return;
+    if(!('IntersectionObserver' in window)){ on(); return; }
+    new IntersectionObserver(function(es){ es.forEach(function(en){ en.isIntersecting ? on() : (off && off()); }); }, {threshold:th||.25}).observe(el);
+  }
+
+  /* flip letters */
+  function buildFlip(el){
+    var a = el.dataset.from, b = el.dataset.to, n = Math.max(a.length, b.length), html = '';
+    for(var i=0;i<n;i++){
+      var x = a[i]||'', y = b[i]||'';
+      html += x===y ? '<span>'+x+'</span>' : '<span class="fl"><i class="fa">'+x+'</i><i class="fb">'+y+'</i></span>';
+    }
+    el.innerHTML = html;
+  }
+  $$('.flip[data-from]').forEach(buildFlip);
+  function loopFlip(host, flips, lbl, names){
+    var t = null;
+    function tick(){ flips.forEach(function(m){ m.classList.toggle('to'); }); if(lbl && names) lbl.textContent = flips[0].classList.contains('to') ? names[1] : names[0]; }
+    if(reduce){ flips.forEach(function(m){ m.classList.add('to'); }); if(lbl && names) lbl.textContent = names[1]; return; }
+    whenVisible(host, function(){ if(t) return; setTimeout(tick, 400); t = setInterval(tick, 2400); }, function(){ clearInterval(t); t=null; });
+  }
+  $$('[data-fliphost]').forEach(function(h){
+    var names = h.dataset.fliphost ? h.dataset.fliphost.split('|') : null;
+    loopFlip(h, $$('.flip', h), $('[data-lbl]', h), names);
+  });
+
+  /* reveal */
+  $$('.stg').forEach(function(g){ Array.prototype.forEach.call(g.children, function(c,i){ c.style.setProperty('--i', i); }); });
+  if(G && !reduce){
+    $$('.mega').forEach(function(h){
+      var targets = h;
+      if(ST){ try{ var sp = new SplitText(h, {type:'words', wordsClass:'wd'}); targets = sp.words; }catch(e){} }
+      G.from(targets, {yPercent:30, duration:.7, ease:'power3.out', stagger:.04, scrollTrigger:{trigger:h, start:'top 90%', once:true}});
+      $$('.hl', h).forEach(function(hl){
+        G.from(hl, {scale:1.08, duration:.8, ease:'power3.out', delay:.25, scrollTrigger:{trigger:h, start:'top 90%', once:true}});
+      });
+    });
+    G.set('.rv', {y:40});
+    ScrollTrigger.batch('.rv', {start:'top 95%', once:true, onEnter:function(b){ G.to(b, {y:0, duration:.9, ease:'power3.out', stagger:.08}); }});
+    $$('.stg').forEach(function(g){
+      G.from(g.children, {y:30, duration:.7, ease:'power3.out', stagger:.07, scrollTrigger:{trigger:g, start:'top 90%', once:true}});
+    });
+    ScrollTrigger.batch('.bx', {start:'top 92%', once:true, onEnter:function(b){ G.from(b, {y:50, duration:.8, ease:'power3.out', stagger:.07}); }});
+  } else if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }); }, {rootMargin:'0px 0px 8% 0px', threshold:.12});
+    $$('.rv,.stg').forEach(function(el){ io.observe(el); });
+  }
+
+  if(G && !reduce){
+    var pg = $('#prog'); if(pg) G.to(pg, {scaleX:1, ease:'none', scrollTrigger:{trigger:'main', start:'top top', end:'bottom bottom', scrub:.3}});
+    var rf = $('#rtFill'); if(rf) G.fromTo(rf, {scaleY:0}, {scaleY:1, ease:'none', scrollTrigger:{trigger:'#route', start:'top 75%', end:'bottom 40%', scrub:.5}});
+    if($('#route')) G.from('#route .stop .dot', {scale:.3, duration:.6, ease:'power3.out', stagger:.08, scrollTrigger:{trigger:'#route', start:'top 85%', once:true}});
+    $$('.track').forEach(function(tr){
+      var dir = tr.closest('.band.b2') ? 1 : -1;
+      var loop = G.fromTo(tr, {xPercent: dir<0 ? 0 : -50}, {xPercent: dir<0 ? -50 : 0, duration:28, ease:'none', repeat:-1});
+      var band = tr.parentNode;
+      ScrollTrigger.create({trigger:band, start:'top bottom', end:'bottom top', onUpdate:function(self){
+        var v = self.getVelocity();
+        G.to(loop, {timeScale: 1 + Math.min(Math.abs(v)/300, 5), duration:.2, overwrite:true});
+        G.to(loop, {timeScale:1, duration:1.2, delay:.25, overwrite:false});
+      }});
+    });
+    $$('.count').forEach(function(c){
+      var to = +c.dataset.to, o = {v:0};
+      ScrollTrigger.create({trigger:c, start:'top 92%', once:true, onEnter:function(){
+        G.to(o, {v:to, duration:1.6, ease:'power2.out', onUpdate:function(){ c.textContent = Math.round(o.v) + '+'; }});
+      }});
+      c.textContent = to + '+';
+    });
+    var steps = $$('#ladder .step'), me = $('#me');
+    if(steps.length && me){
+      G.from(steps, {scaleY:.15, duration:.9, ease:'power3.out', stagger:.1, scrollTrigger:{trigger:'#ladder', start:'top 85%', once:true}});
+      var htl = G.timeline({repeat:-1, repeatDelay:1.2, paused:true});
+      var pos = function(i){ var s = steps[i], p = s.parentNode.getBoundingClientRect(), r = s.getBoundingClientRect(); return {x:r.left - p.left + r.width/2 - 15, y:r.top - p.top - 34}; };
+      var buildHop = function(){
+        htl.clear(); var p0 = pos(0); G.set(me, {x:p0.x, y:p0.y});
+        for(var i=1;i<steps.length;i++){
+          var a = pos(i-1), b = pos(i);
+          if(MP) htl.to(me, {motionPath:{path:[{x:a.x,y:a.y},{x:(a.x+b.x)/2,y:Math.min(a.y,b.y)-50},{x:b.x,y:b.y}], curviness:1.4}, duration:.5, ease:'power1.inOut'});
+          else htl.to(me, {x:b.x, y:b.y, duration:.5});
+        }
+      };
+      whenVisible($('#ladder'), function(){ buildHop(); htl.restart(); }, function(){ htl.pause(); });
+    }
+  }
+
+  /* flow diagrams */
+  function flow(el){
+    var scen = JSON.parse(el.dataset.flow), nodes = $$('.fn', el), nos = $$('.fno', el), fq = $('.fq', el), fa = $('.fa', el), si = 0, timers = [], running = false;
+    nodes.forEach(function(n){ var r = $('.res', n); if(r){ r.dataset.def = r.textContent; r.dataset.cls = r.className; } });
+    function clear(){ timers.forEach(clearTimeout); timers = []; }
+    function reset(){
+      nodes.forEach(function(n){ n.classList.remove('chk','hit','miss'); var r = $('.res', n); if(r){ r.textContent = r.dataset.def; r.className = r.dataset.cls; } });
+      nos.forEach(function(n){ n.classList.remove('on'); });
+      fa.className = 'fa'; fa.textContent = '';
+    }
+    function run(){
+      reset(); var s = scen[si]; fq.textContent = s.t;
+      if(G) G.fromTo(fq, {y:-14, scale:.92}, {y:0, scale:1, duration:.5, ease:'power3.out'});
+      for(var i=0;i<=s.hit;i++){
+        (function(i){
+          timers.push(setTimeout(function(){
+            nodes[i].classList.add('chk');
+            if(i < s.hit){ timers.push(setTimeout(function(){ nodes[i].classList.add('miss'); nos[i] && nos[i].classList.add('on'); }, 350)); }
+            else {
+              nodes[i].classList.add('hit');
+              var r = $('.res', nodes[i]);
+              if(s.out && r){ r.textContent = s.out; }
+              fa.textContent = '→ ' + s.a; fa.classList.add('on');
+              if(G && r) G.fromTo(r, {scale:.6}, {scale:1.1, duration:.6, ease:'power3.out'});
+            }
+          }, 500 + i*750));
+        })(i);
+      }
+      timers.push(setTimeout(function(){ si = (si+1) % scen.length; if(running) run(); }, 500 + (s.hit+1)*750 + 2600));
+    }
+    (function(){ var s = scen[0]; fq.textContent = s.t; for(var i=0;i<s.hit;i++){ nodes[i].classList.add('miss'); nos[i] && nos[i].classList.add('on'); } nodes[s.hit].classList.add('hit'); if(s.out){ var r=$('.res', nodes[s.hit]); if(r) r.textContent = s.out; } fa.textContent = '→ ' + s.a; fa.classList.add('on'); })();
+    if(!reduce) whenVisible(el, function(){ if(running) return; running = true; run(); }, function(){ running = false; clear(); }, .2);
+  }
+  $$('.flow[data-flow]').forEach(flow);
+
+  /* quiz (data in window.QUIZ) */
+  var C = window.QUIZ || {items:[]}, Q = C.items;
+  var qz = $('#qz'), qi = 0, res = [];
+  function bar(){ return '<div class="qbar">' + Q.map(function(_,i){ return '<i class="' + (res[i]===true?'ok':res[i]===false?'bad':i===qi?'cur':'') + '"></i>'; }).join('') + '</div>'; }
+  function drawQ(){
+    var it = Q[qi];
+    qz.innerHTML = bar() + '<p class="qn">Вопрос ' + (qi+1) + ' из ' + Q.length + '</p>' +
+      '<p class="qq" lang="de">' + it.q.replace('___','<u id="blank">___</u>') + '</p>' +
+      '<div class="qo">' + it.o.map(function(o,i){ return '<button type="button" lang="de" data-i="'+i+'">'+o+'</button>'; }).join('') + '</div>' +
+      '<div class="qx" id="qx"><svg class="ic"><use href="#'+(C.hintIcon||'i-lightbulb')+'"/></svg><span>' + (C.hint||'Выбери вариант.') + '</span></div>';
+    $$('.qo button', qz).forEach(function(b){ b.onclick = function(){ answer(+b.dataset.i); }; });
+    if(G && !reduce) G.from($$('.qo button', qz), {y:16, scale:.94, duration:.5, ease:'power3.out', stagger:.06});
+  }
+  function burstConfetti(n){
+    if(!G || reduce) return;
+    var colors = C.colors || ['#888'];
+    for(var i=0;i<n;i++){
+      var c = document.createElement('i'); c.className = 'conf'; c.style.background = colors[i%colors.length]; qz.appendChild(c);
+      G.fromTo(c, {x:0, y:0, rotation:0}, {x:G.utils.random(-240,240), y:G.utils.random(-200,150), rotation:G.utils.random(-540,540), opacity:0, duration:G.utils.random(1,1.8), ease:'power3.out', onComplete:(function(el){ return function(){ el.remove(); }; })(c)});
+    }
+  }
+  function answer(i){
+    var it = Q[qi], ok = i===it.c; res[qi] = ok;
+    $$('.qo button', qz).forEach(function(b){ b.disabled = true; var k=+b.dataset.i; if(k===it.c) b.classList.add('ok'); else if(k===i) b.classList.add('bad'); });
+    var chosen = $$('.qo button', qz)[i];
+    if(G && !reduce){ ok ? G.fromTo(chosen, {scale:.88}, {scale:1, duration:.6, ease:'power3.out'}) : G.fromTo(chosen, {x:-8}, {x:0, duration:.5, ease:'power3.out'}); }
+    $('#blank').textContent = it.o[it.c];
+    var qx = $('#qx'); qx.classList.toggle('bad', !ok);
+    qx.innerHTML = '<svg class="ic"><use href="#i-' + (ok?'circle-check':'circle-x') + '"/></svg><span>' + (ok ? '<b>Верно.</b> ' : '<b>Мимо.</b> ') + it.x + '</span>';
+    if(ok) burstConfetti(10);
+    say(it.q.replace('___', it.o[it.c]));
+    $('.qbar', qz).outerHTML = bar();
+    var nb = document.createElement('button'); nb.className = 'btn qnext'; nb.type='button';
+    nb.innerHTML = qi < Q.length-1 ? 'Дальше <svg class="ic"><use href="#i-arrow-right"/></svg>' : 'Результат <svg class="ic"><use href="#i-trophy"/></svg>';
+    nb.onclick = function(){ qi++; qi < Q.length ? drawQ() : done(); };
+    qz.appendChild(nb); nb.focus({preventScroll:true});
+  }
+  function done(){
+    var s = res.filter(Boolean).length, n = Q.length;
+    var msg = s===n ? C.msgs[0] : s>=n-2 ? C.msgs[1] : C.msgs[2];
+    var link = '<a class="btn ghost" href="#cheat">Шпаргалка <svg class="ic"><use href="#i-arrow-right"/></svg></a>';
+    qz.innerHTML = bar() + '<div class="qres"><div class="score">'+s+'/'+n+' <svg class="ic"><use href="#i-trophy"/></svg></div><p class="qq" style="margin-top:6px">'+msg+'</p>' +
+      '<div class="cta-row"><button type="button" class="btn" id="again"><svg class="ic"><use href="#i-rotate-ccw"/></svg> Ещё раз</button>' + link + '</div></div>';
+    $('#again').onclick = function(){ qi = 0; res = []; drawQ(); };
+    if(G && !reduce){ G.from('.qres .score', {scale:.4, duration:1, ease:'power3.out'}); burstConfetti(s*6); }
+  }
+  if(qz && Q.length) drawQ();
+
+  /* heat grid (ad) */
+  var grid = $('#grid35');
+  if(grid){
+    var lv = [0,1,2,3,3,2,0, 1,3,3,2,3,1,2, 3,3,0,3,3,3,2, 2,3,3,3,1,3,3, 3,3,3,2,3,3,3];
+    grid.innerHTML = lv.map(function(v){ return '<i class="' + (v ? 'l'+v : '') + '"></i>'; }).join('');
+    if(G && !reduce) G.from($$('i', grid), {scale:.3, duration:.5, ease:'power3.out', stagger:{each:.025, from:'start'}, scrollTrigger:{trigger:grid, start:'top 88%', once:true}});
+  }
+
+  /* videos (ad) */
+  var pio = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ var v = en.target; if(v.dataset.poster){ v.poster = v.dataset.poster; } pio.unobserve(v); } }); }, {rootMargin:'900px 0px'}) : null;
+  $$('video.vid').forEach(function(v){ pio ? pio.observe(v) : (v.poster = v.dataset.poster); });
+  $$('video.vid').forEach(function(v){
+    whenVisible(v, function(){ try{ v.preload='auto'; var p = v.play(); p && p.catch(function(){}); }catch(e){} }, function(){ try{ v.pause(); }catch(e){} });
+  });
+
+  /* site-specific */
+  if(typeof window.siteInit === 'function'){
+    try{ window.siteInit({G:G, reduce:reduce, $:$, $$:$$, say:say, whenVisible:whenVisible, MP:MP}); }catch(e){ console.warn(e); }
+  }
+
+  if(G){ window.addEventListener('load', function(){ ScrollTrigger.refresh(); }); if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ ScrollTrigger.refresh(); }); }
+}
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', guideInit); else guideInit();
+</script>
+
+</body>
+</html>
