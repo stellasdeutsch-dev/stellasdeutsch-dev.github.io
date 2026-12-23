@@ -101,8 +101,8 @@
 
     fontsReady.then(() => {
       const t = gsap.timeline({ defaults: { ease: 'expo.out' } });
-      const a = SplitText.create('.hero__h1', { type: 'lines', mask: 'lines', linesClass: 'ln' });
-      const b = SplitText.create('.hero__h2', { type: 'lines', mask: 'lines', linesClass: 'ln' });
+      const a = SplitText.create('.hero__h1', { type: 'lines', mask: 'lines', linesClass: 'ln', aria: 'none' });
+      const b = SplitText.create('.hero__h2', { type: 'lines', mask: 'lines', linesClass: 'ln', aria: 'none' });
       gsap.set('.hero__h1,.hero__h2', { autoAlpha: 1 });
       t.fromTo('.hero__rec', { autoAlpha: 0, scale: 0, rotation: -140 }, { autoAlpha: 1, scale: 1, rotation: 0, duration: 1, ease: 'back.out(1.6)' }, 0)
         .fromTo('.hero__h>.script', { autoAlpha: 0, y: 26, rotation: -4 }, { autoAlpha: 1, y: 0, rotation: 0, duration: 1 }, 0.08)
@@ -153,7 +153,7 @@
         if (el.closest('#hero')) return;
         const shine = el.classList.contains('shine');
         SplitText.create(el, {
-          type: 'lines', mask: 'lines', linesClass: 'ln', autoSplit: true,
+          type: 'lines', mask: 'lines', linesClass: 'ln', aria: 'none', autoSplit: true,
           onSplit(self) {
             if (shine) el.classList.add('is-split');
             return gsap.from(self.lines, { yPercent: 115, duration: 1.1, ease: 'expo.out', stagger: 0.1, scrollTrigger: { trigger: el, start: 'top 86%', once: true } });
