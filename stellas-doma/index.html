@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stellas: немецкий самостоятельно от A0 до C1</title>
+<meta name="description" content="Платформа для тех, кто учит немецкий самостоятельно. План на каждую неделю, 340+ гайдов, слова с озвучкой, игры и подготовка к экзаменам. Доступ навсегда.">
+<meta name="theme-color" content="#E7E9F8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Stellas: немецкий самостоятельно от A0 до C1">
+<meta property="og:description" content="План на каждую неделю, 340+ гайдов, слова, игры и экзамены в одном месте.">
+<meta property="og:url" content="https://stellasdeutsch-dev.github.io/stellas-doma/">
+<meta property="og:image" content="https://stellasdeutsch-dev.github.io/stellas-doma/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://stellasdeutsch-dev.github.io/stellas-doma/">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/raleway-stellas.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/phone_hero-m.webp" media="(max-width: 899px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/phone_hero.webp" media="(min-width: 900px)" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/config.js" defer></script>
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/SplitText.min.js" defer></script>
+<script src="js/vendor/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-rec" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 6.6l1.62 3.42 3.76.5-2.75 2.6.68 3.73L12 15.02l-3.31 1.83.68-3.73-2.75-2.6 3.76-.5z" fill="currentColor"/></symbol>
+  <symbol id="i-rays" viewBox="0 0 100 100"><g stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"><path d="M50 6v9M72 12l-4.500 7.800M88 28l-7.800 4.500M94 50h-9M88 72l-7.800-4.500M72 88l-4.500-7.800M50 94v-9M28 88l4.500-7.800M12 72l7.800-4.500M6 50h9M12 28l7.800 4.500M28 12l4.500 7.800"/></g></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.500-19a.496.496 0 0 0-.635-.635l-19 6.500a.5.5 0 0 0-.024.937l7.930 3.180a2 2 0 0 1 1.112 1.110z M21.854 2.147l-10.940 10.939" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.900 20A9 9 0 1 0 4 16.100L2 22Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 34 28"><path d="M8 0c4.400 0 8 3.400 8 8.300C16 17 10.400 25 2.600 28L1 25.300c4.300-2.200 7.200-5.700 8-9.500C4.300 16.200 0 13 0 8 0 3.400 3.600 0 8 0zm18 0c4.400 0 8 3.400 8 8.300C34 17 28.400 25 20.600 28L19 25.300c4.300-2.200 7.200-5.700 8-9.500-4.700.4-9-2.800-9-7.800C18 3.400 21.600 0 26 0z" fill="currentColor"/></symbol>
+</svg>
+
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="tabs" aria-label="Stellas">
+  <span class="tab tab--logo"><i class="eagle" aria-hidden="true"></i>Stellas</span>
+  <span class="tab tab--mid">Немецкий для самостоятельных</span>
+  <span class="tab tab--end">Уровни A0-C1</span>
+</header>
+
+<main id="main">
+
+<!-- 1. HERO -->
+<section class="sheet sheet--hero" data-screen="hero">
+  <div class="panel hero" id="hero">
+    <div class="hero__text">
+      <svg class="hero__rec" aria-hidden="true"><use href="#i-rec"/></svg>
+      <h1 class="hero__h">
+        <span class="script" data-h="script">Без репетитора</span>
+        <span class="hero__h1 split" data-h="a">Как выучить немецкий дома</span>
+        <span class="pill" data-h="pill"><span>от A0 до C1</span></span>
+        <span class="hero__h2 split" data-h="b">и не бросить <br class="d-only">на второй неделе?</span>
+      </h1>
+      <p class="hero__sub" data-h="sub"><b>План на каждую неделю</b> и <span data-guides>340</span>+ гайдов в одном месте</p>
+      <div class="hero__cta" data-h="cta">
+        <a class="btn" data-buy="all" href="https://app.lava.top/801303618?tabId=products&amp;sort=published"><span class="btn__edge"></span><span class="btn__face"><span class="btn__t">Забрать доступ</span><svg aria-hidden="true"><use href="#i-rec"/></svg></span></a>
+        <p class="hero__note"><span data-price="all">30 €</span> за все уровни. Платишь один раз, доступ навсегда</p>
+      </div>
+    </div>
+
+    <div class="hero__scene" aria-hidden="true">
+      <div class="lay lay--b-taupe" data-depth=".35"><img src="assets/img/balloon_taupe.webp" srcset="assets/img/balloon_taupe-m.webp 260w, assets/img/balloon_taupe.webp 520w" sizes="(max-width:899px) 30vw, 230px" width="520" height="1015" alt="" decoding="async"></div>
+      <div class="lay lay--b-pearl" data-depth=".45"><img src="assets/img/balloon_pearl.webp" srcset="assets/img/balloon_pearl-m.webp 260w, assets/img/balloon_pearl.webp 520w" sizes="(max-width:899px) 32vw, 250px" width="520" height="1011" alt="" decoding="async"></div>
+      <div class="lay lay--b-red" data-depth=".6"><img src="assets/img/balloon_hero.webp" srcset="assets/img/balloon_hero-m.webp 260w, assets/img/balloon_hero.webp 520w" sizes="(max-width:899px) 40vw, 300px" width="520" height="1017" alt="" decoding="async"></div>
+      <div class="lay lay--p2" data-depth=".8"><img src="assets/img/phone_back.webp" srcset="assets/img/phone_back-m.webp 340w, assets/img/phone_back.webp 640w" sizes="(max-width:899px) 40vw, 300px" width="640" height="1021" alt="" decoding="async"></div>
+      <div class="lay lay--p1" data-depth="1.15"><picture><source media="(max-width:899px)" srcset="assets/img/phone_hero-m.webp"><img src="assets/img/phone_hero.webp" width="760" height="1309" alt="" fetchpriority="high"></picture></div>
+      <div class="lay lay--tag" data-depth="1.5"><div class="tagcard"><i></i><b>Твой уровень</b><span class="tagcard__r">A0 <svg viewBox="0 0 40 14"><path d="M1 8c8-7 22-8 36-1M31 1.500 37.500 7.200 30 12" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg> C1</span></div></div>
+      <div class="lay lay--i1" data-depth="1.3"><div class="icard"><svg><use href="#i-rays"/></svg><svg class="in"><use href="#i-plane"/></svg></div></div>
+      <div class="lay lay--i2" data-depth="1.6"><div class="icard"><svg><use href="#i-rays"/></svg><svg class="in"><use href="#i-chat"/></svg></div></div>
+    </div>
+
+    <div class="hero__edge" aria-hidden="true">
+      <div class="lay lay--book" data-depth="1.4"><img src="assets/img/book.webp" srcset="assets/img/book-m.webp 320w, assets/img/book.webp 620w" sizes="(max-width:899px) 34vw, 250px" width="620" height="705" alt="" decoding="async"></div>
+      <div class="lay lay--f1" data-depth="2"><div class="fcard"><i class="fcard__t"><i class="eagle"></i></i><b>das Ziel</b><small>цель</small></div></div>
+      <div class="lay lay--f2" data-depth="2.4"><div class="fcard fcard--blur"><i class="fcard__t"><i class="eagle"></i></i><b>der Anfang</b><small>начало</small></div></div>
+      <img class="foil" data-depth="1.7" style="left:12.500%;top:13%;width:30px" src="assets/img/star1.webp" width="110" height="119" alt="">
+      <img class="foil" data-depth="1.2" style="left:12.500%;top:41%;width:34px" src="assets/img/confetti1.webp" width="110" height="85" alt="">
+      <img class="foil" data-depth="2.1" style="left:15%;top:74%;width:42px" src="assets/img/star2.webp" width="110" height="101" alt="">
+      <img class="foil" data-depth="1.1" style="left:45.500%;top:75%;width:26px" src="assets/img/star1.webp" width="110" height="119" alt="">
+      <img class="foil" data-depth="1.9" style="left:89%;top:83%;width:40px" src="assets/img/confetti2.webp" width="89" height="124" alt="">
+      <img class="foil foil--blur" data-depth="2.6" style="left:97%;top:58%;width:62px" src="assets/img/confetti3.webp" width="110" height="130" alt="">
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><img src="assets/img/ribbon.webp" srcset="assets/img/ribbon-m.webp 1100w, assets/img/ribbon.webp 2560w" sizes="(max-width:899px) 170vw, 112vw" width="2560" height="800" alt="" decoding="async"></div>
+
+<!-- 2. ПРОБЛЕМА -->
+<section class="sheet sheet--problem" data-screen="problem">
+  <h2 class="h2 h2--duo"><span class="light">Учить немецкий</span> <span class="split shine">в одиночку тяжело</span></h2>
+  <img class="foil" style="left:17%;top:240px;width:34px" data-depth="1.4" src="assets/img/confetti1.webp" width="110" height="85" alt="" loading="lazy">
+  <img class="foil" style="left:76%;top:200px;width:26px" data-depth="1.8" src="assets/img/confetti3.webp" width="110" height="130" alt="" loading="lazy">
+  <img class="foil" style="left:85%;top:300px;width:30px" data-depth="1.2" src="assets/img/star2.webp" width="110" height="101" alt="" loading="lazy">
+
+  <div class="duo">
+    <div class="duo__l">
+      <h3 class="label">Обычно так:</h3>
+      <p>Сорок вкладок, три приложения и тетрадь, которую давно не открывали.</p>
+      <p>Вечером полчаса уходит на поиск темы. На сам немецкий сил уже нет.</p>
+    </div>
+    <div class="duo__c" aria-hidden="true">
+      <img class="bl bl--1" src="assets/img/balloon_der.webp" srcset="assets/img/balloon_der-m.webp 260w, assets/img/balloon_der.webp 480w" sizes="(max-width:899px) 32vw, 200px" width="480" height="939" alt="" loading="lazy" decoding="async">
+      <img class="bl bl--3" src="assets/img/balloon_das.webp" srcset="assets/img/balloon_das-m.webp 260w, assets/img/balloon_das.webp 480w" sizes="(max-width:899px) 32vw, 200px" width="480" height="937" alt="" loading="lazy" decoding="async">
+      <img class="bl bl--2" src="assets/img/balloon_die.webp" srcset="assets/img/balloon_die-m.webp 260w, assets/img/balloon_die.webp 480w" sizes="(max-width:899px) 40vw, 260px" width="480" height="945" alt="" loading="lazy" decoding="async">
+    </div>
+    <div class="duo__r">
+      <h3 class="label">Со Stellas:</h3>
+      <p>Открываешь карту и видишь тему на сегодня. Проходишь гайд, делаешь упражнение, ставишь галочку.</p>
+      <p>Завтра ждёт следующая тема.</p>
+    </div>
+  </div>
+
+  <ul class="pains">
+    <li class="pain"><h3 class="label">Хаос в материалах</h3><p>Видео здесь, грамматика там, слова в третьем месте. Что учить дальше, непонятно.</p></li>
+    <li class="pain"><h3 class="label">Слова улетают</h3><p>Двадцать новых слов во вторник. К субботе в памяти остаётся пять.</p></li>
+    <li class="pain"><h3 class="label">Ошибки не видны</h3><p>Упражнение сделано, ответ сверен. А почему именно так, спросить не у кого.</p></li>
+  </ul>
+</section>
+
+<!-- 3. ЧТО ВНУТРИ (закреплённая сцена) -->
+<section class="sheet sheet--inside" id="inside" data-screen="inside">
+  <div class="inside">
+    <div class="panel inside__panel">
+      <h2 class="h2 inside__title"><span class="split shine">Что внутри платформы</span></h2>
+      <div class="inside__tab" aria-hidden="true"><span>Блок №<b class="js-num">1</b></span></div>
+      <div class="inside__bar" aria-hidden="true"><i></i></div>
+
+      <div class="inside__stage" aria-hidden="true">
+        <img class="st-balloon" src="assets/img/balloon_hero.webp" width="520" height="1017" alt="" loading="lazy">
+        <div class="phone st-phone">
+          <div class="phone__scr">
+            <img src="assets/screens/roadmap.webp" width="640" height="1385" alt="" loading="lazy">
+            <img src="assets/screens/grammar.webp" width="640" height="1385" alt="" loading="lazy">
+            <img src="assets/screens/cards.webp" width="640" height="1385" alt="" loading="lazy">
+            <img src="assets/screens/train.webp" width="640" height="1385" alt="" loading="lazy">
+            <img src="assets/screens/game.webp" width="640" height="1385" alt="" loading="lazy">
+          </div>
+          <img class="phone__frame" src="assets/screens/iphone-frame.webp" width="720" height="1453" alt="" loading="lazy">
+        </div>
+        <img class="st-ipad" src="assets/screens/ipad-library.webp" width="1280" height="980" alt="" loading="lazy">
+        <div class="st-ic st-ic--1"><div class="icard"><svg><use href="#i-rays"/></svg><svg class="in"><use href="#i-book"/></svg></div></div>
+        <div class="st-ic st-ic--2"><div class="icard"><svg><use href="#i-rays"/></svg><svg class="in"><use href="#i-phones"/></svg></div></div>
+        <img class="st-bub" src="assets/img/bubble_white.webp" width="360" height="341" alt="" loading="lazy">
+      </div>
+
+      <ol class="features">
+        <li class="feature" data-shot="roadmap">
+          <h3 class="h3">План на каждую неделю</h3>
+          <ul class="dots"><li>Две дорожные карты: <span class="nw">A0-A2</span> и <span class="nw">B1-C1</span></li><li>Грамматика, слова и практика расписаны по неделям</li><li>Галочки, трекер привычек и заметки рядом</li></ul>
+          <div class="feature__pic"><img src="assets/screens/roadmap.webp" width="640" height="1385" alt="Экран платформы: дорожная карта A0-A2" loading="lazy"></div>
+        </li>
+        <li class="feature" data-shot="grammar">
+          <h3 class="h3">Грамматика простым языком</h3>
+          <ul class="dots"><li>Объяснение без учебных терминов на пол-абзаца</li><li>Видео к теме, которое легко пересмотреть</li><li>Упражнения и разбор каждого ответа</li></ul>
+          <div class="feature__pic"><img src="assets/screens/grammar.webp" width="640" height="1385" alt="Экран платформы: раздел грамматики" loading="lazy"></div>
+        </li>
+        <li class="feature" data-shot="cards">
+          <h3 class="h3">Слова, которые остаются</h3>
+          <ul class="dots"><li>46 ситуаций: врач, банк, аренда, ведомства</li><li>7500+ слов и фраз с озвучкой и транскрипцией</li><li>Карточки с интервальными повторениями</li></ul>
+          <div class="feature__pic"><img src="assets/screens/cards.webp" width="640" height="1385" alt="Экран платформы: карточки для повторения слов" loading="lazy"></div>
+        </li>
+        <li class="feature" data-shot="train">
+          <h3 class="h3">Упражнения с разбором</h3>
+          <ul class="dots"><li>Конструктор предложений: глагол сам едет на место</li><li>Тренажёр писем для ведомств и экзамена</li><li>Чат с ИИ-собеседником на немецком</li></ul>
+          <div class="feature__pic"><img src="assets/screens/train.webp" width="640" height="1385" alt="Экран платформы: конструктор предложений с союзом weil" loading="lazy"></div>
+        </li>
+        <li class="feature" data-shot="game">
+          <h3 class="h3">Игры на der, die, das</h3>
+          <ul class="dots"><li>Раскидай слова по башням артиклей</li><li>Успей выбрать артикль за 8 секунд</li><li>Десять минут в день вместо зубрёжки таблиц</li></ul>
+          <div class="feature__pic"><img src="assets/screens/game.webp" width="640" height="1385" alt="Экран игры: слова нужно разложить по артиклям der, die, das" loading="lazy"></div>
+        </li>
+        <li class="feature" data-shot="library">
+          <h3 class="h3">Библиотека по уровням</h3>
+          <ul class="dots"><li>Фильмы, мультфильмы, книги и подкасты</li><li>Каналы на Ютубе и полезные приложения</li><li>Всё отсортировано: отдельно A1+ и B1+</li></ul>
+          <div class="feature__pic feature__pic--ipad"><img src="assets/screens/ipad-library-m.webp" width="680" height="521" alt="Экран платформы на iPad: подборка ресурсов для уровня B1" loading="lazy"></div>
+        </li>
+      </ol>
+    </div>
+  </div>
+  <div class="inside__dots m-only" aria-hidden="true"></div>
+</section>
+
+<!-- 4. ПУТЬ -->
+<section class="sheet sheet--path" id="path" data-screen="path">
+  <h2 class="h2"><span class="split shine">Как проходит обучение</span></h2>
+  <div class="steps">
+    <article class="step">
+      <div class="step__tab"><span>Шаг №1</span></div>
+      <div class="step__card">
+        <div class="step__t">
+          <h3 class="h3">Узнаёшь свой уровень</h3>
+          <ul class="dots"><li>Короткий тест показывает, с какого этапа начать</li><li>A1 уже есть? Первые этапы пропускаешь</li><li>Совсем с нуля? Карта начинается с алфавита</li></ul>
+        </div>
+        <div class="step__v step__v--ipad"><img class="bl" src="assets/img/balloon_taupe.webp" width="520" height="1015" alt="" loading="lazy"><img class="dev" src="assets/img/ipad_step.webp" srcset="assets/img/ipad_step-m.webp 640w, assets/img/ipad_step.webp 1100w" sizes="(max-width:899px) 88vw, 480px" width="1100" height="1004" alt="Главная страница платформы Stellas на iPad" loading="lazy"></div>
+      </div>
+    </article>
+    <article class="step step--rev">
+      <div class="step__tab"><span>Шаг №2</span></div>
+      <div class="step__card">
+        <div class="step__t">
+          <h3 class="h3">Идёшь по карте</h3>
+          <ul class="dots"><li><span class="nw">45-60</span> минут в день, пять дней в неделю</li><li>Суббота на практику, воскресенье на отдых</li><li>Отстаёшь? Растяни этап ещё на неделю</li><li>Слова повторяешь в игре и карточках</li></ul>
+        </div>
+        <div class="step__v step__v--phone"><img class="dev" src="assets/img/phone_game.webp" srcset="assets/img/phone_game-m.webp 420w, assets/img/phone_game.webp 760w" sizes="(max-width:899px) 60vw, 330px" width="760" height="1048" alt="Игра на артикли в телефоне" loading="lazy"><div class="step__ic"><div class="icard"><svg><use href="#i-rays"/></svg><svg class="in"><use href="#i-chat"/></svg></div></div></div>
+      </div>
+    </article>
+    <article class="step step--dark">
+      <div class="step__tab"><span>Шаг №3</span></div>
+      <div class="step__card">
+        <div class="step__t">
+          <h3 class="h3">Сдаёшь контрольную точку и выходишь на экзамен</h3>
+          <ul class="dots"><li>Проверка в конце каждого уровня: A1, A2, B1, B2, C1</li><li>Больше 60%? Двигаешься дальше</li><li>Потом гайды и пробные варианты под твой экзамен</li></ul>
+        </div>
+        <div class="step__v step__v--cap"><img class="bk" src="assets/img/book.webp" srcset="assets/img/book-m.webp 320w, assets/img/book.webp 620w" sizes="260px" width="620" height="705" alt="" loading="lazy"><img class="dev" src="assets/img/cap.webp" srcset="assets/img/cap-m.webp 360w, assets/img/cap.webp 620w" sizes="(max-width:899px) 60vw, 340px" width="620" height="313" alt="" loading="lazy"></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sheet sheet--iso" data-screen="iso">
+  <div class="panel iso">
+    <picture><source media="(max-width:899px)" srcset="assets/img/iso-m.webp"><img class="iso__img" src="assets/img/iso.webp" width="1843" height="1080" alt="Экраны Stellas на четырёх телефонах: главная, карточки, игра и дорожная карта" loading="lazy"></picture>
+    <div class="iso__t">
+      <h2 class="h2"><span class="split shine">Весь немецкий в телефоне</span></h2>
+      <p>Платформа живёт в Notion. Открывай в браузере или приложении, на телефоне, планшете и ноутбуке.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. ЭКЗАМЕНЫ -->
+<section class="exams" id="exams" data-screen="exams">
+  <div class="exams__red" aria-hidden="true"><span class="script">Prüfung</span></div>
+  <div class="exams__card">
+    <div class="exams__t">
+      <h2 class="exams__h"><span class="split">Экзамены разобраны <br class="d-only">по частям</span></h2>
+      <p>Выбираешь экзамен, потом уровень. Дальше видно, с чего начать.</p>
+    </div>
+    <img class="exams__mac" src="assets/screens/macbook-exams.webp" srcset="assets/screens/macbook-exams-m.webp 760w, assets/screens/macbook-exams.webp 1700w" sizes="(max-width:899px) 92vw, 760px" width="1700" height="1055" alt="Раздел экзаменов Stellas на MacBook: Goethe, telc, ÖSD и TestDaF" loading="lazy">
+    <ul class="exams__list">
+      <li><b>Goethe</b><span>A1-C2</span><em><i data-count="150">150</i> гайдов</em></li>
+      <li><b>telc и DTZ</b><span>A1-C2</span><em><i data-count="129">129</i> гайдов</em></li>
+      <li><b>ÖSD</b><span>A1-C2</span><em><i data-count="90">90</i> гайдов</em></li>
+      <li><b>TestDaF</b><span>TDN 3-5</span><em><i data-count="23">23</i> гайда</em></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. ЦИФРЫ -->
+<section class="sheet sheet--nums" id="numbers" data-screen="numbers">
+  <h2 class="h2 h2--duo"><span class="light">Платформа</span> <span class="split shine">в цифрах</span></h2>
+  <div class="bento">
+    <div class="cell cell--a">
+      <h3 class="label">Гайды:</h3>
+      <p class="big"><i data-count="340" data-guides>340</i>+</p>
+      <ul class="dots dots--b"><li>Грамматика, лексика, фразы для жизни</li><li>В каждом объяснение, видео и упражнения</li><li>Уровни от A0 до C1</li></ul>
+      <img class="cell__pic" src="assets/img/collage.webp" width="820" height="784" alt="" loading="lazy">
+    </div>
+    <div class="cell cell--b">
+      <h3 class="label">Время<br>на немецкий:</h3>
+      <p class="big">45-60<br>минут</p>
+      <p class="small">в день на <span class="nw">A0-A2</span></p>
+      <img class="cell__mug" src="assets/img/mug.webp" srcset="assets/img/mug-m.webp 300w, assets/img/mug.webp 480w" sizes="220px" width="480" height="433" alt="" loading="lazy">
+    </div>
+    <div class="cell cell--c">
+      <h3 class="label">Длина пути<br>по дорожной карте:</h3>
+      <p class="line"><b>A0-A2</b><span>около <i data-count="28">28</i> недель</span></p>
+      <p class="line"><b>A2-C1</b><span>около <i data-count="72">72</i> недель</span></p>
+      <p class="small">Занимаешься реже? Срок станет длиннее, и это нормально.</p>
+    </div>
+    <div class="cell cell--d">
+      <h3 class="label">Экзамены:</h3>
+      <p class="big big--row"><i data-count="152">152</i></p>
+      <p class="small">пробника с разбором и <b><i data-count="1295">1295</i></b> записей для Hören</p>
+      <h3 class="label label--gap">Отзыв:</h3>
+      <div class="quote"><svg aria-hidden="true"><use href="#i-quote"/></svg><img src="assets/reviews/review-17-bystro-najti.webp" width="466" height="300" loading="lazy" alt="Скриншот отзыва: Первое впечатление очень позитивное, вся информация структурирована и легкая в использовании, больше не надо тратить много времени на поиски той или иной информации."><img src="assets/reviews/review-16-video.webp" width="470" height="366" loading="lazy" alt="Скриншот отзыва: Платформа с немецким очень интересная. Круто, что к каждому уроку есть видеообъяснения. Всё объясняется практично и просто, без лишней сложности."></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. ОТЗЫВЫ -->
+<section class="sheet sheet--reviews" id="reviews" data-screen="reviews">
+  <div class="panel reviews">
+    <svg class="notch" viewBox="0 0 340 92" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0C86 0 92 92 170 92S254 0 340 0Z"/></svg>
+    <img class="notch__obj" src="assets/img/bubble_red.webp" srcset="assets/img/bubble_red-m.webp 220w, assets/img/bubble_red.webp 420w" sizes="150px" width="420" height="401" alt="" loading="lazy">
+    <img class="rv-obj rv-obj--pencil" src="assets/img/pencil.webp" width="300" height="818" alt="" loading="lazy">
+    <img class="rv-obj rv-obj--brezel" src="assets/img/brezel.webp" srcset="assets/img/brezel-m.webp 300w, assets/img/brezel.webp 520w" sizes="230px" width="520" height="354" alt="" loading="lazy">
+    <img class="rv-obj rv-obj--mug" src="assets/img/mug.webp" srcset="assets/img/mug-m.webp 300w, assets/img/mug.webp 480w" sizes="240px" width="480" height="433" alt="" loading="lazy">
+    <div class="rv-obj rv-obj--f1" aria-hidden="true"><div class="fcard"><i class="fcard__t"><i class="eagle"></i></i><b>die Freude</b><small>радость</small></div></div>
+    <img class="foil" style="left:79%;top:14%;width:34px" data-depth="1.5" src="assets/img/star1.webp" width="110" height="119" alt="" loading="lazy">
+    <img class="foil" style="left:12%;top:90%;width:38px" data-depth="1.3" src="assets/img/confetti2.webp" width="89" height="124" alt="" loading="lazy">
+    <h2 class="h2"><span class="split shine">Что пишут ученики</span></h2>
+    <p class="reviews__sub">Настоящие сообщения из мессенджеров. Имена, фото и номера скрыты.</p>
+    <div class="tri">
+      <figure class="rcard rcard--red"><figcaption><h3>Когда только начинаешь</h3><p>Два новичка о старте</p></figcaption><img src="assets/reviews/review-01-novichok.webp" width="876" height="628" alt="Скриншот отзыва: Здравствуйте!! Все отлично!! Платформа очень помогает в обучении, очень удобна для самостоятельной работы, особенно удобно для таких новичков как я, сейчас я ещё одновременно на курсы хожу в Германии, и материалы тут вообще ничем не хуже!!" loading="lazy"><img src="assets/reviews/review-11-s-nulya.webp" width="692" height="563" loading="lazy" alt="Скриншот отзыва: Платформа очень классная, удобная и понятная для меня как новичка. Хороший старт для изучения немецкого языка с нуля."></figure>
+      <figure class="rcard rcard--white"><figcaption><h3>Про падежи и&nbsp;артикли</h3><p>Раньше были постоянные проблемы</p></figcaption><img src="assets/reviews/review-03-grammatika.webp" width="878" height="1750" alt="Скриншот отзыва: Очень довольна платформой Stellas Deutsch. Наполнение действительно сильное: курсы хорошо структурированы, материалы разнообразные и актуальные. Особенно хочу отметить объяснения грамматики. Раньше у меня постоянно были проблемы с падежами, артиклями и временами, а здесь наконец стало ясно, как это работает." loading="lazy"></figure>
+      <figure class="rcard rcard--black"><figcaption><h3>Оценка к&nbsp;вечеру</h3><p>Первый день на платформе</p></figcaption><img src="assets/reviews/review-02-pervyj-den.webp" width="860" height="1025" alt="Скриншот отзыва: Здравствуйте! Первое время я привыкал к системе и учился с ней работать. Однако буквально уже к вечеру того же дня по-настоящему оценил ваш труд! Незаменимый помощник! Спасибо за проделанный труд!" loading="lazy"></figure>
+    </div>
+  </div>
+  <div class="wall" tabindex="0" role="region" aria-label="Другие отзывы, листай вбок">
+    <div class="wall__track">
+      <div class="wall__c wall__c--s"><img src="assets/reviews/review-06-sistemnost.webp" width="706" height="1120" loading="lazy" alt="Скриншот отзыва: Хочу поблагодарить Вас за создание такого качественного, современного и не дорогого продукта. В Stellas подкупила системность: всё разложено по полочкам, от простого к сложному, много практики. Рекомендую для тех, кто ценит время."></div>
+      <div class="wall__c"><img src="assets/reviews/review-04-a2-b2.webp" width="587" height="190" alt="Скриншот отзыва: Купил курс у вас. Начинал с уровня A2, нужно было как можно скорее подтянуться до B2. С помощью вашего курса смог это сделать. Все задания очень понятны и полезны, нет ничего лишнего." loading="lazy"><img src="assets/reviews/review-07-istochniki.webp" width="580" height="294" loading="lazy" alt="Скриншот отзыва: Я учила немецкий сама, но в какой-то момент запуталась в источниках информации, что тормозило процесс. Удобно, что на платформе описаны темы по грамматике, подобраны упражнения и видео."><img src="assets/reviews/review-30-yasno.webp" width="586" height="157" loading="lazy" alt="Скриншот отзыва: Приложение хорошее, очень информативное, ясно и чётко все разъяснено. Мне подходит, что могу сама контролировать интенсивность обучения."></div>
+      <div class="wall__c wall__c--s"><img src="assets/reviews/review-05-dtz-b1.webp" width="947" height="1165" loading="lazy" alt="Скриншот отзыва с фото сертификата Deutsch-Test für Zuwanderer, итог B1: Хочу поблагодарить за платформу, материалы и объясняшки для чайников! Кажется, только благодаря твоим объяснениям мудрёной немецкой грамматики получилось сдать этот тест."></div>
+      <div class="wall__c"><img src="assets/reviews/review-08-chek-listy.webp" width="586" height="310" loading="lazy" alt="Скриншот отзыва: Особенно мне нравятся статьи про грамматику, всё систематизировано и очень понятно. Отдельное спасибо за чек-листы, в которых можно отслеживать прогресс, и за персональный словарь с системой регулярных повторений."><img src="assets/reviews/review-09-samostoyatelno.webp" width="586" height="250" loading="lazy" alt="Скриншот отзыва: Благодаря Вашей платформе моё самостоятельное изучение немецкого языка ускорилось в разы, материал размещён структурированно, доступен для понимания."></div>
+      <div class="wall__c wall__c--s"><img src="assets/reviews/review-21-god-nazad.webp" width="1083" height="468" loading="lazy" alt="Скриншот отзыва: Я купила доступ к платформе год назад. Мне платформа очень помогла в изучении языка."><img src="assets/reviews/review-25-materialy.webp" width="492" height="264" loading="lazy" alt="Скриншот отзыва: Платформа мне понравилась тем, что вся информация была грамотно укомплектована, очень классные объяснения и самое главное для меня это количество материала для самообучения."><img src="assets/reviews/review-27-kazhdyj-den.webp" width="1018" height="483" loading="lazy" alt="Скриншот отзыва: Мне все очень нравится, много информации и занимаюсь каждый день. Очень рада, что обратилась к вам, вы мне очень помогли."></div>
+      <div class="wall__c"><img src="assets/reviews/review-12-resursy.webp" width="586" height="227" loading="lazy" alt="Скриншот отзыва: Очень удобно для самостоятельного изучения немецкого. Особенно нравится подборка ресурсов для каждого уровня: книги, мультфильмы, подкасты."><img src="assets/reviews/review-13-speaking-club.webp" width="585" height="251" loading="lazy" alt="Скриншот отзыва: Я занимаюсь в спикинг клубе и материалы беру с платформы, очень много нужной лексики, и что самое важно, все четко распределено по темам."><img src="assets/reviews/review-29-nedelya.webp" width="587" height="179" loading="lazy" alt="Скриншот отзыва: Начал изучение неделю назад и уже чувствую, как мой немецкий язык начал становиться лучше."></div>
+      <div class="wall__c wall__c--s"><img src="assets/reviews/review-18-zanyatiya.webp" width="762" height="1136" loading="lazy" alt="Скриншот отзыва: Занятия очень разнообразные, материалы подаются легко и доступно, а грамматика и лексика усваиваются без усилий, благодаря грамотно построенному курсу."></div>
+      <div class="wall__c"><img src="assets/reviews/review-10-razgovor.webp" width="1208" height="240" loading="lazy" alt="Скриншот отзыва: Я перебровала много ресурсов для изучения немецкого языка, помимо интеграционных курсов, но проблема разговорной речи всё равно была. Пока я не приобрела доступ к платформе команды Stellas."><img src="assets/reviews/review-14-po-polochkam.webp" width="959" height="360" loading="lazy" alt="Скриншот отзыва: Платформа очень удобная в использовании. Особенно понравилось то, как всё систематизировано по темам. То, что платформа находится именно в Notion, очень радует."><img src="assets/reviews/review-15-ozvuchka.webp" width="956" height="246" loading="lazy" alt="Скриншот отзыва: Пользуюсь платформой с удовольствием. Все в одном месте, также очень удобна функция озвучивания слов и транскрипция."></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. ТАРИФ -->
+<section class="sheet sheet--price" id="price" data-screen="price">
+  <h2 class="h2 h2--duo"><span class="light">Одна оплата</span> <span class="split shine">доступ навсегда</span></h2>
+  <div class="price">
+    <div class="pcard pcard--main">
+      <div class="pcard__bg" aria-hidden="true"></div>
+      <img class="pcard__b" src="assets/img/balloon_pearl.webp" srcset="assets/img/balloon_pearl-m.webp 260w, assets/img/balloon_pearl.webp 520w" sizes="230px" width="520" height="1011" alt="" loading="lazy">
+      <img class="pcard__p" src="assets/img/phone_hero.webp" srcset="assets/img/phone_hero-m.webp 440w, assets/img/phone_hero.webp 760w" sizes="300px" width="760" height="1309" alt="" loading="lazy">
+      <div class="pcard__t">
+        <span class="script">Всё сразу</span>
+        <h3>A0-C1</h3>
+        <ul class="checks">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Обе части: A0-A2 и B1-C1</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Экзамены, игры и библиотека</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>7500+ слов и фраз с озвучкой</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>46 ситуаций и 36 профессий</li>
+        </ul>
+        <p class="pcard__price"><b data-price="all">30 €</b><span>один раз</span></p>
+        <a class="btn btn--white" data-buy="all" href="https://app.lava.top/801303618?tabId=products&amp;sort=published"><span class="btn__edge"></span><span class="btn__face"><span class="btn__t">Забрать доступ</span><svg aria-hidden="true"><use href="#i-rec"/></svg></span></a>
+      </div>
+    </div>
+    <div class="pcard">
+      <h3 class="label">Начать с нуля:</h3>
+      <p class="pcard__lvl">A0-A2</p>
+      <ul class="dots"><li>Карта на 28 недель, старт с алфавита</li><li>Грамматика с видео и упражнениями</li><li>Фразы для врача, банка и ведомств</li></ul>
+      <p class="pcard__in">Входит в <span data-price="all">30 €</span></p>
+    </div>
+    <div class="pcard">
+      <h3 class="label">Дойти до экзамена:</h3>
+      <p class="pcard__lvl">B1-C1</p>
+      <ul class="dots"><li>Карта на 72 недели и три контрольные точки</li><li>28 тем для устной части с ИИ</li><li>Пробники Goethe, telc, ÖSD и TestDaF</li></ul>
+      <p class="pcard__in">Входит в <span data-price="all">30 €</span></p>
+    </div>
+  </div>
+  <p class="paynote">Оплата на Lava.top: рублями и через СБП, картой в евро, Apple Pay или PayPal.</p>
+</section>
+
+<!-- 9. FAQ -->
+<section class="sheet sheet--faq" id="faq" data-screen="faq">
+  <div class="faq">
+    <div class="faq__l">
+      <h2 class="h2"><span class="split shine">Частые вопросы</span></h2>
+      <p>Не нашлось ответа? Напиши в Telegram: <a data-contact href="https://t.me/stellasdeutsch">@stellasdeutsch</a></p>
+      <img class="faq__obj" src="assets/img/bubble_white.webp" width="360" height="341" alt="" loading="lazy">
+    </div>
+    <div class="faq__r">
+      <details open><summary>Я начинаю с нуля. С чего стартовать?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>С первой недели карты <span class="nw">A0-A2</span>. Там алфавит, правила чтения и первые фразы о себе. Цель первых двух недель: рассказать о себе в <span class="nw">5-7</span> предложениях.</p></details>
+      <details><summary>Сколько времени нужно в день?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>На <span class="nw">A0-A2</span> карта рассчитана на <span class="nw">45-60</span> минут, на <span class="nw">B1-C1</span> на <span class="nw">60-90</span> минут. Пять дней в неделю, плюс день практики и день отдыха.</p></details>
+      <details><summary>Это подписка?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Нет. Платишь один раз и пользуешься без ограничения по времени. Ежемесячных платежей нет.</p></details>
+      <details><summary>А если я сделаю перерыв?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Доступ остаётся. Возвращаешься в любой день к той же теме: пройденное отмечено галочками.</p></details>
+      <details><summary>Что нужно, чтобы заниматься?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Notion в браузере или в приложении. Часть сценариев открывается в Gemini, для них нужен аккаунт Google.</p></details>
+      <details><summary>Какие экзамены есть внутри?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Goethe, telc, ÖSD и TestDaF. Гайды по каждой части, 152 пробника с разбором и 1295 записей для аудирования.</p></details>
+      <details><summary>Как оплатить?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>На странице Lava.top. Из России рублями картой или через СБП, из других стран картой в евро, Apple Pay или PayPal. Для Kaspi Gold сначала включи оплату в интернете в приложении банка.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 10. ФИНАЛ -->
+<section class="sheet sheet--final" id="final" data-screen="final">
+  <div class="panel final">
+    <div class="final__scene" aria-hidden="true">
+      <img class="fin fin--b1" src="assets/img/balloon_taupe.webp" srcset="assets/img/balloon_taupe-m.webp 260w, assets/img/balloon_taupe.webp 520w" sizes="230px" width="520" height="1015" alt="" loading="lazy">
+      <img class="fin fin--b2" src="assets/img/balloon_hero.webp" srcset="assets/img/balloon_hero-m.webp 260w, assets/img/balloon_hero.webp 520w" sizes="280px" width="520" height="1017" alt="" loading="lazy">
+      <img class="fin fin--p" src="assets/img/phone_cta.webp" srcset="assets/img/phone_cta-m.webp 420w, assets/img/phone_cta.webp 760w" sizes="(max-width:899px) 56vw, 340px" width="760" height="1390" alt="" loading="lazy">
+      <img class="fin fin--book" src="assets/img/book.webp" srcset="assets/img/book-m.webp 320w, assets/img/book.webp 620w" sizes="250px" width="620" height="705" alt="" loading="lazy">
+      <div class="fin fin--f1"><div class="fcard fcard--blur"><i class="fcard__t"><i class="eagle"></i></i><b>der Mut</b><small>смелость</small></div></div>
+      <div class="fin fin--f2"><div class="fcard"><i class="fcard__t"><i class="eagle"></i></i><b>die Reise</b><small>путешествие</small></div></div>
+      <div class="fin fin--i1"><div class="icard"><svg><use href="#i-rays"/></svg><svg class="in"><use href="#i-plane"/></svg></div></div>
+      <div class="fin fin--i2"><div class="icard"><svg><use href="#i-rays"/></svg><svg class="in"><use href="#i-chat"/></svg></div></div>
+    </div>
+    <div class="final__t">
+      <span class="script">Начни сегодня</span>
+      <h2 class="final__h"><span class="split">Открой карту и пройди первую тему уже этим вечером</span></h2>
+      <div class="final__cta">
+        <svg class="arr arr--l" viewBox="0 0 40 74" aria-hidden="true"><path d="M14 2C0 22 4 48 30 66" fill="none" stroke="currentColor" stroke-width="2.200" stroke-dasharray="6 6" stroke-linecap="round"/><path d="M19 67.500 32 67.500 29 55" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <a class="btn btn--white" data-buy="all" href="https://app.lava.top/801303618?tabId=products&amp;sort=published"><span class="btn__edge"></span><span class="btn__face"><span class="btn__t">Забрать доступ</span><svg aria-hidden="true"><use href="#i-rec"/></svg></span></a>
+        <svg class="arr arr--r" viewBox="0 0 40 74" aria-hidden="true"><path d="M26 2C40 22 36 48 10 66" fill="none" stroke="currentColor" stroke-width="2.200" stroke-dasharray="6 6" stroke-linecap="round"/><path d="M21 67.500 8 67.500 11 55" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <p class="final__note"><span data-price="all">30 €</span> один раз. Все уровни, доступ навсегда</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span class="foot__logo"><i class="eagle" aria-hidden="true"></i>Stellas</span>
+  <nav aria-label="Ссылки в подвале">
+    <a data-contact href="https://t.me/stellasdeutsch">Задать вопрос</a>
+    <a data-channel href="https://t.me/stellas_d">Канал в Telegram</a>
+    <a href="https://docs.google.com/document/d/1qH0vI1LvpX2I9Hl8lE3aa51OQtT6jYIrJOigP-GwqVA/edit?usp=sharing">Оферта A0-A2</a>
+    <a href="https://docs.google.com/document/d/1VNlbPDPl61TRZdGrZgSlDoG4z7nuM8pnv9IQyq0VoDk/edit?usp=sharing">Оферта B1-C1</a>
+  </nav>
+  <span class="foot__c">© Stellas Deutsch, 2026</span>
+</footer>
+</body>
+</html>
