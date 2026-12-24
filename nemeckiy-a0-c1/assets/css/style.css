@@ -210,9 +210,9 @@ main>section{overflow-x:clip}
 .nums{padding:clamp(56px,6vw,88px) 0 0}
 .nums__box{position:relative;overflow:hidden;width:min(1296px,100% - 2*clamp(12px,3vw,40px));margin-inline:auto;border-radius:56px;background:var(--green);color:#fff;padding:clamp(44px,6vw,84px) clamp(26px,5vw,64px)}
 .nums h2,.nums dl{position:relative}
-.nums dl{display:grid;grid-template-columns:1fr 1.45fr 1.05fr;gap:32px;margin-top:clamp(36px,5vw,72px)}
+.nums dl{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;gap:32px;margin-top:clamp(36px,5vw,72px)}
 .nums dl div{display:flex;flex-direction:column}
-.nums dd{font-weight:600;font-size:clamp(3.4rem,8.4vw,7.6rem);line-height:.95;letter-spacing:-.04em}
+.nums dd{font-weight:600;font-size:clamp(3.4rem,7.6vw,7.2rem);line-height:.95;letter-spacing:-.04em}
 .nums dt{margin-top:18px;font-size:1.1875rem;font-weight:400;max-width:15em;line-height:1.35}
 
 /* 7. Отзывы */

@@ -192,7 +192,7 @@
   $$('.cnt').forEach(el => {
     const to = +el.dataset.to, o = { v: 0 };
     el.style.minWidth = el.offsetWidth + 'px';
-    ScrollTrigger.create({ trigger: el, start: 'top 90%', once: true, onEnter: () => G.to(o, { v: to, duration: 1.4, ease: 'power2.out', onUpdate: () => { el.textContent = Math.round(o.v); } }) });
+    ScrollTrigger.create({ trigger: el, start: 'top 90%', once: true, onEnter: () => G.to(o, { v: to, duration: 1.4, ease: 'power2.out', onUpdate: () => { el.textContent = Math.round(o.v) + (el.dataset.suf || ''); } }) });
   });
 
   addEventListener('load', () => ScrollTrigger.refresh());
