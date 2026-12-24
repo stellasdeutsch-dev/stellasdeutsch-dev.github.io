@@ -20,8 +20,15 @@
   const go = (hash) => {
     const t = hash === '#top' ? document.body : $(hash);
     if (!t) return;
-    if (lenis) lenis.scrollTo(hash === '#top' ? 0 : t, { offset: -16, duration: 1.3 });
-    else t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    /* место считаем по раскладке: панели появляются с масштабом, и их видимые границы в этот момент меньше */
+    const y = () => { let s = -16; for (let n = t; n; n = n.offsetParent) s += n.offsetTop; return Math.max(0, Math.round(s)); };
+    let busy = true;
+    const stop = () => { busy = false; };
+    ['touchstart', 'wheel', 'keydown'].forEach((k) => addEventListener(k, stop, { once: true, passive: true }));
+    /* картинки по пути могли догрузиться и сдвинуть блок, поэтому в конце один раз сверяемся */
+    const fix = () => { if (busy && Math.abs(scrollY - y()) > 4) { busy = false; lenis ? lenis.scrollTo(y(), { duration: 0.4 }) : scrollTo({ top: y(), behavior: reduce ? 'auto' : 'smooth' }); } };
+    if (lenis) lenis.scrollTo(y(), { duration: 1.3, onComplete: fix });
+    else { addEventListener('scrollend', fix, { once: true }); scrollTo({ top: y(), behavior: reduce ? 'auto' : 'smooth' }); }
   };
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href^="#"]');
