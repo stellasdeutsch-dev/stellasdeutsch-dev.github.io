@@ -148,3 +148,5 @@
 .price-dot b .nb{font:inherit;letter-spacing:0;text-transform:none}
 .price__note{background:#fff;box-shadow:0 0 0 1px #EFEFF2}
 @media (max-width:639px){.pp--books,.pp--keys{display:none}.price{padding-bottom:84px}}
+
+.qa details p b{color:var(--ink)}.qa details p a,.price__note a{color:var(--main-t)}
