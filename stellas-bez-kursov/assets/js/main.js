@@ -51,7 +51,7 @@
   /* демо платформы: на компьютере живет в секции, на телефоне открывается на весь экран */
   const demo = $('[data-demo]'), wide = matchMedia('(min-width:1000px)');
   let inl = null;
-  const frame = (box) => { const f = document.createElement('iframe'); f.src = 'demo/'; f.title = 'Демо платформы Stellas'; box.append(f); return f; };
+  const frame = (box) => { const f = document.createElement('iframe'); f.src = '../demo/?s=stellas-bez-kursov&p=price'; f.title = 'Демо платформы Stellas'; box.append(f); return f; };
   const load = () => { if (!inl) { inl = frame($('.demo-f', demo)); inl.inert = true; } return inl; };
   new IntersectionObserver(([e]) => { if (e.isIntersecting && wide.matches) load(); }, { rootMargin: '700px 0px' }).observe(demo);
   new IntersectionObserver(([e]) => { if (!e.isIntersecting && inl) { demo.classList.remove('is-live'); inl.inert = true; } }).observe(demo);

@@ -7,6 +7,14 @@
   const embedded = window.parent !== window;
   document.documentElement.classList.toggle('embedded', embedded);
 
+  /* сайт, на котором стоит демо: ?s=папка&p=якорь цены&a=цвет кнопки&t=цвет текста на ней */
+  const ask = new URLSearchParams(location.search), hex = (k) => (/^[0-9a-f]{6}$/.test(ask.get(k) || '') ? '#' + ask.get(k) : '');
+  const site = /^[a-z0-9-]+$/.test(ask.get('s') || '') ? ask.get('s') : 'stellas-bez-kursov';
+  const PRICE = `../${site}/#${/^[a-z]+$/.test(ask.get('p') || '') ? ask.get('p') : 'price'}`;
+  if (hex('a')) document.documentElement.style.setProperty('--red', hex('a'));
+  if (hex('t')) document.documentElement.style.setProperty('--on', hex('t'));
+  $$('[data-buy]').forEach((a) => { a.href = PRICE; });
+
   /* ---------- данные ---------- */
   const HOME = 'A0-A1-A2 Stellas';
   const NAV = [
@@ -121,7 +129,7 @@
   const topics = () => {
     const q = state.q.trim().toLowerCase().replace(/ё/g, 'е');
     const all = q ? TOPICS.filter((o) => o.t.toLowerCase().replace(/ё/g, 'е').includes(q)) : state.more ? TOPICS : TOPICS.slice(0, PHOTO.length);
-    $('#topics').innerHTML = all.map(card).join('') || '<p class="none">Такой темы нет. Попробуй "еда" или "город".</p>';
+    $('#topics').innerHTML = all.map(card).join('') || '<p class="none">Такой темы нет. Есть, например, "Еда" и "Город".</p>';
     $('#more').hidden = !!q || state.more;
   };
   views.lexicon = () => head('cover-lexika', ic('lang', 'g'), 'Лексика') + nav('lexicon') + `
@@ -139,7 +147,7 @@
       </div>
       <div class="ls-l"><div class="ls-c">${ic('lock')}<h2>${lex ? 'Слова темы откроются после оплаты' : 'Урок откроется после оплаты'}</h2>
         <p>${lex ? 'Внутри слова с переводом, транскрипцией и озвучкой.' : 'Внутри правило на русском, примеры и упражнения с ответами.'}</p>
-        <div class="bt"><a class="buy" href="../#price" data-buy>Получить доступ</a><a class="gh" href="#${p.from}" data-go="${p.from}">${p.from === 'grammar' ? 'Назад к грамматике' : 'Назад к лексике'}</a></div></div></div></div></div>`;
+        <div class="bt"><a class="buy" href="${PRICE}" data-buy>Получить доступ</a><a class="gh" href="#${p.from}" data-go="${p.from}">${p.from === 'grammar' ? 'Назад к грамматике' : 'Назад к лексике'}</a></div></div></div></div></div>`;
   };
 
   /* ---------- живые части главной ---------- */
@@ -184,14 +192,14 @@
     scrollTo(0, y);
     app.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches && app.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160, easing: 'ease-out' });
     if (focus) $('h1', app).focus({ preventScroll: true });
-    if (!embedded) history.replaceState(null, '', id === 'home' || p ? location.pathname : '#' + id);
+    if (!embedded) history.replaceState(null, '', location.pathname + location.search + (id === 'home' || p ? '' : '#' + id));
   };
   const go = (id) => { if (id === cur) return scrollTo({ top: 0, behavior: 'smooth' }); if (cur) past.push([cur, scrollY]); next.length = 0; draw(id); };
   const step = (from, to) => { if (!from.length) return; to.push([cur, scrollY]); const [id, y] = from.pop(); draw(id, y); };
 
   const buy = () => {
     if (embedded) parent.postMessage({ stellasDemo: 'buy' }, location.origin);
-    else location.href = '../#price';
+    else location.href = PRICE;
   };
   const lock = (k) => { const [t, d] = LOCK[k]; $('#lock-t').textContent = `Раздел "${t}" закрыт в демо`; $('#lock-p').textContent = d; dlg.showModal(); };
   let tt = 0;

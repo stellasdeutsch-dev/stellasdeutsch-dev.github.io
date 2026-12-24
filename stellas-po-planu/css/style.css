@@ -342,3 +342,8 @@ b{font-weight:600}button{font:inherit;color:inherit;background:none;border:0;pad
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
   .js .hero__text>*,.js .hero__dev{visibility:visible}
 }
+
+/* демо платформы: общая часть лежит в /demo/embed.css */
+.dm{margin-top:calc(-1*var(--r-sheet));padding:calc(var(--sec) + var(--r-sheet)) 0 0;text-align:center;--dm-r:20px}
+.dm-sub{margin:16px auto clamp(28px,3.4vw,48px)}
+.dm+.reviews{margin-top:0}

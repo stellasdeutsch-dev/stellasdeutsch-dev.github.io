@@ -335,3 +335,9 @@ main>section{overflow-x:clip}
 
 /* сверху только логотип, шапка не закреплена */
 .head{position:relative}
+
+/* демо платформы: общая часть лежит в /demo/embed.css */
+.dm{padding-top:var(--sec);--dm-r:32px}
+.dm-top{display:grid;grid-template-columns:1.15fr 1fr;gap:20px 48px;align-items:end;margin-bottom:clamp(28px,3.4vw,48px)}
+.dm-top .text{text-wrap:balance}
+@media (max-width:999px){.dm-top{grid-template-columns:minmax(0,1fr)}}

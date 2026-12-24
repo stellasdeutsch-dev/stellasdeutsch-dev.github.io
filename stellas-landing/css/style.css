@@ -356,3 +356,8 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 /* сверху только логотип, без плашки */
 .top{border:0}
 .top__row{display:flex;justify-content:center;min-height:0;padding-top:clamp(18px,2.4vw,34px)}
+
+/* демо платформы: общая часть лежит в /demo/embed.css */
+.dm{padding-top:0;--dm-r:12px}
+.dm .sub{margin-bottom:clamp(28px,3.4vw,48px);text-wrap:balance}
+.dm .btn{padding-inline:54px}

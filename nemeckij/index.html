@@ -22,6 +22,8 @@
 /* Прячем hero до старта анимации только там, где она включится */
 if(matchMedia('(min-width:900px) and (prefers-reduced-motion:no-preference)').matches){document.documentElement.classList.add('intro');setTimeout(function(){document.documentElement.classList.remove('intro')},3500)}
 </script>
+<link rel="stylesheet" href="../demo/embed.css">
+<script src="../demo/embed.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#tarif">Перейти к тарифам</a>
@@ -186,6 +188,18 @@ if(matchMedia('(min-width:900px) and (prefers-reduced-motion:no-preference)').ma
       <p class="note">Сроки взяты из дорожных карт Stellas: <span class="nb">45-90 минут</span> в день, 5 дней в неделю. При другом темпе они меняются.</p>
     </div>
     <img class="nums__mac" src="assets/img/macbook-library-900.webp" srcset="assets/img/macbook-library-900.webp 900w, assets/img/macbook-library.webp 1800w" sizes="(max-width:899px) 94vw, 780px" width="1800" height="1085" alt="Библиотека ресурсов Stellas: мультфильмы, фильмы, подкасты и книги" loading="lazy">
+  </div>
+</section>
+
+<!-- Демо платформы -->
+<section class="sec sec--pale dm" id="demo">
+  <div class="wrap">
+    <h2 class="h2"><span class="h2__serif">Откройте</span> <span class="script" data-t="платформу"><span>платформу</span></span></h2>
+    <p class="dm-sub"><b>Главная, грамматика и лексика</b> открыты. Сами уроки появятся после оплаты</p>
+    <div class="dm-w" data-dm>
+      <div class="dm-f"><img class="dm-p" src="../demo/img/poster.webp" width="780" height="1180" alt="Главная страница платформы Stellas на телефоне" loading="lazy" decoding="async"></div>
+      <a class="dm-go" href="../demo/?s=nemeckij&amp;p=tarif&amp;a=fae35f&amp;t=5e4e00"><span class="btn"><span class="btn__face">Открыть демо</span></span></a>
+    </div>
   </div>
 </section>
 

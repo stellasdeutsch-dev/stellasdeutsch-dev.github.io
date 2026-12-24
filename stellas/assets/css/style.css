@@ -391,3 +391,8 @@ body{background:linear-gradient(var(--paper),var(--paper)) }
 /* листья не заходят на логотип */
 .lf--tl{top:-19%;left:-17%}
 @media (max-width:640px){.lf--tl{top:-9%;left:-27%}}
+
+/* демо платформы: общая часть лежит в /demo/embed.css */
+.dm{padding-block:calc(var(--gap)*.45)}
+.dm-sub{margin:14px auto clamp(28px,3.4vw,48px);text-wrap:balance}
+.dm{--dm-r:28px}

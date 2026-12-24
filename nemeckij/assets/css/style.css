@@ -293,3 +293,8 @@ img,svg{display:block;max-width:100%;height:auto}b{font-weight:600}i,em{font-sty
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* демо платформы: общая часть лежит в /demo/embed.css */
+.dm{--dm-r:10px}
+.dm .h2{margin-bottom:18px}
+.dm-sub{text-align:center;text-wrap:balance;margin-bottom:clamp(28px,3.4vw,48px)}

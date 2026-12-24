@@ -580,3 +580,10 @@ a{color:inherit}
 .tabs{display:flex}
 .tab--logo{background:none;box-shadow:none;padding-inline:6px}
 .tab--logo::before,.tab--logo::after{display:none}
+
+/* демо платформы: общая часть лежит в /demo/embed.css */
+.sheet--dm{padding:92px 34px 34px;--dm-r:16px}
+.dm-sub{text-align:center;text-wrap:balance;margin:14px auto clamp(28px,3vw,44px);max-width:34em}
+.dm-in .panel{padding:34px clamp(20px,6vw,120px)}
+@media (max-width:899px){.sheet--dm{padding:56px var(--inset) var(--inset)}
+.dm-in .panel{padding:20px 14px}}
