@@ -18,6 +18,7 @@
 <link rel="preload" href="assets/fonts/shantell-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/phone-main.webp" imagesrcset="assets/img/phone-main-s.webp 360w, assets/img/phone-main.webp 640w" imagesizes="(max-width:767px) 46vw, 340px" fetchpriority="high">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim');window.__anim=setTimeout(function(){document.documentElement.classList.remove('anim')},4000)}</script>
+<link rel="stylesheet" href="../demo/embed.css">
 <link rel="stylesheet" href="assets/css/style.css">
 <script defer src="assets/js/config.js"></script>
 <script defer src="assets/js/vendor/gsap.min.js"></script>
@@ -27,6 +28,7 @@
 <script defer src="assets/js/main.js"></script>
 <link rel="stylesheet" href="../demo/guides.css">
 <script src="../demo/guides.js" defer></script>
+<script defer src="../demo/embed.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">К содержанию</a>
@@ -113,9 +115,9 @@
 <section class="demo wrap" id="demo">
   <h2 class="c"><i class="hand" data-hand>Попробуй</i><span class="l">платформу <b>до покупки</b></span></h2>
   <p class="sub c"><b>Главная, грамматика и лексика</b> открыты. Сами уроки появятся после оплаты</p>
-  <div class="demo-w" data-demo>
-    <div class="demo-f"><img class="demo-p" src="assets/img/demo-poster.webp" width="780" height="1180" alt="Главная страница платформы Stellas на телефоне" loading="lazy" decoding="async"></div>
-    <button type="button" class="demo-go"><span class="btn"><span class="btn-t"><span>Открыть демо</span></span><span class="btn-c"><svg class="ic " aria-hidden="true"><use href="#i-arrow"/></svg></span></span></button>
+  <div class="demo-w" data-dm>
+    <div class="demo-f dm-f"><img class="demo-p" src="assets/img/demo-poster.webp" width="780" height="1180" alt="Главная страница платформы Stellas на телефоне" loading="lazy" decoding="async"></div>
+    <button type="button" class="demo-go dm-go" data-src="../demo/?s=stellas-bez-kursov&amp;p=price"><span class="btn"><span class="btn-t"><span>Открыть демо</span></span><span class="btn-c"><svg class="ic " aria-hidden="true"><use href="#i-arrow"/></svg></span></span></button>
   </div>
 </section>
 
@@ -231,7 +233,6 @@
 </footer>
 
 
-<dialog class="demo-d" id="demo-d" aria-label="Демо платформы"><div class="demo-h"><b>Демо платформы</b><button type="button" class="menu-x" data-close><svg class="ic " aria-hidden="true"><use href="#i-x"/></svg><span>Закрыть</span></button></div><div class="demo-df"></div></dialog>
 <dialog class="shot" id="shot" aria-label="Скриншот отзыва"><button type="button" class="menu-x" data-close><svg class="ic " aria-hidden="true"><use href="#i-x"/></svg><span>Закрыть</span></button><img alt="Скриншот отзыва, имя и фото скрыты"></dialog>
 </body>
 </html>
