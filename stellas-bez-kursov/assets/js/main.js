@@ -17,11 +17,12 @@
   if (cfg.price) $$('[data-price]').forEach((n) => { n.textContent = cfg.price; });
 
   /* якоря */
+  const topOf = (t) => { let s = -16; for (let n = t; n; n = n.offsetParent) s += n.offsetTop; return Math.max(0, Math.round(s)); };
   const go = (hash) => {
     const t = hash === '#top' ? document.body : $(hash);
     if (!t) return;
     /* место считаем по раскладке: панели появляются с масштабом, и их видимые границы в этот момент меньше */
-    const y = () => { let s = -16; for (let n = t; n; n = n.offsetParent) s += n.offsetTop; return Math.max(0, Math.round(s)); };
+    const y = () => topOf(t);
     let busy = true;
     const stop = () => { busy = false; };
     ['touchstart', 'wheel', 'keydown'].forEach((k) => addEventListener(k, stop, { once: true, passive: true }));
@@ -110,6 +111,9 @@
   const write = (chars, vars = {}) => gsap.from(chars, { opacity: 0, y: 24, scale: 0.5, rotation: (i) => (i % 2 ? 16 : -14), transformOrigin: '20% 90%', duration: 0.5, ease: 'back.out(2.2)', stagger: 0.028, ...vars });
 
   const start = () => {
+    /* страницу открыли по якорю или с середины: строим сцены от верха и возвращаемся на место */
+    const y0 = scrollY;
+    if (y0) scrollTo({ top: 0, behavior: 'instant' });
     const mm = gsap.matchMedia();
     const D = '(min-width:1000px)', M = '(max-width:999px)';
 
@@ -236,6 +240,23 @@
       gsap.from('.exam-mac', { x: 90, duration: 1, scrollTrigger: { trigger: '.exam-mac', start: 'top 92%', end: 'bottom top', once: true } });
       gsap.from('.end-v img', { x: (i) => [100, 0, -100][i], y: 90, duration: 1, scrollTrigger: { trigger: '.end-v', start: 'top 88%', end: 'bottom top', once: true } });
     });
+
+    if (y0) {
+      const t = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+      let free = true;
+      ['touchstart', 'wheel', 'keydown', 'pointerdown'].forEach((k) => addEventListener(k, () => { free = false; }, { once: true, passive: true }));
+      const place = () => {
+        if (!free) return;
+        const y = t ? topOf(t) : y0;
+        if (lenis) { lenis.resize(); lenis.scrollTo(y, { immediate: true, force: true }); }
+        scrollTo({ top: y, behavior: 'instant' });
+        ScrollTrigger.update();
+      };
+      place();
+      /* закреплённая сцена и картинки могут сдвинуть блок, поэтому сверяемся ещё раз */
+      if (document.readyState !== 'complete') addEventListener('load', () => setTimeout(place, 60));
+      setTimeout(place, 400);
+    }
   };
 
   document.fonts.ready.then(start);

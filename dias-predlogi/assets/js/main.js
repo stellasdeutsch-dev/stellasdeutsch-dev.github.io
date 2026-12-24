@@ -197,5 +197,14 @@
     ScrollTrigger.create({ trigger: el, start: 'top 90%', once: true, onEnter: () => G.to(o, { v: to, duration: 1.4, ease: 'power2.out', onUpdate: () => { el.textContent = Math.round(o.v) + (el.dataset.suf || ''); } }) });
   });
 
-  addEventListener('load', () => ScrollTrigger.refresh());
+  /* по ссылке с якорем: картинки и закреплённые сцены сдвигают блок, поэтому сверяем место после загрузки */
+  let still = true;
+  ['touchstart', 'wheel', 'keydown', 'pointerdown'].forEach(k => addEventListener(k, () => { still = false; }, { once: true, passive: true }));
+  const toHash = () => {
+    const t = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (!t || !still) return;
+    const d = t.getBoundingClientRect().top;
+    if (Math.abs(d) > 4) scrollTo({ top: scrollY + d, behavior: 'instant' });
+  };
+  addEventListener('load', () => { ScrollTrigger.refresh(); setTimeout(toHash, 80); setTimeout(toHash, 600); });
 })();
