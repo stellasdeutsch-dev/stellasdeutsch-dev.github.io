@@ -33,13 +33,34 @@
   });
 
   /* просмотр скриншота */
-  const shot = $('#shot');
+  const shot = $('#shot'), dd = $('#demo-d');
   const pause = (d) => { d.showModal(); if (lenis) lenis.stop(); };
-  [shot].forEach((d) => {
+  [shot, dd].forEach((d) => {
     d.addEventListener('close', () => lenis && lenis.start());
     d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
   });
   $$('[data-shot]').forEach((b) => b.addEventListener('click', () => { $('img', shot).src = b.dataset.shot; pause(shot); }));
+
+  /* демо платформы: на компьютере живет в секции, на телефоне открывается на весь экран */
+  const demo = $('[data-demo]'), wide = matchMedia('(min-width:1000px)');
+  let inl = null;
+  const frame = (box) => { const f = document.createElement('iframe'); f.src = 'demo/'; f.title = 'Демо платформы Stellas'; box.append(f); return f; };
+  const load = () => { if (!inl) { inl = frame($('.demo-f', demo)); inl.inert = true; } return inl; };
+  new IntersectionObserver(([e]) => { if (e.isIntersecting && wide.matches) load(); }, { rootMargin: '700px 0px' }).observe(demo);
+  new IntersectionObserver(([e]) => { if (!e.isIntersecting && inl) { demo.classList.remove('is-live'); inl.inert = true; } }).observe(demo);
+  $('.demo-go', demo).addEventListener('click', () => {
+    if (wide.matches) { load().inert = false; demo.classList.add('is-live'); inl.focus({ preventScroll: true });
+      if (lenis) lenis.scrollTo(demo, { offset: -Math.max(16, (innerHeight - demo.offsetHeight) / 2), duration: 0.8 });
+      else demo.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' });
+      return; }
+    if (!$('iframe', dd)) frame($('.demo-df', dd));
+    pause(dd);
+  });
+  addEventListener('message', (e) => {
+    if (e.origin !== location.origin || !e.data || e.data.stellasDemo !== 'buy') return;
+    if (dd.open) dd.close();
+    go('#price');
+  });
 
   /* вкладки отзывов */
   const tabs = $$('[role=tab]');

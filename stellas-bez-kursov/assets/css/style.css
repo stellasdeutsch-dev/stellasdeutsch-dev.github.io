@@ -329,3 +329,16 @@ html:has(dialog[open]){overflow:hidden}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 
 @media(max-width:350px){:root{--h1:30px}.tk-p{letter-spacing:-.05em}.tk-pill{letter-spacing:-.02em}.n b{font-size:38px}.n p{font-size:16px}.tk-pill{padding:0 14px;font-size:16px}.tk-p{font-size:44px}.seal-w small{font-size:9.5px}.seal{width:32px;height:32px}.seal em{font-size:8px}.bar span{display:none}h1 .hand{font-size:.64em}}
+
+/* демо платформы */
+.demo{padding-top:var(--sec)}.demo .sub{margin-bottom:clamp(28px,3.4vw,48px);text-wrap:balance}
+.demo-w{position:relative;border-radius:22px;background:#fff;box-shadow:0 0 0 1px rgba(20,24,60,.08),0 40px 90px -30px rgba(20,24,60,.35);overflow:hidden;isolation:isolate}
+.demo-f{height:clamp(560px,78vh,740px);background:#fff}.demo-f iframe,.demo-df iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+.demo-p{display:none}
+.demo-go{position:absolute;inset:0;border:0;padding:0 0 clamp(28px,4vw,56px);display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(rgba(252,252,252,0) 42%,rgba(252,252,252,.94) 88%);transition:opacity .3s,visibility .3s}
+.demo-go .btn{pointer-events:none}.demo-w.is-live .demo-go{opacity:0;visibility:hidden}
+@media(hover:hover){.demo-go:hover .btn-t::before,.demo-go:hover .btn-c::before{opacity:1}.demo-go:hover .btn-c .ic{transform:rotate(45deg)}}
+.demo-d{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#fff;flex-direction:column}.demo-d[open]{display:flex}
+.demo-h{display:flex;align-items:center;justify-content:space-between;padding:calc(4px + env(safe-area-inset-top)) 6px 4px 18px;background:var(--panel);font-size:16px}.demo-h .menu-x{font-size:14px;min-height:46px;gap:8px}.demo-h .menu-x .ic{font-size:22px}
+.demo-df{flex:1;min-height:0}html:has(.demo-d[open]){overflow:hidden}
+@media(max-width:999px){.demo-w{max-width:440px;margin-inline:auto;border-radius:34px}.demo-f{height:auto}.demo-p{display:block;width:100%}.demo-go{background:linear-gradient(rgba(252,252,252,0) 46%,rgba(252,252,252,.95) 84%)}}
