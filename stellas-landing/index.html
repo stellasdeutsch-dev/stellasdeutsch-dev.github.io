@@ -3,6 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* сайт открывается с первого блока, даже если в ссылке есть якорь или страницу обновили посередине */
+(function (h, l) {
+  var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  /* вернулись кнопкой "Назад", например с оплаты: место на странице сохраняем. Из отдельного демо кнопка ведет к цене */
+  if (nav && nav.type === 'back_forward' || l.hash && /\/demo\//.test(document.referrer)) return;
+  if (l.hash) h.replaceState(null, '', l.pathname + l.search);
+  h.scrollRestoration = 'manual';
+  var own = false, top = function () { if (!own && scrollY) scrollTo({ top: 0, behavior: 'instant' }); };
+  ['touchstart', 'pointerdown', 'wheel', 'keydown'].forEach(function (k) { addEventListener(k, function () { own = true; }, { once: true, passive: true, capture: true }); });
+  addEventListener('DOMContentLoaded', top);
+  addEventListener('load', function () { top(); setTimeout(top, 120); setTimeout(function () { top(); h.scrollRestoration = 'auto'; }, 700); });
+})(history, location);
+</script>
 <title>Stellas: немецкий от A0 до C1 без хаоса и подписок</title>
 <meta name="description" content="Платформа для самостоятельного изучения немецкого: 340+ гайдов, 7500+ слов с озвучкой, 152 пробника. Один платёж, доступ навсегда.">
 <meta name="theme-color" content="#F0EFF2">
