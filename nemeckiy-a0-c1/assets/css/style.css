@@ -359,5 +359,5 @@ main>section{overflow-x:clip}
 @media (hover:hover){.pdfb-fan:hover img:nth-child(1){transform:translate(-56%,50px) rotate(-10deg)}.pdfb-fan:hover img:nth-child(2){transform:translate(56%,50px) rotate(10deg)}}
 @media (max-width:860px){.pdfb-box{grid-template-columns:minmax(0,1fr);min-height:0}.pdfb-tx{padding:36px 24px 0}.pdfb-fan{min-height:336px;margin-top:26px}.pdfb-fan img{top:22px;width:min(52vw,230px);margin-left:calc(min(52vw,230px)/-2)}.pdfb-fan img:nth-child(1){transform:translate(-36%,34px) rotate(-7deg)}.pdfb-fan img:nth-child(2){transform:translate(36%,34px) rotate(7deg)}}
 @media (prefers-reduced-motion:reduce){.pdfb-fan img{transition:none}}
-.pdfb{padding-top:var(--sec);--box:var(--night);--bul:var(--green);--pr:20px}.pdfb-box{border-radius:var(--r-box);color:#c3c8c9}.pdfb-box h2,.pdfb-box li{color:#fff}.pdfb-dl{color:#c3c8c9}.pdfb-nb{white-space:nowrap}.pdfb-fan img{outline:1px solid rgba(255,255,255,.2);outline-offset:-1px}
+.pdfb{padding:0 0 calc(var(--w1)*.92 + 28px);--box:var(--night);--bul:var(--green);--pr:20px}.pdfb-box{border-radius:var(--r-box);color:#c3c8c9}.pdfb-box h2,.pdfb-box li{color:#fff}.pdfb-dl{color:#c3c8c9}.pdfb-nb{white-space:nowrap}.pdfb-fan img{outline:1px solid rgba(255,255,255,.2);outline-offset:-1px}
 /* /Бесплатный PDF */

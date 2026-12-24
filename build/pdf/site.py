@@ -13,12 +13,12 @@ S = {
   h='<h2 class="h" id="h-pdf">Артикль видно по&nbsp;окончанию</h2>', p='Бесплатный PDF для телефона: смотришь на конец слова и сразу знаешь der, die или das',
   li=['30 подсказок с картинками', 'Исключения, которые встречаются часто', 'Тренировка с ответами'], alt='PDF der, die, das по окончаниям',
   c='btn btn--l btn--sheen', i='<span>Открыть PDF</span>',
-  style='.pdfb{padding-top:24px;--box:#fff;--bul:var(--blue);--pr:12px}.pdfb .h{text-align:left}.pdfb-box{border-radius:12px;border-bottom:4px solid var(--red);box-shadow:0 0 44px rgba(90,100,125,.14);background:linear-gradient(90deg,#eef0f3 1px,transparent 0) 0 0/92px 100%,#fff}'),
+  style='.pdfb{padding-top:clamp(44px,4.4vw,72px);--box:#fff;--bul:var(--blue);--pr:12px}.pdfb .h{text-align:left}.pdfb-box{border-radius:12px;border-bottom:4px solid var(--red);box-shadow:0 0 44px rgba(90,100,125,.14);background:linear-gradient(90deg,#eef0f3 1px,transparent 0) 0 0/92px 100%,#fff}'),
  'nemeckiy-a0-c1': dict(css='assets/css/style.css', f='chitaem-po-nemecki', pages=(1, 5, 7), sec='', wrap='wrap',
   h='<h2 id="h-pdf">Читаем <span class="pdfb-nb">по-немецки</span> с&nbsp;первого дня</h2>', p='Бесплатный PDF для телефона. Все главные правила чтения на 18 экранах',
   li=['Буквы, умлауты и сочетания', 'Ударение и длина гласных', 'Тренировка и скороговорки'], alt='PDF с правилами чтения на немецком',
   c='btn btn--glare', i='<span>Открыть PDF</span>',
-  style='.pdfb{padding-top:var(--sec);--box:var(--night);--bul:var(--green);--pr:20px}.pdfb-box{border-radius:var(--r-box);color:#c3c8c9}.pdfb-box h2,.pdfb-box li{color:#fff}.pdfb-dl{color:#c3c8c9}.pdfb-nb{white-space:nowrap}.pdfb-fan img{outline:1px solid rgba(255,255,255,.2);outline-offset:-1px}'),
+  style='.pdfb{padding:0 0 calc(var(--w1)*.92 + 28px);--box:var(--night);--bul:var(--green);--pr:20px}.pdfb-box{border-radius:var(--r-box);color:#c3c8c9}.pdfb-box h2,.pdfb-box li{color:#fff}.pdfb-dl{color:#c3c8c9}.pdfb-nb{white-space:nowrap}.pdfb-fan img{outline:1px solid rgba(255,255,255,.2);outline-offset:-1px}'),
  'stellas-bez-kursov': dict(css='assets/css/style.css', f='8-dialogov', pages=(1, 5, 6), sec='', wrap='pdfb-w',
   h='<h2 id="h-pdf"><i class="hand">Забери</i><span class="l"><b>8 диалогов</b> в&nbsp;телефон</span></h2>', p='Бесплатный PDF: врач, банк, квартира, работа. Что спросят и что ответить, с переводом',
   li=['Реплики как в чате', '7 фраз, если всё забыл', 'Тренировка с ответами'], alt='PDF 8 диалогов на немецком',
@@ -28,12 +28,12 @@ S = {
   h='<h2 class="h2" id="h-pdf"><span class="h2__serif">Падежи</span> <span class="script" data-t="без путаницы"><span>без путаницы</span></span></h2>', p='Бесплатный PDF для телефона: четыре вопроса, таблицы и предлоги в картинках',
   li=['Все артикли на одном экране', 'Девять предлогов с рисунками', 'Тренировка с ответами'], alt='PDF немецкие падежи без путаницы',
   c='btn', i='<span class="btn__face">Открыть PDF</span>',
-  style='.pdfb{padding-top:0;--box:#fff;--bul:var(--blue);--pr:10px}.pdfb-box{border-radius:var(--r)}.pdfb .h2{margin-bottom:0;text-align:inherit}.pdfb-fan{background:var(--blue-g)}'),
+  style='.pdfb{padding-block:clamp(44px,5.4vw,84px);--box:#fff;--bul:var(--blue);--pr:10px}.pdfb-box{border-radius:var(--r)}.pdfb .h2{margin-bottom:0;text-align:inherit}.pdfb-fan{background:var(--blue-g)}'),
  'stellas-doma': dict(css='css/style.css', f='28-dney', pages=(1, 3, 4), sec='sheet', wrap='pdfb-w',
   h='<h2 class="h2" id="h-pdf">28 дней немецкого дома</h2>', p='Бесплатный PDF для телефона. Кухня, ванная, гостиная, улица: одно задание и одна фраза в день',
   li=['28 заданий по 15 минут', '32 слова с картинками', 'Трекер с шариками'], alt='PDF 28 дней немецкого дома',
   c='btn', i='<span class="btn__edge"></span><span class="btn__face"><span class="btn__t">Открыть PDF</span></span>',
-  style='.pdfb{--box:var(--lav) url(../assets/img/bokeh-lav.webp) center/cover;--bul:var(--red);--pr:18px}.pdfb-box{border-radius:var(--r-panel)}.pdfb .h2{text-align:inherit}'),
+  style='.pdfb{--box:var(--lav) url(../assets/img/bokeh-lav.webp) center/cover;--bul:var(--red);--pr:18px}.pdfb-box{border-radius:var(--r-panel)}.pdfb .h2{text-align:inherit}.sheet.pdfb{margin-bottom:clamp(64px,6.6vw,104px)}'),
  'stellas-po-planu': dict(css='css/style.css', f='shest-vremen', pages=(1, 2, 5), sec='quilt', wrap='wrap',
   h='<h2 class="h2 grad" id="h-pdf">Шесть времён <b>на&nbsp;одной линии</b></h2>', p='Бесплатный PDF для телефона: как говорить о прошлом, настоящем и будущем',
   li=['Схема выбора за 10 секунд', 'Таблицы и 24 глагола', 'Тренировка с ответами'], alt='PDF шесть немецких времён',
@@ -82,7 +82,7 @@ for s, d in S.items():
 {M2}'''
     p = f'{ROOT}/{s}/index.html'; h = open(p, encoding='utf-8').read()
     h = re.sub(r'\n*' + re.escape(M1) + '.*?' + re.escape(M2), '', h, flags=re.S)
-    i = h.index('</section>', h.index('id="demo"')) + 10
+    i = h.index('</section>', re.search(r'<section[^>]*hero', h).start()) + 10  # второй блок, сразу после первого экрана
     open(p, 'w', encoding='utf-8').write(h[:i] + '\n\n' + html + h[i:])
     p = f'{ROOT}/{s}/{d["css"]}'; c = open(p, encoding='utf-8').read()
     c = re.sub(r'\n*' + re.escape(C1) + '.*?' + re.escape(C2) + '\n?', '\n', c, flags=re.S).rstrip('\n')
