@@ -1,0 +1,7 @@
+{
+  "name": "stellas-pdf",
+  "private": true,
+  "type": "module",
+  "description": "PDF для телефона к лендингам Stellas. Сборка: npm i && node render.mjs [сайт]",
+  "dependencies": { "@lobehub/fluent-emoji-3d": "^1.1.0", "@phosphor-icons/core": "^2.1.1" }
+}

@@ -396,3 +396,23 @@ body{background:linear-gradient(var(--paper),var(--paper)) }
 .dm{padding-block:calc(var(--gap)*.45)}
 .dm-sub{margin:14px auto clamp(28px,3.4vw,48px);text-wrap:balance}
 .dm{--dm-r:28px}
+
+/* Бесплатный PDF */
+.pdfb-box{position:relative;overflow:hidden;background:var(--box);display:grid;grid-template-columns:1.08fr 1fr;min-height:520px;text-align:left}
+.pdfb-tx{align-self:center;padding:clamp(28px,4.6vw,72px) 28px clamp(28px,4.6vw,72px) clamp(24px,5vw,76px)}
+.pdfb-tx>p{margin-top:16px;max-width:30em;text-align:left;text-wrap:pretty}
+.pdfb-li{list-style:none;margin:20px 0 28px;padding:0;display:grid;gap:9px}
+.pdfb-li li{position:relative;padding-left:26px;line-height:1.35}
+.pdfb-li li::before{content:"";position:absolute;left:2px;top:.36em;width:.62em;height:.62em;border-radius:50%;background:var(--bul)}
+.pdfb-go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.pdfb-dl{display:inline-flex;align-items:center;min-height:44px;font-size:16px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.pdfb-dl:hover{text-decoration-thickness:2px}
+.pdfb-fan{position:relative;display:block;min-height:430px}
+.pdfb-fan img{position:absolute;left:50%;top:clamp(34px,4vw,56px);width:clamp(210px,20.5vw,290px);height:auto;margin-left:calc(clamp(210px,20.5vw,290px)/-2);border-radius:var(--pr);box-shadow:0 0 0 1px rgba(20,24,40,.1),0 26px 50px -18px rgba(10,14,30,.5);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pdfb-fan img:nth-child(1){transform:translate(-46%,56px) rotate(-8deg)}
+.pdfb-fan img:nth-child(2){transform:translate(46%,56px) rotate(8deg)}
+@media (hover:hover){.pdfb-fan:hover img:nth-child(1){transform:translate(-56%,50px) rotate(-10deg)}.pdfb-fan:hover img:nth-child(2){transform:translate(56%,50px) rotate(10deg)}}
+@media (max-width:860px){.pdfb-box{grid-template-columns:minmax(0,1fr);min-height:0}.pdfb-tx{padding:36px 24px 0}.pdfb-fan{min-height:336px;margin-top:26px}.pdfb-fan img{top:22px;width:min(52vw,230px);margin-left:calc(min(52vw,230px)/-2)}.pdfb-fan img:nth-child(1){transform:translate(-36%,34px) rotate(-7deg)}.pdfb-fan img:nth-child(2){transform:translate(36%,34px) rotate(7deg)}}
+@media (prefers-reduced-motion:reduce){.pdfb-fan img{transition:none}}
+.pdfb{padding-block:calc(var(--gap)*.45)}.pdfb{--box:linear-gradient(180deg,#d6eaff,#f3f9ff);--bul:#79c6e8;--pr:20px}.pdfb-box{border-radius:var(--r-top) var(--r-top) clamp(36px,5vw,72px) clamp(36px,5vw,72px)}
+/* /Бесплатный PDF */
