@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* сайт открывается с первого блока, даже если в ссылке есть якорь или страницу обновили посередине */
+(function (h, l) {
+  var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  /* вернулись кнопкой "Назад", например с оплаты: место на странице сохраняем */
+  if (nav && nav.type === 'back_forward') return;
+  if (l.hash) h.replaceState(null, '', l.pathname + l.search);
+  h.scrollRestoration = 'manual';
+  var own = false, top = function () { if (!own && scrollY) scrollTo({ top: 0, behavior: 'instant' }); };
+  ['touchstart', 'pointerdown', 'wheel', 'keydown'].forEach(function (k) { addEventListener(k, function () { own = true; }, { once: true, passive: true, capture: true }); });
+  addEventListener('DOMContentLoaded', top);
+  addEventListener('load', function () { top(); setTimeout(top, 120); setTimeout(function () { top(); h.scrollRestoration = 'auto'; }, 700); });
+})(history, location);
+</script>
+<title>Alterna Turkish: турецкий по 5-10 минут в день, от A0 до C1</title>
+<meta name="description" content="Турецкий на русском, просто, как конструктор. Семь бесплатных уроков в Стамбуле без карты и регистрации, план от A0 до C1, грамматика, лексика и подготовка к TÖMER.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Alterna Turkish">
+<meta property="og:title" content="Турецкий по 5-10 минут в день: от первого слова в Стамбуле до свободной речи">
+<meta property="og:description" content="Первая неделя бесплатно, без карты и регистрации. Первый урок занимает 5 минут.">
+<meta property="og:image" content="https://stellasdeutsch-dev.github.io/tureckiy-a0-c1/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://stellasdeutsch-dev.github.io/tureckiy-a0-c1/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://stellasdeutsch-dev.github.io/tureckiy-a0-c1/">
+<meta name="theme-color" content="#FAF7F5">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geologica-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function(d){var t;try{t=localStorage.getItem('alterna-theme')}catch(e){}
+d.dataset.theme=t==='dark'?'dark':'light';
+if(matchMedia('(min-width:1000px) and (prefers-reduced-motion:no-preference)').matches)d.classList.add('motion');
+setTimeout(function(){d.classList.remove('motion')},3500)})(document.documentElement);
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" width="0" height="0">
+<symbol id="i-map" viewBox="0 0 256 256"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM96,176a8,8,0,0,0-1.94.24L40,189.75V62.25L95.07,48.48l.93.46Zm120,17.75-55.07,13.77-.93-.46V80a8,8,0,0,0,1.94-.23L216,66.25Z"/></symbol>
+<symbol id="i-grammar" viewBox="0 0 256 256"><path d="M200,156c0,6.5-7.33,12-16,12s-16-5.5-16-12,7.33-12,16-12S200,149.5,200,156ZM232,56V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56ZM143.37,172.88l-44-104a8,8,0,0,0-14.74,0l-44,104a8,8,0,0,0,14.74,6.24L66.84,152h50.32l11.47,27.12a8,8,0,0,0,14.74-6.24ZM216,124c0-15.44-14.36-28-32-28a34.86,34.86,0,0,0-20.78,6.68,8,8,0,0,0,9.56,12.83A18.84,18.84,0,0,1,184,112c8.56,0,15.8,5.36,16,11.76v8A35.24,35.24,0,0,0,184,128c-17.64,0-32,12.56-32,28s14.36,28,32,28a35.13,35.13,0,0,0,16.93-4.26A8,8,0,0,0,216,176ZM73.61,136h36.78L92,92.53Z"/></symbol>
+<symbol id="i-words" viewBox="0 0 256 256"><path d="M232.07,186.76a80,80,0,0,0-62.5-114.17A80,80,0,1,0,23.93,138.76l-7.27,24.71a16,16,0,0,0,19.87,19.87l24.71-7.27a80.39,80.39,0,0,0,25.18,7.35,80,80,0,0,0,108.34,40.65l24.71,7.27a16,16,0,0,0,19.87-19.86Zm-16.25,1.47L224,216l-27.76-8.17a8,8,0,0,0-6,.63,64.05,64.05,0,0,1-85.87-24.88A79.93,79.93,0,0,0,174.7,89.71a64,64,0,0,1,41.75,92.48A8,8,0,0,0,215.82,188.23Z"/></symbol>
+<symbol id="i-books" viewBox="0 0 256 256"><path d="M231.65,194.55,198.46,36.75a16,16,0,0,0-19-12.39L132.65,34.42a16.08,16.08,0,0,0-12.3,19l33.19,157.8A16,16,0,0,0,169.16,224a16.25,16.25,0,0,0,3.38-.36l46.81-10.06A16.09,16.09,0,0,0,231.65,194.55ZM136,50.15c0-.06,0-.09,0-.09l46.8-10,3.33,15.87L139.33,66Zm10,47.38-3.35-15.9,46.82-10.06,3.34,15.9Zm70,100.41-46.8,10-3.33-15.87L212.67,182,216,197.85C216,197.91,216,197.94,216,197.94ZM104,32H56A16,16,0,0,0,40,48V208a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V48A16,16,0,0,0,104,32ZM56,48h48V64H56Zm48,160H56V192h48v16Z"/></symbol>
+<symbol id="i-target" viewBox="0 0 256 256"><path d="M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32L167.6,99.71h0l-37.71,37.71-23.95,23.95a40,40,0,0,0,62-35.67,8,8,0,1,1,16-.9,56,56,0,0,1-95.5,42.79h0a56,56,0,0,1,73.13-84.43L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 256 256"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM169.66,133.66l-48,48a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L116,164.69l42.34-42.35a8,8,0,0,1,11.32,11.32ZM48,80V48H72v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80Z"/></symbol>
+<symbol id="i-flag" viewBox="0 0 256 256"><path d="M227.32,48.75A8,8,0,0,0,218.76,50c-28,24.22-51.72,12.48-79.21-1.13C111.07,34.76,78.78,18.79,42.76,50h0A8,8,0,0,0,40,56V224a8,8,0,0,0,16,0V179.77c26.79-21.16,49.87-9.75,76.45,3.41,16.4,8.11,34.06,16.85,53,16.85,13.93,0,28.54-4.75,43.82-18a8,8,0,0,0,2.76-6V56A8,8,0,0,0,227.32,48.75ZM56,160.44V109.88c16.85-11.28,32.64-11.59,48-7.34v51.74C88.87,150.47,72.87,150.71,56,160.44ZM104,50.87c9.25,2.83,18.61,7.45,28.45,12.32,11.26,5.57,23.11,11.43,35.55,14.56v51.74c15.35,4.25,31.14,3.94,48-7.35v50.11c-16.87,13.32-32.27,13.72-48,8.91V129.49c-21.62-6-42.38-21-64-26.95Z"/></symbol>
+<symbol id="i-medal" viewBox="0 0 256 256"><path d="M232,86.53V56a16,16,0,0,0-16-16H40A16,16,0,0,0,24,56V184a16,16,0,0,0,16,16H160v24A8,8,0,0,0,172,231l24-13.74L220,231A8,8,0,0,0,232,224V161.47a51.88,51.88,0,0,0,0-74.94ZM128,144H72a8,8,0,0,1,0-16h56a8,8,0,0,1,0,16Zm0-32H72a8,8,0,0,1,0-16h56a8,8,0,0,1,0,16Zm88,98.21-16-9.16a8,8,0,0,0-7.94,0l-16,9.16V172a51.88,51.88,0,0,0,40,0ZM196,160a36,36,0,1,1,36-36A36,36,0,0,1,196,160Z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 256 256"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm8,24a64,64,0,1,0,64,64A64.07,64.07,0,0,0,128,64ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol>
+<symbol id="i-moon" viewBox="0 0 256 256"><path d="M235.54,150.21a104.84,104.84,0,0,1-37,52.91A104,104,0,0,1,32,120,103.09,103.09,0,0,1,52.88,57.48a104.84,104.84,0,0,1,52.91-37,8,8,0,0,1,10,10,88.08,88.08,0,0,0,109.8,109.8,8,8,0,0,1,10,10Z"/></symbol>
+<symbol id="i-down" viewBox="0 0 256 256"><path d="M208.49,152.49l-72,72a12,12,0,0,1-17,0l-72-72a12,12,0,0,1,17-17L116,187V40a12,12,0,0,1,24,0V187l51.51-51.52a12,12,0,0,1,17,17Z"/></symbol>
+<symbol id="i-right" viewBox="0 0 256 256"><path d="M184.49,136.49l-80,80a12,12,0,0,1-17-17L159,128,87.51,56.49a12,12,0,1,1,17-17l80,80A12,12,0,0,1,184.49,136.49Z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 256 256"><path d="M228,128a12,12,0,0,1-12,12H140v76a12,12,0,0,1-24,0V140H40a12,12,0,0,1,0-24h76V40a12,12,0,0,1,24,0v76h76A12,12,0,0,1,228,128Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 256 256"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"/></symbol>
+<symbol id="i-tg" viewBox="0 0 256 256"><path d="M228.88,26.19a9,9,0,0,0-9.16-1.57L17.06,103.93a14.22,14.22,0,0,0,2.43,27.21L72,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L165,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L231.77,35A9,9,0,0,0,228.88,26.19ZM175.53,208,92.85,135.5l119-85.29Z"/></symbol>
+<symbol id="i-wa" viewBox="0 0 256 256"><path d="M152.58,145.23l23,11.48A24,24,0,0,1,152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155ZM232,128A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-40,24a8,8,0,0,0-4.42-7.16l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88A40,40,0,0,0,192,152Z"/></symbol>
+<symbol id="i-case" viewBox="0 0 256 256"><path d="M152,112a8,8,0,0,1-8,8H112a8,8,0,0,1,0-16h32A8,8,0,0,1,152,112Zm80-40V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V72A16,16,0,0,1,40,56H80V48a24,24,0,0,1,24-24h48a24,24,0,0,1,24,24v8h40A16,16,0,0,1,232,72ZM96,56h64V48a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8Zm120,57.61V72H40v41.61A184,184,0,0,0,128,136,184,184,0,0,0,216,113.61Z"/></symbol>
+<symbol id="arcs" viewBox="0 0 1440 1000"><g fill="none" stroke="currentColor" stroke-width="74" stroke-linecap="round"><path d="M250 940A620 620 0 0 1 1180 180"/><path d="M430 1010A440 440 0 0 1 1090 360"/><path d="M20 760A860 860 0 0 1 760 -40"/><path d="M1330 330A620 620 0 0 1 1370 900"/><path d="M640 960A270 270 0 0 1 1010 600"/></g></symbol>
+<symbol id="i-talk" viewBox="0 0 256 256"><path d="M160,32.25V223.69a8.29,8.29,0,0,1-3.91,7.18,8,8,0,0,1-9-.56l-65.57-51A4,4,0,0,1,80,176.16V79.84a4,4,0,0,1,1.55-3.15l65.57-51a8,8,0,0,1,10,.16A8.27,8.27,0,0,1,160,32.25ZM60,80H32A16,16,0,0,0,16,96v64a16,16,0,0,0,16,16H60a4,4,0,0,0,4-4V84A4,4,0,0,0,60,80Zm126.77,20.84a8,8,0,0,0-.72,11.3,24,24,0,0,1,0,31.72,8,8,0,1,0,12,10.58,40,40,0,0,0,0-52.88A8,8,0,0,0,186.74,100.84Zm40.89-26.17a8,8,0,1,0-11.92,10.66,64,64,0,0,1,0,85.34,8,8,0,1,0,11.92,10.66,80,80,0,0,0,0-106.66Z"/></symbol>
+<symbol id="i-steth" viewBox="0 0 256 256"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56Zm-64,88H136v16a8,8,0,0,1-16,0V144H104a8,8,0,0,1,0-16h16V112a8,8,0,0,1,16,0v16h16a8,8,0,0,1,0,16Zm8-88H96V48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8Z"/></symbol>
+<symbol id="i-house" viewBox="0 0 256 256"><path d="M240,208H224V136l2.34,2.34A8,8,0,0,0,237.66,127L139.31,28.68a16,16,0,0,0-22.62,0L18.34,127a8,8,0,0,0,11.32,11.31L32,136v72H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16Zm-88,0H104V160a4,4,0,0,1,4-4h40a4,4,0,0,1,4,4Z"/></symbol>
+<symbol id="i-film" viewBox="0 0 256 256"><path d="M216,104H102.09L210,75.51a8,8,0,0,0,5.68-9.84l-8.16-30a15.93,15.93,0,0,0-19.42-11.13L35.81,64.74a15.75,15.75,0,0,0-9.7,7.4,15.51,15.51,0,0,0-1.55,12L32,111.56c0,.14,0,.29,0,.44v88a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V112A8,8,0,0,0,216,104ZM192.16,40l6,22.07L164.57,71,136.44,54.72ZM77.55,70.27l28.12,16.24-59.6,15.73-6-22.08Z"/></symbol>
+<symbol id="i-heart" viewBox="0 0 256 256"><path d="M240,102c0,70-103.79,126.66-108.21,129a8,8,0,0,1-7.58,0C119.79,228.66,16,172,16,102A62.07,62.07,0,0,1,78,40c20.65,0,38.73,8.88,50,23.89C139.27,48.88,157.35,40,178,40A62.07,62.07,0,0,1,240,102Z"/></symbol>
+<symbol id="i-grad" viewBox="0 0 256 256"><path d="M176,207.24a119,119,0,0,0,16-7.73V240a8,8,0,0,1-16,0Zm11.76-88.43-56-29.87a8,8,0,0,0-7.52,14.12L171,128l17-9.06Zm64-29.87-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V130.67L171,128l-43,22.93L43.83,106l0,0L25,96,128,41.07,231,96l-18.78,10-.06,0L188,118.94a8,8,0,0,1,4,6.93v73.64a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12Z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 256 256"><path d="M160,129.89,175.06,160H144.94l6.36-12.7v0ZM224,48V208a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V48A16,16,0,0,1,48,32H208A16,16,0,0,1,224,48ZM207.16,188.42l-40-80a8,8,0,0,0-14.32,0L139.66,134.8a62.31,62.31,0,0,1-23.61-10A79.61,79.61,0,0,0,135.6,80H152a8,8,0,0,0,0-16H112V56a8,8,0,0,0-16,0v8H56a8,8,0,0,0,0,16h63.48a63.73,63.73,0,0,1-15.3,34.05,65.93,65.93,0,0,1-9-13.61,8,8,0,0,0-14.32,7.12,81.75,81.75,0,0,0,11.4,17.15A63.62,63.62,0,0,1,56,136a8,8,0,0,0,0,16,79.56,79.56,0,0,0,48.11-16.13,78.33,78.33,0,0,0,28.18,13.66l-19.45,38.89a8,8,0,0,0,14.32,7.16L136.94,176h46.12l9.78,19.58a8,8,0,1,0,14.32-7.16Z"/></symbol>
+<symbol id="i-cards" viewBox="0 0 256 256"><path d="M200,88V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V88A16,16,0,0,1,40,72H184A16,16,0,0,1,200,88Zm16-48H64a8,8,0,0,0,0,16H216V176a8,8,0,0,0,16,0V56A16,16,0,0,0,216,40Z"/></symbol>
+<symbol id="i-text" viewBox="0 0 256 256"><path d="M200,156c0,6.5-7.33,12-16,12s-16-5.5-16-12,7.33-12,16-12S200,149.5,200,156ZM232,56V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56ZM143.37,172.88l-44-104a8,8,0,0,0-14.74,0l-44,104a8,8,0,0,0,14.74,6.24L66.84,152h50.32l11.47,27.12a8,8,0,0,0,14.74-6.24ZM216,124c0-15.44-14.36-28-32-28a34.86,34.86,0,0,0-20.78,6.68,8,8,0,0,0,9.56,12.83A18.84,18.84,0,0,1,184,112c8.56,0,15.8,5.36,16,11.76v8A35.24,35.24,0,0,0,184,128c-17.64,0-32,12.56-32,28s14.36,28,32,28a35.13,35.13,0,0,0,16.93-4.26A8,8,0,0,0,216,176ZM73.61,136h36.78L92,92.53Z"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 256 256"><path d="M165.78,224H208a16,16,0,0,0,16-16V170.35A8,8,0,0,0,212.94,163a23.37,23.37,0,0,1-8.94,1.77c-13.23,0-24-11.1-24-24.73s10.77-24.73,24-24.73a23.37,23.37,0,0,1,8.94,1.77A8,8,0,0,0,224,109.65V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36,36,0,0,0-72,0,35.36,35.36,0,0,0,.22,4H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36,36,0,0,0,0,72,35.36,35.36,0,0,0,4-.22V208a16,16,0,0,0,16,16h42.22"/></symbol>
+<symbol id="i-ok" viewBox="0 0 256 256"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-play" viewBox="0 0 256 256"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></symbol>
+</svg>
+
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="head" id="top">
+  <div class="head__in">
+    <a class="logo" href="#top"><i aria-hidden="true">A</i><b>ALTERNA</b></a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. Первый экран -->
+<section class="hero" aria-labelledby="h1">
+  <svg class="arcs" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#arcs"/></svg>
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <h1 id="h1">Турецкий по&nbsp;<span class="nb">5-10</span> минут в&nbsp;день: от&nbsp;первого слова в&nbsp;Стамбуле до&nbsp;свободной речи</h1>
+      <script>
+      /* заголовок под источник: ссылка вида ?z=turciya. Список ключей лежит в assets/js/config.js */
+      (function (z) {
+        var t = {
+          rech: 'Понимаешь турецкий, но не можешь сказать ни слова? Начни говорить с первого урока',
+          turciya: 'Живёшь в Турции и всё ещё ходишь к врачу с переводчиком? Решай дела сама',
+          serialy: 'Пойми актёров турецких сериалов без субтитров',
+          a2: 'Застряла на A2? Готовый план выведет тебя на B1 и дальше',
+          nachalo: 'Турецкий проще, чем кажется: читается как пишется, нет рода и артиклей',
+          kazakh: 'Говоришь по-казахски? Турецкий тебе ближе, чем кажется',
+          ekzamen: 'Готовься к TÖMER по плану: формат, образцы заданий, типичные ошибки'
+        }[z];
+        if (t) document.getElementById('h1').textContent = t.replace(/ (в|к|с|и|на|по|не|ни|нет|без) /g, ' $1\u00a0');
+      })(new URLSearchParams(location.search).get('z'));
+      </script>
+      <p class="lead">Объясняю турецкий на русском просто, <b>как конструктор.</b> Уроки из жизни: такси, квартира, врач, работа</p>
+      <div class="cta">
+        <a class="btn btn--glare" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.01/" data-lesson="1"><span>Начать бесплатно</span></a>
+        <a class="more" href="#inside"><svg aria-hidden="true"><use href="#i-down"/></svg><span>Посмотреть, <br>что внутри</span></a>
+      </div>
+      <p class="hint">Первый урок откроется прямо здесь, без карты и регистрации</p>
+      <dl class="stats">
+        <div><dd>5-10</dd><dt>минут в день</dt></div>
+        <div><dd>128</dd><dt>гайдов по грамматике</dt></div>
+        <div><dd>A0-C1</dd><dt>все уровни внутри</dt></div>
+      </dl>
+    </div>
+    <div class="stage">
+      <div class="stage__pad" data-depth="60"><img src="assets/img/ipad-home-1000.webp" srcset="assets/img/ipad-home-560.webp 560w, assets/img/ipad-home-1000.webp 1000w" sizes="(max-width:999px) 62vw, 424px" width="1000" height="1306" alt="Главная страница платформы Alterna A0-A2 на планшете"></div>
+      <div class="stage__phone" data-depth="130"><img src="assets/img/phone-lesson.webp" width="560" height="1149" alt="Первый урок в телефоне: Прибытие, трап и первые восемь слов, 5 минут" fetchpriority="high"></div>
+      <div class="chip chip--a" data-depth="190"><span><b>gel<em>iyor</em>um</b><i>я иду</i></span><span class="chip__r"><b>A1</b><i>слово</i></span><svg aria-hidden="true"><use href="#i-right"/></svg></div>
+      <div class="chip chip--b" data-depth="110"><img src="assets/img/timur-face.webp" width="160" height="160" alt=""><span><b>Объясняет Тимур</b><i>выучил с нуля до C1</i></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Бесплатный PDF -->
+<section class="pdfb" id="pdf" aria-labelledby="h-pdf">
+  <div class="wrap">
+    <div class="pdfb-box">
+      <div class="pdfb-tx">
+        <h2 id="h-pdf">Читаем <span class="pdfb-nb">по-турецки</span> с&nbsp;первого дня</h2>
+        <p>Бесплатный PDF для телефона. Все главные правила чтения на 19 страницах</p>
+        <ul class="pdfb-li"><li>29 букв и звуки ı, ğ, ö, ü, c, ç</li><li>Ударение и слитное чтение</li><li>Тренировка с ответами и скороговорки</li></ul>
+        <div class="pdfb-go"><a class="btn" href="pdf/chitaem-po-turecki.pdf" target="_blank" rel="noopener" data-goal="pdf"><span>Открыть PDF</span></a><a class="pdfb-dl" href="pdf/chitaem-po-turecki.pdf" download data-goal="pdf">Скачать, 2,8 МБ</a></div>
+      </div>
+      <a class="pdfb-fan" href="pdf/chitaem-po-turecki.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-goal="pdf"><img src="pdf/page-2.webp" width="580" height="1255" alt="" loading="lazy" decoding="async"><img src="pdf/page-3.webp" width="580" height="1255" alt="" loading="lazy" decoding="async"><img src="pdf/page-1.webp" width="580" height="1255" alt="" loading="lazy" decoding="async"></a>
+    </div>
+  </div>
+</section>
+<!-- /Бесплатный PDF -->
+
+<!-- 2. Узнаёшь себя -->
+<section class="dark dark--w1 problem" aria-labelledby="h-problem">
+  <span class="ghost" aria-hidden="true">ğ</span>
+  <img class="coin coin--p1" data-speed="-90" data-rot="10" src="assets/img/coin-mis.webp" width="900" height="900" alt="" loading="lazy">
+  <img class="coin coin--p2" data-speed="-190" data-rot="-14" src="assets/img/coin-yor.webp" width="900" height="900" alt="" loading="lazy">
+  <img class="coin coin--far1" data-speed="60" data-rot="0" src="assets/img/coin-blur.webp" width="420" height="420" alt="" loading="lazy">
+  <img class="coin coin--far2" data-speed="110" data-rot="0" src="assets/img/coin-blur.webp" width="420" height="420" alt="" loading="lazy">
+  <div class="wrap problem__grid">
+    <div class="problem__text">
+      <h2 id="h-problem">Узнаёшь себя?</h2>
+      <ul class="dots">
+        <li><b>Учебник понимаешь,</b> а живую речь турков разобрать не можешь</li>
+        <li><b>Слова знаешь,</b> а фраза не собирается, и собеседник уже ушёл</li>
+        <li><b>Живёшь в Турции,</b> а к врачу и в банк идёшь с переводчиком</li>
+        <li><b>Выучила слова,</b> через два дня всё забыла</li>
+        <li><b>Duolingo, YouTube, тетрадка,</b> а прогресса не видно</li>
+        <li><b>Турки слышат акцент</b> и сразу переходят на английский</li>
+      </ul>
+      <p class="problem__y">Хотя бы один пункт про тебя? Ты по адресу</p>
+      <a class="btn" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.01/" data-lesson="1"><span>Начать бесплатно</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Конструктор -->
+<section class="kit" id="kit" aria-labelledby="h-kit">
+  <div class="wrap">
+    <div class="kit__top">
+      <h2 id="h-kit">Турецкое слово собирается как&nbsp;конструктор</h2>
+      <p class="text">Обычно язык учат по кусочкам, и в речь они не складываются. В турецком есть корень, а к нему по порядку крепятся детали. <b>Нажимай на жетоны</b></p>
+    </div>
+    <div class="kit__box" data-step="4">
+      <ol class="kit__row">
+        <li><button type="button" aria-pressed="true"><img src="assets/img/coin-gel.webp" width="560" height="560" alt="gel" loading="lazy"><span>корень</span></button></li>
+        <li><button type="button" aria-pressed="true"><img src="assets/img/coin-me.webp" width="560" height="560" alt="me" loading="lazy"><span>отрицание</span></button></li>
+        <li><button type="button" aria-pressed="true"><img src="assets/img/coin-yeceg.webp" width="560" height="560" alt="yeceğ" loading="lazy"><span>будущее</span></button></li>
+        <li><button type="button" aria-pressed="true"><img src="assets/img/coin-im.webp" width="560" height="560" alt="im" loading="lazy"><span>я</span></button></li>
+      </ol>
+      <div class="kit__out" aria-live="polite">
+        <p class="kit__w" lang="tr">gelmeyeceğ<b>im</b></p>
+        <p class="kit__ru">я не приду</p>
+        <p class="kit__n">Деталь im говорит "я". Звук k по пути смягчился в ğ</p>
+      </div>
+    </div>
+    <ul class="kit__f">
+      <li class="rise"><svg aria-hidden="true"><use href="#i-text"/></svg><b>Читается так, как пишется</b><span>Выучила алфавит и уже читаешь вывески</span></li>
+      <li class="rise"><svg aria-hidden="true"><use href="#i-ok"/></svg><b>Нет рода и артиклей</b><span>Запоминать род каждого слова не придётся</span></li>
+      <li class="rise"><svg aria-hidden="true"><use href="#i-leaf"/></svg><b>Почти без исключений</b><span>Правило, которое сработало сегодня, сработает и завтра</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4. Что внутри -->
+<section class="inside" id="inside" aria-labelledby="h-inside">
+  <svg class="arcs" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#arcs"/></svg>
+  <div class="inside__pin">
+    <div class="wrap inside__grid">
+      <div class="inside__left">
+        <h2 id="h-inside">Весь турецкий в&nbsp;одном месте</h2>
+        <div class="tabs" role="tablist" aria-label="Что внутри платформы">
+          <span class="tabs__bg" aria-hidden="true"></span>
+          <button role="tab" aria-selected="true" aria-controls="feat" id="t0"><i><svg aria-hidden="true"><use href="#i-map"/></svg></i>План</button><button role="tab" aria-selected="false" aria-controls="feat" id="t1" tabindex="-1"><i><svg aria-hidden="true"><use href="#i-grammar"/></svg></i>Грамматика</button><button role="tab" aria-selected="false" aria-controls="feat" id="t2" tabindex="-1"><i><svg aria-hidden="true"><use href="#i-words"/></svg></i>Лексика</button><button role="tab" aria-selected="false" aria-controls="feat" id="t3" tabindex="-1"><i><svg aria-hidden="true"><use href="#i-steth"/></svg></i>Ситуации</button><button role="tab" aria-selected="false" aria-controls="feat" id="t4" tabindex="-1"><i><svg aria-hidden="true"><use href="#i-talk"/></svg></i>Разговор</button><button role="tab" aria-selected="false" aria-controls="feat" id="t5" tabindex="-1"><i><svg aria-hidden="true"><use href="#i-books"/></svg></i>Библиотека</button>
+        </div>
+      </div>
+      <div class="panel" id="feat" role="tabpanel" aria-labelledby="t0">
+        <svg class="arcs arcs--acc" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#arcs"/></svg>
+        <div class="phone">
+          <div class="phone__screen">
+            <img class="is-on" data-i="0" src="assets/img/screen-map.webp" width="640" height="1385" alt="Экран: дорожная карта с уровнями и сроками" loading="lazy"><img data-i="1" src="assets/img/screen-grammar.webp" width="640" height="1385" alt="Экран: темы раздела &quot;Падежи&quot;" loading="lazy"><img data-i="2" src="assets/img/screen-words.webp" width="640" height="1385" alt="Экран: темы лексики: еда, ресторан, семья" loading="lazy"><img data-i="3" src="assets/img/screen-talk.webp" width="640" height="1385" alt="Экран: ситуации: у терапевта, в больнице, в аптеке" loading="lazy"><img data-i="4" src="assets/img/screen-speech.webp" width="640" height="1385" alt="Экран: гайд по разговору со словами yani, şey, aslında" loading="lazy">
+          </div>
+          <img class="phone__frame" src="assets/img/phone-frame.webp" width="640" height="1312" alt="" loading="lazy">
+        </div>
+        <img class="lap" data-i="5" src="assets/img/mac-library-800.webp" srcset="assets/img/mac-library-800.webp 800w, assets/img/mac-library-1512.webp 1512w" sizes="700px" width="1512" height="872" alt="Библиотека Alterna на ноутбуке: ютуб, мультфильмы, подкасты, приложения" loading="lazy">
+        <img class="pop pop--1" src="assets/img/coin-yani.webp" width="420" height="420" alt="" loading="lazy">
+        <img class="pop pop--2" src="assets/img/coin-sey.webp" width="420" height="420" alt="" loading="lazy">
+        <img class="pop pop--3" src="assets/img/coin-bence.webp" width="420" height="420" alt="" loading="lazy">
+        <div class="notes">
+          <div class="note is-on"><h3>План по неделям</h3><p>Открываешь модуль и видишь темы, слова и задание. Думать, что учить дальше, больше не нужно.</p></div><div class="note"><h3>128 гайдов на русском</h3><p>От алфавита и звуков до причастий. Каждая тема простыми словами и с примерами.</p></div><div class="note"><h3>131 блок слов и фраз</h3><p>Рядом с фразой стоит перевод и чтение кириллицей. Можно сразу сказать вслух.</p></div><div class="note"><h3>Врач, аптека, касса</h3><p>Открываешь нужную тему перед выходом из дома и идёшь уже с готовыми фразами.</p></div><div class="note"><h3>Слова живой речи</h3><p>Yani, şey, bence. Плюс роли для разговора с Gemini и ChatGPT, когда говорить не с кем.</p></div><div class="note"><h3>1716 фильмов, книг и подкастов</h3><p>Всё разложено по уровням. Берёшь то, что уже понятно.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4b. Две части -->
+<section class="levels" aria-label="Две части платформы">
+  <div class="wrap levels__grid">
+    <article class="lv lv--dark rise">
+      <h3>Часть <span class="nb">A0-A2</span>: от&nbsp;алфавита до&nbsp;врача, банка и&nbsp;рынка</h3>
+      <p>27 недель по плану, 58 гайдов по грамматике</p>
+      <div class="lv__img" data-depth="36"><img src="assets/img/tab-a0.webp" width="900" height="690" alt="Темы лексики Alterna A0-A2 на планшете" loading="lazy"></div>
+      <a class="btn" href="#price" data-goal="price"><span>Начать с нуля</span></a>
+    </article>
+    <article class="lv lv--acc rise">
+      <svg class="arcs arcs--acc" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#arcs"/></svg>
+      <h3>Часть <span class="nb">B1-C1</span>: до&nbsp;споров, сериалов и&nbsp;экзамена</h3>
+      <p>70 гайдов по грамматике и подготовка к TÖMER</p>
+      <div class="lv__img" data-depth="36"><img src="assets/img/tab-b1.webp" width="900" height="717" alt="Главная страница Alterna B1-C1 на планшете" loading="lazy"></div>
+      <a class="btn btn--dark" href="#price" data-goal="price"><span>Продолжить с B1</span></a>
+    </article>
+  </div>
+</section>
+
+<!-- 5. Путь -->
+<section class="path" id="path" aria-labelledby="h-path">
+  <svg class="arcs" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#arcs"/></svg>
+  <div class="wrap path__grid">
+    <div class="path__left">
+      <h2 id="h-path">Как проходит обучение</h2>
+      <p class="text">Сначала тест, в конце экзамен. Между ними <b>понятный шаг на каждый день:</b> открываешь модуль, проходишь тему, ставишь галочку. Выпала неделя? Ничего не сгорает.</p>
+      <div class="cta">
+        <a class="btn" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.01/" data-lesson="1"><span>Начать бесплатно</span></a>
+      </div>
+      <div class="day rise">
+        <h3>Неделя по плану <span class="nb">A0-A2</span></h3>
+        <ul>
+          <li style="--h:1;--c:1"><b>3</b><span>дня</span><i>грамматика</i></li>
+          <li style="--h:.68;--c:0"><b>2</b><span>дня</span><i>новые слова</i></li>
+          <li style="--h:.68;--c:0"><b>2</b><span>дня</span><i>практика</i></li>
+        </ul>
+      </div>
+    </div>
+    <ol class="steps">
+      <li class="card card--w rise"><i class="tile"><svg aria-hidden="true"><use href="#i-target"/></svg></i><h3>Тест уровня</h3><p>Показывает точку старта от A0 до C1. Начинаешь с нуля? Пропускай его и открывай алфавит.</p></li>
+      <li class="card rise"><i class="tile"><svg aria-hidden="true"><use href="#i-calendar"/></svg></i><h3>План</h3><p>Темы, слова и задания стоят по порядку</p></li>
+      <li class="card rise"><i class="tile"><svg aria-hidden="true"><use href="#i-cards"/></svg></i><h3>Карточки</h3><p>Возвращают слово, пока оно не запомнится</p></li>
+      <li class="card card--w rise"><i class="tile"><svg aria-hidden="true"><use href="#i-flag"/></svg></i><h3>Контрольная точка</h3><p>В конце уровня тесты и задание вслух. Получилось? Идёшь дальше.</p></li>
+      <li class="card card--w card--acc rise"><i class="tile"><svg aria-hidden="true"><use href="#i-medal"/></svg></i><h3>Экзамен</h3><p>TÖMER и TYS: формат, образцы заданий и типичные ошибки</p></li>
+    </ol>
+  </div>
+  <div class="wrap when" id="when">
+    <h3>Что получится на каждом уровне</h3>
+    <ol>
+      <li class="rise"><b>A0</b><i>4 недели</i><p>Читаешь по-турецки и рассказываешь о себе</p></li>
+      <li class="rise"><b>A1</b><i>11 недель</i><p>Справляешься в магазине и кафе, говоришь о своём дне</p></li>
+      <li class="rise"><b>A2</b><i>12 недель</i><p>Говоришь о прошлом и планах, понимаешь объявления</p></li>
+      <li class="rise"><b>B1</b><i>3-4 месяца</i><p>Говоришь на бытовые и рабочие темы</p></li>
+      <li class="rise"><b>B2</b><i>4-5 месяцев</i><p>Споришь, смотришь сериалы, читаешь прессу</p></li>
+      <li class="rise"><b>C1</b><i>5-6 месяцев</i><p>Учишься и работаешь на турецком</p></li>
+    </ol>
+    <p class="hint">Сроки ориентировочные, при 5 занятиях в неделю по 45-60 минут. Занимаешься по 5-10 минут в день? Выйдет дольше, порядок останется</p>
+  </div>
+</section>
+
+<!-- 6. Цель -->
+<section class="dark dark--w2 talk goal" id="goal" aria-labelledby="h-goal">
+  <span class="ghost ghost--l" aria-hidden="true">ş</span>
+  <div class="wrap">
+    <div class="goal__grid">
+      <h2 id="h-goal">Зачем тебе <br>турецкий?</h2>
+      <div class="goal__tx" aria-live="polite">
+        <p class="text is-on">Врач, аренда, банк, документы, школа ребёнка. <b>Решаешь дела сама,</b> без переводчика.</p><p class="text">Живые фразы и сокращения, фильмы и мультфильмы по уровням. <b>Субтитры нужны всё реже.</b></p><p class="text">Дом, чувства, отношения, гости. <b>За общим столом ты своя</b> и участвуешь в разговоре.</p><p class="text">Поиск работы, собеседование, общение с коллегами и клиентами. <b>36 гайдов</b> только о работе.</p><p class="text">Формат, образцы заданий и типичные ошибки. <b>32 блока</b> к экзаменам от A1 до C1.</p><p class="text">Общие слова и похожая грамматика. <b>Тимур сам казах</b> и показывает, где языки совпадают и где обманывают.</p>
+      </div>
+      <div class="talk__stage">
+        <img class="coin coin--s1" data-speed="-120" data-rot="16" src="assets/img/coin-lar.webp" width="760" height="760" alt="" loading="lazy">
+        <img class="coin coin--s2" data-speed="-60" data-rot="-12" src="assets/img/coin-ler.webp" width="760" height="760" alt="" loading="lazy">
+        <div class="talk__mac">
+          <div class="talk__scr"><img class="is-on" src="assets/img/mac-live.webp" width="1160" height="725" alt="Экран Alterna: ситуации: больница, покупки и сервис" loading="lazy"><img src="assets/img/mac-films.webp" width="1160" height="725" alt="Экран Alterna: главная страница с подборкой ресурсов" loading="lazy"><img src="assets/img/mac-family.webp" width="1160" height="725" alt="Экран Alterna: темы лексики: семья, еда, дом" loading="lazy"><img src="assets/img/mac-work.webp" width="1160" height="725" alt="Экран Alterna: ситуации: услуги, поиск работы, собеседование" loading="lazy"><img src="assets/img/mac-exam.webp" width="1160" height="725" alt="Экран Alterna: разделы работы и экзаменов, трекер привычек" loading="lazy"><img src="assets/img/mac-kazakh.webp" width="1160" height="725" alt="Экран Alterna: раздел падежей в грамматике" loading="lazy"></div>
+          <img class="talk__fr" src="assets/img/mac-frame.webp" width="1512" height="872" alt="" loading="lazy">
+        </div>
+        <ul class="glass">
+          <li data-depth="18"><button type="button" aria-pressed="true"><svg aria-hidden="true"><use href="#i-house"/></svg><b>Живу в Турции</b><span>врач, банк, аренда</span></button></li><li data-depth="30"><button type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-film"/></svg><b>Смотрю сериалы</b><span>живая речь</span></button></li><li data-depth="14"><button type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-heart"/></svg><b>Семья и партнёр</b><span>разговор за столом</span></button></li><li data-depth="26"><button type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-case"/></svg><b>Работа</b><span>36 гайдов</span></button></li><li data-depth="16"><button type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-grad"/></svg><b>Экзамен TÖMER</b><span>32 блока, A1-C1</span></button></li><li data-depth="34"><button type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-globe"/></svg><b>Знаю казахский</b><span>узбекский, кыргызский</span></button></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Цифры -->
+<section class="nums" aria-labelledby="h-nums">
+  <div class="nums__box">
+    <svg class="arcs arcs--acc" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#arcs"/></svg>
+    <h2 id="h-nums">Сколько материала внутри</h2>
+    <dl>
+      <div><dd><span data-count="131">131</span></dd><dt>блок лексики с чтением кириллицей</dt></div>
+      <div><dd><span data-count="109">109</span></dd><dt>интерактивных тренажёров</dt></div>
+      <div><dd><span data-count="1716">1716</span></dd><dt>фильмов, книг и подкастов по уровням</dt></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 8. Бесплатная неделя -->
+<section class="week" id="week" aria-labelledby="h-week">
+  <div class="wrap">
+    <div class="week__top"><h2 id="h-week">Первая неделя в&nbsp;Стамбуле бесплатно</h2>
+      <p class="text">Семь уроков по 5-6 минут с озвучкой и упражнениями. <b>Каждый открывается прямо здесь,</b> без карты и регистрации</p></div>
+    <div class="week__grid">
+      <a class="wk wk--big" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.01/" data-lesson="1">
+        <span class="wk__p"><img src="assets/img/screen-lesson.webp" width="640" height="1385" alt="" loading="lazy"></span>
+        <span class="wk__t"><b>День 1</b><i>Прибытие: трап и первые восемь слов</i><em>5 минут</em></span>
+        <span class="btn btn--glare"><span>Открыть урок</span></span>
+      </a>
+      <ul class="wk__l">
+        <li><a class="wk" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.02/" data-lesson="2"><span class="wk__p"><img src="assets/img/day-2.webp" width="560" height="448" alt="" loading="lazy"></span><span class="wk__t"><b>День 2</b><i>Первая ночь в Кадыкёе</i><em>5 минут</em></span></a></li><li><a class="wk" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.03/" data-lesson="3"><span class="wk__p"><img src="assets/img/day-3.webp" width="560" height="448" alt="" loading="lazy"></span><span class="wk__t"><b>День 3</b><i>Паспортный контроль</i><em>6 минут</em></span></a></li><li><a class="wk" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.04/" data-lesson="4"><span class="wk__p"><img src="assets/img/day-4.webp" width="560" height="448" alt="" loading="lazy"></span><span class="wk__t"><b>День 4</b><i>Такси или метро?</i><em>6 минут</em></span></a></li><li><a class="wk" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.05/" data-lesson="5"><span class="wk__p"><img src="assets/img/day-5.webp" width="560" height="448" alt="" loading="lazy"></span><span class="wk__t"><b>День 5</b><i>Ключи от квартиры в Кадыкёе</i><em>6 минут</em></span></a></li><li><a class="wk" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.06/" data-lesson="6"><span class="wk__p"><img src="assets/img/day-6.webp" width="560" height="448" alt="" loading="lazy"></span><span class="wk__t"><b>День 6</b><i>Первое утро: завтрак у моря</i><em>6 минут</em></span></a></li><li><a class="wk" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.07/" data-lesson="7"><span class="wk__p"><img src="assets/img/day-7.webp" width="560" height="448" alt="" loading="lazy"></span><span class="wk__t"><b>День 7</b><i>А где здесь аптека и метро?</i><em>6 минут</em></span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Записи гайдов -->
+<section class="gv" id="guides" aria-labelledby="h-guides">
+  <div class="wrap">
+    <div class="gv-top"><h2 id="h-guides">Как выглядят гайды внутри платформы</h2>
+      <p class="text">Записи с экрана телефона. <b>История из жизни, правило, примеры с озвучкой</b> и проверка в конце</p></div>
+    <ul class="gv-row">
+      <li class="gv-i"><button type="button" class="gv-p" data-name="Широкое время" aria-label="Запись гайда: Широкое время"><video muted loop playsinline preload="none" width="540" height="1168" poster="assets/video/genis.webp" src="assets/video/genis.mp4"></video><span class="gv-s" aria-hidden="true"><svg class="gv-a" viewBox="0 0 24 24"><path d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/></svg><svg class="gv-b" viewBox="0 0 24 24"><path d="M8 5.200v13.600a.6.6 0 0 0 .9.500l10.800-6.800a.6.6 0 0 0 0-1L8.900 4.700a.6.6 0 0 0-.9.500z"/></svg></span></button><span class="gv-t">Широкое время</span><span class="gv-g">Время</span></li><li class="gv-i"><button type="button" class="gv-p" data-name="Два прошедших времени" aria-label="Запись гайда: Два прошедших времени"><video muted loop playsinline preload="none" width="540" height="1168" poster="assets/video/gecmis.webp" src="assets/video/gecmis.mp4"></video><span class="gv-s" aria-hidden="true"><svg class="gv-a" viewBox="0 0 24 24"><path d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/></svg><svg class="gv-b" viewBox="0 0 24 24"><path d="M8 5.200v13.600a.6.6 0 0 0 .9.500l10.800-6.800a.6.6 0 0 0 0-1L8.900 4.700a.6.6 0 0 0-.9.500z"/></svg></span></button><span class="gv-t">Два прошедших времени</span><span class="gv-g">Время</span></li><li class="gv-i"><button type="button" class="gv-p" data-name="У врача" aria-label="Запись гайда: У врача"><video muted loop playsinline preload="none" width="540" height="1168" poster="assets/video/doktor.webp" src="assets/video/doktor.mp4"></video><span class="gv-s" aria-hidden="true"><svg class="gv-a" viewBox="0 0 24 24"><path d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/></svg><svg class="gv-b" viewBox="0 0 24 24"><path d="M8 5.200v13.600a.6.6 0 0 0 .9.500l10.800-6.800a.6.6 0 0 0 0-1L8.900 4.700a.6.6 0 0 0-.9.500z"/></svg></span></button><span class="gv-t">У врача</span><span class="gv-g">Ситуация</span></li><li class="gv-i"><button type="button" class="gv-p" data-name="Ложные друзья" aria-label="Запись гайда: Ложные друзья"><video muted loop playsinline preload="none" width="540" height="1168" poster="assets/video/dostlar.webp" src="assets/video/dostlar.mp4"></video><span class="gv-s" aria-hidden="true"><svg class="gv-a" viewBox="0 0 24 24"><path d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/></svg><svg class="gv-b" viewBox="0 0 24 24"><path d="M8 5.200v13.600a.6.6 0 0 0 .9.500l10.800-6.800a.6.6 0 0 0 0-1L8.900 4.700a.6.6 0 0 0-.9.500z"/></svg></span></button><span class="gv-t">Ложные друзья</span><span class="gv-g">Лексика</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 10. Автор -->
+<section class="who" id="timur" aria-labelledby="h-who">
+  <div class="wrap who__grid">
+    <div class="who__ph rise"><img src="assets/img/timur-antalya.webp" width="720" height="960" alt="Тимур на набережной Антальи" loading="lazy"></div>
+    <div class="who__tx">
+      <h2 id="h-who">Привет, я Тимур</h2>
+      <p class="text">Я из Казахстана, живу и учусь в Анталье. Турецкий выучил сам, <b>с нуля до C1.</b></p>
+      <p class="text">Прошёл всё, через что проходишь ты: забывал слова, путался в суффиксах, молчал, когда турки говорили быстро. <b>Всё, что мне помогло,</b> я собрал в Alterna.</p>
+      <ul class="who__f">
+        <li><b>4 млн</b><span>просмотров набрали мои аккаунты про турецкий в Threads</span></li>
+        <li><b>2,5 тыс.</b><span>человек читают мои разборы в Telegram</span></li>
+        <li><b>4 языка</b><span>казахский, русский, турецкий, английский</span></li>
+      </ul>
+      <a class="link" href="https://t.me/timur_turkish" rel="noopener" data-goal="telegram"><svg aria-hidden="true"><use href="#i-tg"/></svg><span>Разборы турецкого в Telegram</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Отзывы -->
+<section class="reviews" id="reviews" aria-labelledby="h-reviews">
+  <div class="wrap">
+    <div class="reviews__top">
+      <h2 id="h-reviews">Что пишут ученики</h2>
+      <p class="text">Это настоящие сообщения Тимуру. <b>Имена и фото скрыты.</b></p>
+    </div>
+    <div class="stack">
+      <article class="rv" style="--i:0">
+        <div class="rv__l">
+          <p class="rv__who"><i aria-hidden="true"><svg aria-hidden="true"><use href="#i-words"/></svg></i><span><b>Понимала на слух, но молчала</b>Сообщение Тимуру</span></p>
+          <blockquote>Сейчас разбираю грамматику и уже понимаю почему я отвечаю именно так. Сразу появилась уверенность и вести диалоги стало легче.</blockquote>
+          <p class="rv__s">Сообщение целиком справа</p>
+          <svg class="q" aria-hidden="true" viewBox="0 0 84 60"><use href="#q"/></svg>
+        </div>
+        <div class="rv__r rv__r--n" tabindex="0" role="region" aria-label="Скриншот сообщения 1"><img src="assets/reviews/review-01.webp" width="520" height="460" loading="lazy" alt="Скриншот сообщения 1"></div>
+      </article><article class="rv" style="--i:1">
+        <div class="rv__l">
+          <p class="rv__who"><i aria-hidden="true"><svg aria-hidden="true"><use href="#i-words"/></svg></i><span><b>Быстро забывает слова</b>Сообщение Тимуру</span></p>
+          <blockquote>Но здесь я вижу и скорость, и результат, и удовольствие от процесса! Увлечённость и энтузиазм автора очень затягивают.</blockquote>
+          <p class="rv__s">Сообщение целиком справа</p>
+          <svg class="q" aria-hidden="true" viewBox="0 0 84 60"><use href="#q"/></svg>
+        </div>
+        <div class="rv__r rv__r--g" tabindex="0" role="region" aria-label="Скриншот сообщения 2"><img src="assets/reviews/review-08.webp" width="615" height="452" loading="lazy" alt="Скриншот сообщения 2"></div>
+      </article><article class="rv" style="--i:2">
+        <div class="rv__l">
+          <p class="rv__who"><i aria-hidden="true"><svg aria-hidden="true"><use href="#i-words"/></svg></i><span><b>Купила доступ к Alterna</b>Сообщение Тимуру</span></p>
+          <blockquote>Создать площадку с уровня А0 до уровня С1 с такой огромнейшей базой для облегчения процесса изучения турецкого языка- это что-то!!!</blockquote>
+          <p class="rv__s">Сообщение целиком справа</p>
+          <svg class="q" aria-hidden="true" viewBox="0 0 84 60"><use href="#q"/></svg>
+        </div>
+        <div class="rv__r rv__r--n" tabindex="0" role="region" aria-label="Скриншот сообщения 3"><img src="assets/reviews/review-03.webp" width="520" height="652" loading="lazy" alt="Скриншот сообщения 3"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 12. Тариф -->
+<section class="price" id="price" aria-labelledby="h-price">
+  <div class="price__box">
+    <div class="price__l">
+      <h2 id="h-price">Доступ <br>к платформе Alterna</h2>
+      <p class="price__v is-set">30 €</p>
+      <p class="price__t">Один платёж, доступ навсегда, обновления бесплатно</p>
+      <a class="btn btn--wide" data-buy href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" data-goal="buy"><span>Получить доступ</span></a>
+      <p class="hint">Кнопка откроет оплату на lava.top. Подходят карты России и СБП, Kaspi, Halyk, Freedom и карты других стран. Есть вопрос? <a href="https://wa.me/message/RCHLEOGGLZ5OC1" data-ask rel="noopener">Напиши Тимуру</a></p>
+    </div>
+    <div class="price__r">
+      <h3>Что входит</h3>
+      <ul class="ticks">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Дорожные карты A0-A2 и B1-C1</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>128 гайдов по грамматике</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>131 блок лексики с чтением кириллицей</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>109 интерактивных тренажёров</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>32 блока к экзаменам и 36 гайдов о работе</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>1716 фильмов, книг и подкастов</li>
+      </ul>
+      <p class="price__p">Обе части вместе: <span class="nb">A0-A2</span> и <span class="nb">B1-C1</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 13. Вопросы -->
+<section class="faq" id="faq" aria-labelledby="h-faq">
+  <svg class="arcs" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#arcs"/></svg>
+  <div class="wrap faq__grid">
+    <div class="faq__l">
+      <h2 id="h-faq">Частые вопросы</h2>
+      <p class="text">Нет ответа? <b><a href="https://wa.me/message/RCHLEOGGLZ5OC1" data-ask rel="noopener">Напиши Тимуру в WhatsApp</a></b></p>
+    </div>
+    <div class="faq__r">
+      <details open><summary>Я совсем не знаю турецкий. Мне подойдёт?<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>Да. Начинаешь с алфавита и звуков, за первые недели учишься читать и рассказывать о себе. Тест уровня в этом случае не нужен.</p></details><details><summary>Мне за 40, память уже не та<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>Карточки сами возвращают слово, пока оно не запомнится. Учить по 5-10 минут каждый день легче, чем час раз в неделю.</p></details><details><summary>У меня нет времени<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>Урок бесплатной недели занимает 5-6 минут: его можно пройти в транспорте или пока греется чайник. На платформе в 10 минут помещаются карточки и одна небольшая тема. План рассчитан на 5 занятий в неделю по 45-60 минут. Занимаешься меньше? Срок растянется, порядок останется.</p></details><details><summary>Я уже бросала турецкий<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>Перерыв ничего не обнуляет, доступ не сгорает. Повторяешь слова на карточках и возвращаешься к последнему модулю.</p></details><details><summary>Зачем платить, если всё есть на YouTube?<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>На YouTube есть кусочки. Здесь порядок: что учить сегодня и что завтра, плюс повторение и тесты в конце уровня.</p></details><details><summary>Чем бесплатная неделя отличается от платформы?<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>Бесплатная неделя: семь коротких уроков в Стамбуле, они открываются прямо на этой странице. Платформа: план от A0 до C1, грамматика, лексика, ситуации, экзамены и библиотека. Она живёт в Notion.</p></details><details><summary>Можно с телефона?<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>Да. Платформа открывается в Notion на телефоне, планшете и ноутбуке. Исключение одно: раздел "Новая лексика" пока работает с компьютера и просит войти через аккаунт Google.</p></details><details><summary>Есть ли живое общение?<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>Живых занятий сейчас нет. Для практики внутри есть раздел "Разговор": готовые фразы и роли для разговора с Gemini и ChatGPT.</p></details><details><summary>Это подписка?<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>Нет. Платишь один раз, доступ ко всем уровням остаётся навсегда. Обновления бесплатно.</p></details><details><summary>Как оплатить из моей страны?<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>Россия: выбери на lava.top оплату в рублях, подойдёт карта российского банка или СБП. Казахстан: карты Kaspi, Halyk, Freedom или Apple Pay. Другие страны: карта, Apple Pay или PayPal. Не проходит? Напиши в <a href="https://wa.me/message/RCHLEOGGLZ5OC1" data-ask rel="noopener">WhatsApp</a>, поможем.</p></details><details><summary>Как я получу доступ?<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>После оплаты на lava.top доступ приходит на почту. Письма нет? Проверь папку "Спам" и напиши в <a href="https://wa.me/message/RCHLEOGGLZ5OC1" data-ask rel="noopener">WhatsApp</a>.</p></details><details><summary>Можно ли вернуть деньги?<i aria-hidden="true"><svg><use href="#i-plus"/></svg></i></summary><p>По <a href="https://docs.google.com/document/d/1Cqd_cRXItySNCJ6avrhWWzH2eskAl4A3aVYJxl9Hz5k/edit?usp=sharing" rel="noopener">договору оферты</a> услуга считается оказанной, когда доступ открыт. Поэтому сначала пройди бесплатную неделю и посмотри экраны на этой странице.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 14. Финал -->
+<section class="dark dark--w3 final" aria-labelledby="h-final">
+  <span class="ghost ghost--r" aria-hidden="true">ç</span>
+  <div class="wrap final__grid">
+    <div class="final__coins">
+      <img class="coin coin--f1" data-speed="-70" data-rot="12" src="assets/img/coin-hos.webp" width="760" height="760" alt="" loading="lazy">
+      <img class="coin coin--f2" data-speed="-130" data-rot="-16" src="assets/img/coin-gel2.webp" width="700" height="700" alt="" loading="lazy">
+      <img class="coin coin--f3" data-speed="-30" data-rot="8" src="assets/img/coin-din.webp" width="700" height="700" alt="" loading="lazy">
+    </div>
+    <div>
+      <h2 id="h-final">Первый урок занимает 5&nbsp;минут. Начни сегодня в&nbsp;Стамбуле</h2>
+      <ul class="dots"><li><b lang="tr">Hoş geldin!</b> Самолёт сел, впереди первые восемь слов</li></ul>
+      <a class="btn" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.01/" data-lesson="1"><span>Начать бесплатно</span></a>
+    </div>
+  </div>
+  <footer class="foot">
+    <a class="logo" href="#top"><i aria-hidden="true">A</i><b>ALTERNA</b></a>
+    <nav aria-label="Нижнее меню">
+      <a href="#inside">Программа</a><a href="#week">Бесплатная неделя</a><a href="#reviews">Отзывы</a><a href="#faq">Вопросы</a>
+      <a href="https://docs.google.com/document/d/1Cqd_cRXItySNCJ6avrhWWzH2eskAl4A3aVYJxl9Hz5k/edit?usp=sharing" rel="noopener">Договор оферты</a>
+    </nav>
+    <div class="foot__s">
+      <button class="theme" type="button" aria-label="Тёмная тема" aria-pressed="false">
+        <span class="theme__dot"></span>
+        <svg><use href="#i-moon"/></svg><svg><use href="#i-sun"/></svg>
+      </button>
+      <a href="https://t.me/timur_turkish" rel="noopener" aria-label="Telegram-канал Тимура" data-goal="telegram"><svg><use href="#i-tg"/></svg></a>
+      <a href="https://wa.me/message/RCHLEOGGLZ5OC1" data-ask rel="noopener" aria-label="Написать в WhatsApp"><svg><use href="#i-wa"/></svg></a>
+    </div>
+    <a class="btn btn--black btn--sm" href="#price" data-goal="price">Получить доступ</a>
+  </footer>
+</section>
+</main>
+
+<!-- Окно урока -->
+<dialog class="ls" aria-labelledby="ls-t" data-lenis-prevent>
+  <div class="ls__h"><p><b id="ls-t">День 1 из 7</b><span></span></p><button type="button" data-x>Закрыть<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+  <div class="ls__f"></div>
+  <div class="ls__b"><button type="button" class="ls__p" data-prev>Назад</button><button type="button" class="btn btn--sm" data-next><span>Следующий урок</span></button></div>
+</dialog>
+
+<svg class="sprite" aria-hidden="true" width="0" height="0"><defs><linearGradient id="qg" x1="0" y1="0" x2="1" y2="1"><stop offset=".15" stop-color="#EF4146"/><stop offset=".85" stop-color="#1F8A8A"/></linearGradient></defs><symbol id="q" viewBox="0 0 84 60"><path fill="url(#qg)" d="M1 10 13 2 32.5 32A17.5 17.5 0 1 1 11.5 25.5ZM45 10 57 2 76.5 32A17.5 17.5 0 1 1 55.500 25.500Z"/></symbol></svg>
+
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/vendor/gsap.min.js" defer></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/vendor/SplitText.min.js" defer></script>
+<script src="assets/js/vendor/lenis.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/extra.js" defer></script>
+</body>
+</html>
