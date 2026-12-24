@@ -4,7 +4,7 @@ window.ALTERNA = {
   ask: 'https://wa.me/message/RCHLEOGGLZ5OC1',                               // вопросы Тимуру
   tg: 'https://t.me/timur_turkish',                                          // канал
   free: 'https://stellasdeutsch-dev.github.io/turkce-sayilar/',              // бесплатный урок
-  price: '$29.90',
+  price: '30 €',
 
   /* Когда откроется бесплатная неделя, впиши сюда ссылку на неё.
      Главные кнопки сами станут "Начать бесплатно" и поведут туда. */
