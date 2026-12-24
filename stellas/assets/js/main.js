@@ -53,16 +53,13 @@
   });
   dlg.addEventListener('click', function (e) { if (e.target !== pic) dlg.close(); });
 
-  /* нижняя кнопка на телефоне */
-  var bar = $('.bar'), st = { hero: true, price: false, fin: false, foot: false };
-  if ('IntersectionObserver' in window) {
-    [['hero', '.hero__cta'], ['price', '.price .btn'], ['fin', '.final .btn'], ['foot', '.foot']].forEach(function (p) {
-      new IntersectionObserver(function (es) {
-        var e = es[0]; st[p[0]] = e.isIntersecting || (p[0] === 'hero' && e.boundingClientRect.top > 0);
-        var show = !st.hero && !st.price && !st.fin && !st.foot; bar.classList.toggle('is-on', show); bar.setAttribute('aria-hidden', !show); $('a', bar).tabIndex = show ? 0 : -1;
-      }).observe($(p[1]));
-    });
-  }
+  /* кнопки покупки ведут к тарифу; на компьютере плавный скролл делает Lenis */
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href="#price"]');
+    if (!a || root.classList.contains('lenis')) return;
+    e.preventDefault();
+    $('#price').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
 
   /* ---------- движение ---------- */
   var g = window.gsap, motion = root.classList.contains('motion') && g && window.ScrollTrigger;

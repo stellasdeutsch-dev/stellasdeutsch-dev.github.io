@@ -32,18 +32,12 @@
     go(a.getAttribute('href'));
   });
 
-  /* меню и просмотр скриншота */
-  const menu = $('#menu'), shot = $('#shot');
+  /* просмотр скриншота */
+  const shot = $('#shot');
   const pause = (d) => { d.showModal(); if (lenis) lenis.stop(); };
-  [menu, shot].forEach((d) => {
+  [shot].forEach((d) => {
     d.addEventListener('close', () => lenis && lenis.start());
     d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
-  });
-  $('[data-menu]').addEventListener('click', () => {
-    pause(menu);
-    if (!motion) return;
-    gsap.fromTo('.menu-in', { y: -40, scale: 0.965, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.5, ease: 'power3.out' });
-    gsap.fromTo('.menu nav a', { x: 60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, stagger: 0.045, delay: 0.08, ease: 'power3.out', clearProps: 'transform,opacity' });
   });
   $$('[data-shot]').forEach((b) => b.addEventListener('click', () => { $('img', shot).src = b.dataset.shot; pause(shot); }));
 
@@ -91,13 +85,6 @@
     ScrollTrigger.refresh();
   }));
 
-  /* нижняя панель на телефоне: видна между первым экраном и тарифом */
-  const bar = $('[data-bar]'), seen = new Set();
-  const io = new IntersectionObserver((es) => {
-    es.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)));
-    bar.classList.toggle('is-on', seen.size === 0);
-  });
-  ['.hero', '.price', '.end'].forEach((s) => io.observe($(s)));
 
   if (!motion) return;
 

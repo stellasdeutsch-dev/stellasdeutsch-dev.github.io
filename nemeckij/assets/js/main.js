@@ -62,13 +62,6 @@
   addEventListener('pointermove', e => { if (grab) tape.scrollLeft = grab.l - (e.clientX - grab.x); });
   addEventListener('pointerup', () => { grab = null; tape.classList.remove('drag'); });
 
-  /* Нижняя кнопка на телефоне: видна, пока на экране нет другой кнопки покупки */
-  const dock = $('.dock'), seen = new Set();
-  const io = new IntersectionObserver(es => {
-    es.forEach(e => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)));
-    dock.classList.toggle('is-up', !seen.size);
-  });
-  [$('.hero'), $('#tarif'), $('#start'), $('.foot'), ...$$('.btn:not(.dock)')].forEach(s => io.observe(s));
 
   if (!G || calm) { root.classList.remove('intro'); return; }
 
@@ -169,7 +162,7 @@
     G.fromTo('.banner__pic', { yPercent: 14 }, { yPercent: -8, ease: 'none', scrollTrigger: { trigger: '.banner', start: 'top bottom', end: 'bottom top', scrub: .5 } });
 
     /* Магнитные кнопки */
-    const magnets = matchMedia('(pointer: fine)').matches ? $$('.btn:not(.dock)').map(b => {
+    const magnets = matchMedia('(pointer: fine)').matches ? $$('.btn').map(b => {
       const x = G.quickTo(b, 'x', { duration: .45 }), y = G.quickTo(b, 'y', { duration: .45 });
       const on = e => { const r = b.getBoundingClientRect(); x((e.clientX - r.left - r.width / 2) * .16); y((e.clientY - r.top - r.height / 2) * .22); };
       const off = () => { x(0); y(0); };

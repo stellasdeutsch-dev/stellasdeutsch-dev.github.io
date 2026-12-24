@@ -157,17 +157,6 @@
     if (hasGsap) ScrollTrigger.refresh();
   }));
 
-  /* ---------- Нижняя панель покупки на телефоне ---------- */
-  const dock = $('[data-dock]');
-  const dockState = { hero: true, end: false, price: false };
-  const dockUpd = () => { const on = !dockState.hero && !dockState.end && !dockState.price; dock.classList.toggle('is-on', on); dock.inert = !on; };
-  if ('IntersectionObserver' in window) {
-    [['.hero .btn', 'hero'], ['.final', 'end'], ['.plans', 'price']].forEach(([s, k]) => new IntersectionObserver((en) => {
-      const e = en[0];
-      dockState[k] = k === 'hero' ? e.isIntersecting || e.boundingClientRect.top > 0 : e.isIntersecting;
-      dockUpd();
-    }).observe($(s)));
-  }
 
   if (!hasGsap || !motionOK) return;
 

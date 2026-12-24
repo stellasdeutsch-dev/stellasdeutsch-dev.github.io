@@ -323,7 +323,7 @@ html:has(dialog[open]){overflow:hidden}
   .q button{min-height:70px;padding:14px 16px 14px 22px}.q-a p{padding:0 26px 24px 22px}
   .end-t{padding-top:48px}.end .btn{display:flex}.end .btn-t{flex:1}.end-q span:first-child{width:100%}.end-v{height:380px}.end-v img{width:190px}
   .end-v img:nth-child(1){left:calc(50% - 196px)}.end-v img:nth-child(2){left:calc(50% - 95px)}.end-v img:nth-child(3){left:calc(50% + 6px)}
-  .ft{grid-template-columns:1fr;justify-items:center;text-align:center;gap:22px;padding-block:56px 110px}.ft-a{flex-direction:column}.ft .hd-d{display:block}.ft-l{justify-self:center}
+  .ft{grid-template-columns:1fr;justify-items:center;text-align:center;gap:22px;padding-block:56px 56px}.ft-a{flex-direction:column}.ft .hd-d{display:block}.ft-l{justify-self:center}
   .menu-f .btn{width:100%}.menu-f .btn-t{flex:1}.menu .map{width:110%;left:-20%}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}

@@ -9,18 +9,6 @@
   const url = window.STELLAS && window.STELLAS.buyUrl;
   if (url) $$("[data-buy]").forEach((a) => { a.href = url; });
 
-  const burger = $(".burger"), nav = $("#nav");
-  const menu = (open) => {
-    burger.setAttribute("aria-expanded", open);
-    burger.setAttribute("aria-label", open ? "Закрыть меню" : "Меню");
-    nav.classList.toggle("is-open", open);
-    if (lenis) open ? lenis.stop() : lenis.start();
-    document.body.style.overflow = open ? "hidden" : "";
-  };
-  burger.addEventListener("click", () => menu(burger.getAttribute("aria-expanded") !== "true"));
-  addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("is-open")) { menu(false); burger.focus(); } });
-  matchMedia("(min-width: 768px)").addEventListener("change", () => nav.classList.contains("is-open") && menu(false));
-
   const box = $(".box"), boxImg = $("img", box);
   $$(".rev__shot").forEach((b) => b.addEventListener("click", () => { boxImg.src = b.dataset.full; box.showModal(); }));
   box.addEventListener("click", (e) => { if (e.target !== boxImg) box.close(); });
@@ -48,7 +36,6 @@
   document.addEventListener("click", (e) => {
     const a = e.target.closest('a[href^="#"]');
     if (!a || a.classList.contains("skip")) return;
-    if (nav.classList.contains("is-open")) menu(false);
     if (goTo(a.getAttribute("href"))) { e.preventDefault(); history.replaceState(null, "", a.getAttribute("href")); }
   });
 

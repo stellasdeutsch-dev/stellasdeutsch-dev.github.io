@@ -15,6 +15,14 @@
     $$('[data-channel]').forEach((a) => { a.href = cfg.channel; });
   }
 
+  /* ---------- кнопки покупки ведут к тарифу ---------- */
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href="#price"]');
+    if (!a || root.classList.contains('lenis')) return;
+    e.preventDefault();
+    $('#price').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+
   /* ---------- точки карусели на телефоне ---------- */
   const strip = $('.features');
   const dots = $('.inside__dots');
@@ -62,7 +70,7 @@
 
     /* ---------- плавный скролл ---------- */
     if (desk && fine && window.Lenis) {
-      const lenis = new Lenis({ lerp: 0.11, wheelMultiplier: 1 });
+      const lenis = new Lenis({ lerp: 0.11, wheelMultiplier: 1, anchors: true });
       const raf = (t) => lenis.raf(t * 1000);
       lenis.on('scroll', ScrollTrigger.update);
       gsap.ticker.add(raf);

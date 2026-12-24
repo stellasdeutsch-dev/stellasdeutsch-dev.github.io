@@ -25,19 +25,6 @@
     try { localStorage.setItem('stellas-theme', next); } catch (e) { /* приватный режим */ }
   });
 
-  /* Шапка и активный пункт меню */
-  var head = $('.head');
-  var sentinel = document.createElement('i');
-  sentinel.style.cssText = 'position:absolute;top:0;height:24px;width:1px';
-  document.body.prepend(sentinel);
-  new IntersectionObserver(function (e) { head.classList.toggle('is-stuck', !e[0].isIntersecting); }).observe(sentinel);
-  var navSpy = new IntersectionObserver(function (es) {
-    es.forEach(function (e) {
-      var a = $('.nav a[href="#' + e.target.id + '"]');
-      if (a) a.classList.toggle('is-now', e.isIntersecting);
-    });
-  }, { rootMargin: '-45% 0px -50% 0px' });
-  ['inside', 'reviews', 'faq'].forEach(function (id) { navSpy.observe(document.getElementById(id)); });
 
   /* Вкладки "Что внутри" */
   var tabs = $$('.tabs button'), notes = $$('.note'), screens = $$('.phone__screen img');

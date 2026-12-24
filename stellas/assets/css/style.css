@@ -384,3 +384,10 @@ body{background:linear-gradient(var(--paper),var(--paper)) }
 }
 .intro h1,.intro .hero__sub,.intro .hero__cta,.intro .hp,.intro .chip{opacity:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* сверху только логотип, без плашки */
+.top{display:flex;background:none;border-radius:0;padding:0;min-height:0}
+@media (max-width:640px){.top{padding:4px 4px 0;min-height:0}}
+/* листья не заходят на логотип */
+.lf--tl{top:-19%;left:-17%}
+@media (max-width:640px){.lf--tl{top:-9%;left:-27%}}

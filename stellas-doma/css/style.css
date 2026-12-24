@@ -575,3 +575,8 @@ a{color:inherit}
   .wall{overflow-x:auto}
 }
 @media print{.ribbon,.hero__edge{display:none}}
+
+/* сверху только логотип, без плашек */
+.tabs{display:flex}
+.tab--logo{background:none;box-shadow:none;padding-inline:6px}
+.tab--logo::before,.tab--logo::after{display:none}

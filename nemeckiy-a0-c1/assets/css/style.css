@@ -332,3 +332,6 @@ main>section{overflow-x:clip}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
 }
+
+/* сверху только логотип, шапка не закреплена */
+.head{position:relative}
