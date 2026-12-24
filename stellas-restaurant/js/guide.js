@@ -2,6 +2,7 @@
 (() => {
   const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const laut = window.stellasLaut;
   const layout = () => window.ScrollTrigger && ScrollTrigger.refresh();
 
   /* ---------- озвучка: один проигрыватель на всю страницу ---------- */
@@ -29,6 +30,7 @@
     const d = val("day", book), h = val("hour", book), n = val("num", book);
     bookBtn.dataset.a = `t-${d}-${h}-${n}`;
     $("[data-b-day]").textContent = DAY[d][0]; $("[data-b-hour]").textContent = `${h} Uhr`; $("[data-b-num]").textContent = `${n} Personen`;
+    $("[data-b-lt]").textContent = laut($(".say__de", bookBtn).textContent);
     $("[data-b-ru]").textContent = `Я хочу забронировать столик на ${DAY[d][1]} в ${h}:00 на ${NUM[n]}.`;
     $("[data-brass-day]").textContent = `${DAY[d][0]}, ${h}:00`; $("[data-brass-n]").textContent = `${n} Personen`;
     if (e && !calm) { brass.classList.remove("is-new"); void brass.offsetWidth; brass.classList.add("is-new"); }
@@ -51,6 +53,7 @@
     const f = val("food", order), d = val("drink", order), [de, ru, nom] = FOOD[f];
     orderBtn.dataset.a = `o-${f}-${d}`;
     $("[data-o-food]").textContent = de; $("[data-o-drink]").textContent = DRINK[d][0];
+    $("[data-o-lt]").textContent = laut($(".slip__de").textContent);
     $("[data-o-ru]").textContent = `Мне ${ru} и ${DRINK[d][1]}, пожалуйста.`;
     $("[data-o-tip]").innerHTML = de === nom
       ? `<b lang="de">${nom} → ${de}.</b> После <span lang="de">nehme</span> артикль здесь не меняется.`
@@ -87,8 +90,8 @@
     const open = w.getAttribute("aria-expanded") === "true";
     if (open === on) return;
     w.setAttribute("aria-expanded", on);
-    if (on) { const t = document.createElement("span"); t.className = "tr"; t.lang = "ru"; t.textContent = ` ${w.dataset.ru}`; w.after(t); }
-    else w.nextElementSibling.remove();
+    if (on) { const t = document.createElement("span"); t.className = "tr"; t.lang = "ru"; t.textContent = `${laut(w.textContent)} ${w.dataset.ru}`; w.after(" ", t); }
+    else { w.nextElementSibling.remove(); w.nextSibling.remove(); }
   };
   const words = $$(".tw", story);
   story.addEventListener("click", (e) => { const w = e.target.closest(".tw"); if (w) { show(w, w.getAttribute("aria-expanded") !== "true"); layout(); } });
@@ -111,7 +114,7 @@
   const talk = $("[data-talk]"), say = '<svg class="ic" aria-hidden="true"><use href="#i-say"/></svg>';
   let first = 0;
   const el = (tag, cls, html) => { const n = document.createElement(tag); n.className = cls; if (html) n.innerHTML = html; return n; };
-  const bubble = (who, id, de, ru) => el("div", `bub bub--${who}`, `<button type="button" data-a="${id}"><span lang="de">${de}</span>${say}</button>${ru ? `<small>${ru}</small>` : ""}`);
+  const bubble = (who, id, de, ru) => el("div", `bub bub--${who}`, `<button type="button" data-a="${id}"><span><span lang="de">${de}</span><span class="lt">${laut(de)}</span></span>${say}</button>${ru ? `<small>${ru}</small>` : ""}`);
   const ask = (i) => {
     const t = TALK[i], turn = el("div", "turn"), opts = el("div", "opts"), note = el("p", "opts__n");
     note.setAttribute("role", "status");
@@ -120,7 +123,7 @@
     const list = [[t.a, null], ...t.no], at = [2, 0, 1, 2, 0, 1][i];
     list.splice(at, 0, list.shift());
     list.forEach(([de, why]) => {
-      const b = el("button", "opt"); b.type = "button"; b.lang = "de"; b.textContent = de;
+      const b = el("button", "opt"); b.type = "button"; b.innerHTML = `<span lang="de">${de}</span><span class="lt">${laut(de)}</span>`;
       b.addEventListener("click", () => {
         if (why) { clean = false; b.disabled = true; b.classList.add("is-no"); note.textContent = why; return layout(); }
         if (clean) first++;
