@@ -171,5 +171,5 @@ button,label,summary{-webkit-tap-highlight-color:transparent}
 }
 @media(min-width:768px) and (max-width:1023px){.cards--4{grid-template-columns:1fr 1fr;max-width:640px;margin-inline:auto}}
 @media(min-width:1024px){.cards--4{grid-template-columns:repeat(4,1fr);gap:28px}.cards--4 .coin{width:58px;font-size:28px}}
-@media(max-width:767px){.final__dev{bottom:250px}.final::after{height:430px}.head{margin-bottom:30px}.head .h2{font-size:min(8.8vw,38px)}.folder,.hero__dev .bill{max-height:none}}
+@media(max-width:767px){.final__dev{bottom:215px}.final::after{height:430px}.head{margin-bottom:30px}.head .h2{font-size:min(8.8vw,38px)}.folder,.hero__dev .bill{max-height:none}}
 @media(prefers-reduced-motion:reduce){.is-on .say__i{box-shadow:0 3px 0 #8f6f2b,0 0 0 6px rgba(241,188,93,.45)}}

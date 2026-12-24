@@ -56,8 +56,8 @@
     $("[data-o-lt]").textContent = laut($(".slip__de").textContent);
     $("[data-o-ru]").textContent = `Мне ${ru} и ${DRINK[d][1]}, пожалуйста.`;
     $("[data-o-tip]").innerHTML = de === nom
-      ? `<b lang="de">${nom} → ${de}.</b> После <span lang="de">nehme</span> артикль здесь не меняется.`
-      : `<b lang="de">${nom} → ${de}.</b> После <span lang="de">nehme</span> мужской род меняет артикль.`;
+      ? `<b lang="de">${nom} → ${de}.</b> После <span lang="de">nehme</span> артикль не меняется. Тут можно выдохнуть.`
+      : `<b lang="de">${nom} → ${de}.</b> После <span lang="de">nehme</span> мужской род меняет артикль. Остальные живут спокойно.`;
     if (!e) return;
     const it = e.target.closest(".dish"), sh = it.parentElement;
     sh.scrollTo({ left: it.offsetLeft - (sh.clientWidth - it.offsetWidth) / 2, behavior: calm ? "auto" : "smooth" });
@@ -104,12 +104,12 @@
 
   /* ---------- диалог с официантом ---------- */
   const TALK = [
-    { k: "Guten Abend! Haben Sie reserviert?", ru: "Добрый вечер! Вы бронировали?", a: "Ja, einen Tisch für vier Personen.", no: [["Ja, die Rechnung, bitte.", "Так просят счет, а вечер только начался."], ["Ja, ich zahle in bar.", "Это про оплату наличными."]] },
-    { k: "Was möchten Sie trinken?", ru: "Что будете пить?", a: "Eine Flasche Mineralwasser, bitte.", no: [["Ist dieser Platz frei?", "Так спрашивают, свободно ли место."], ["Stimmt so.", "Это значит: сдачи не надо."]] },
-    { k: "Haben Sie schon gewählt?", ru: "Вы уже выбрали?", a: "Ja, ich nehme den Burger.", no: [["Ja, ich nehme der Burger.", "Почти. После nehme артикль der превращается в den."], ["Ja, ich nehme das Trinkgeld.", "Das Trinkgeld значит чаевые."]] },
-    { k: "Hat es Ihnen geschmeckt?", ru: "Вам понравилось?", a: "Ja, sehr lecker, danke!", no: [["Ja, für Montag, bitte.", "Это ответ для брони столика."], ["Ja, die Karte, bitte.", "Так просят меню."]] },
-    { k: "Zahlen Sie zusammen oder getrennt?", ru: "Вы платите вместе или раздельно?", a: "Getrennt, bitte.", no: [["Lecker, bitte.", "Lecker значит вкусно."], ["Ich nehme die Suppe.", "Заказ уже позади, пора платить."]] },
-    { k: "Das macht 36,50 Euro.", ru: "С вас 36,50 евро.", a: "Vierzig Euro. Stimmt so.", no: [["Darf ich mich hier hinsetzen?", "Так спрашивают, можно ли сесть."], ["Was können Sie empfehlen?", "Так просят совет по меню."]] }
+    { k: "Guten Abend! Haben Sie reserviert?", ru: "Добрый вечер! Вы бронировали?", a: "Ja, einen Tisch für vier Personen.", no: [["Ja, die Rechnung, bitte.", "Ты еще не сел, а уже просишь счет."], ["Ja, ich zahle in bar.", "Платить будешь потом. Спросили про бронь."]] },
+    { k: "Was möchten Sie trinken?", ru: "Что будете пить?", a: "Eine Flasche Mineralwasser, bitte.", no: [["Ist dieser Platz frei?", "Ты спросил у официанта, свободно ли место. Ты на нем сидишь."], ["Stimmt so.", "Сдачи не надо? Ты еще ничего не заказал."]] },
+    { k: "Haben Sie schon gewählt?", ru: "Вы уже выбрали?", a: "Ja, ich nehme den Burger.", no: [["Ja, ich nehme der Burger.", "Почти. После nehme артикль der превращается в den. Обидно, знаю."], ["Ja, ich nehme das Trinkgeld.", "Ты заказал чаевые. Обычно их оставляют."]] },
+    { k: "Hat es Ihnen geschmeckt?", ru: "Вам понравилось?", a: "Ja, sehr lecker, danke!", no: [["Ja, für Montag, bitte.", "Тебя спросили про еду, а ты бронируешь понедельник."], ["Ja, die Karte, bitte.", "Меню уже было. Спрашивают, вкусно ли."]] },
+    { k: "Zahlen Sie zusammen oder getrennt?", ru: "Вы платите вместе или раздельно?", a: "Getrennt, bitte.", no: [["Lecker, bitte.", "Lecker значит вкусно. Приятно, но кто платит?"], ["Ich nehme die Suppe.", "Суп был. Теперь пора платить."]] },
+    { k: "Das macht 36,50 Euro.", ru: "С вас 36,50 евро.", a: "Vierzig Euro. Stimmt so.", no: [["Darf ich mich hier hinsetzen?", "Садиться поздно. Ты уходишь."], ["Was können Sie empfehlen?", "Совет по меню надо было просить час назад."]] }
   ];
   const talk = $("[data-talk]"), say = '<svg class="ic" aria-hidden="true"><use href="#i-say"/></svg>';
   let first = 0;
@@ -143,7 +143,7 @@
     return turn;
   };
   const end = () => {
-    const d = el("div", "fin", `<p class="fin__n">${first} из ${TALK.length}</p><p>${first === TALK.length ? "Все верно с первого раза. Можно бронировать столик." : "Ужин состоялся. Пройдите еще раз, чтобы ответить без ошибок."}</p><p><button class="link" type="button"><svg class="ic" aria-hidden="true"><use href="#i-again"/></svg>Пройти еще раз</button></p>`);
+    const d = el("div", "fin", `<p class="fin__n">${first} из ${TALK.length}</p><p>${first === TALK.length ? "Все верно с первого раза. Иди бронируй столик, пока помнишь." : "Ужин состоялся, никто не пострадал. Пройди еще раз, ошибок станет меньше."}</p><p><button class="link" type="button"><svg class="ic" aria-hidden="true"><use href="#i-again"/></svg>Пройти еще раз</button></p>`);
     $(".link", d).addEventListener("click", start);
     return d;
   };

@@ -42,8 +42,8 @@
     $("[data-o-lt]").textContent = read($(".slip__de").textContent);
     $("[data-o-ru]").textContent = fill(G.orderRu, { f: F[1], d: D[1] });
     $("[data-o-tip]").innerHTML = G.lang === "en"
-      ? `<b lang="en">${F[0]}</b>: блюдо из этого меню, поэтому the. <b lang="en">${D[0]}</b>: ${D[2][0].toLowerCase() + D[2].slice(1)}`
-      : `<b lang="tr">${F[2][0]} → ${F[2][1]}.</b> Если блюдо уже назвали, оно получает окончание: <span lang="tr">${up(F[2][1])} alayım.</span>`;
+      ? `<b lang="en">${F[0]}</b>: блюдо из меню, вы оба знаете какое. Поэтому the. <b lang="en">${D[0]}</b>: ${D[2]}`
+      : `<b lang="tr">${F[2][0]} → ${F[2][1]}.</b> ${f === "pasta" ? "Осторожно, это торт. Макароны тут makarna. " : ""}Блюдо уже назвали? Оно отращивает окончание: <span lang="tr">${up(F[2][1])} alayım.</span>`;
     if (!e) return;
     const it = e.target.closest(".dish"), sh = it.parentElement;
     sh.scrollTo({ left: it.offsetLeft - (sh.clientWidth - it.offsetWidth) / 2, behavior: calm ? "auto" : "smooth" });
@@ -118,7 +118,7 @@
     return turn;
   };
   const end = () => {
-    const d = el("div", "done", `<p class="done__n">${first} из ${G.talk.length}</p><p>${first === G.talk.length ? "Все верно с первого раза. Можно бронировать столик." : "Ужин состоялся. Пройди еще раз, чтобы ответить без ошибок."}</p><p><button class="link" type="button">${ico("again")}Пройти еще раз</button></p>`);
+    const d = el("div", "done", `<p class="done__n">${first} из ${G.talk.length}</p><p>${first === G.talk.length ? "Все верно с первого раза. Иди бронируй столик, пока помнишь." : "Ужин состоялся, никто не пострадал. Пройди еще раз, ошибок станет меньше."}</p><p><button class="link" type="button">${ico("again")}Пройти еще раз</button></p>`);
     $(".link", d).addEventListener("click", start);
     return d;
   };
