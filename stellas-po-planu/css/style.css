@@ -367,3 +367,8 @@ b{font-weight:600}button{font:inherit;color:inherit;background:none;border:0;pad
 @media (prefers-reduced-motion:reduce){.pdfb-fan img{transition:none}}
 .pdfb{padding:var(--sec) 0 calc(var(--r-sheet) + 12px);--box:linear-gradient(150deg,#262626,#151515);--bul:var(--gold);--pr:20px;color:var(--body-d)}.pdfb-box{border-radius:32px;box-shadow:0 0 0 1px #3a3a3a}.pdfb-box::after{content:"";position:absolute;inset:9px;border:1px dashed #6a6a6a;border-radius:24px;pointer-events:none}.pdfb .h2{font-size:clamp(28px,3.1vw,50px)}.pdfb-dl{color:var(--body-d)}.pdfb li{color:#fff}.pdfb-fan img{outline:1px solid rgba(255,255,255,.2);outline-offset:-1px}
 /* /Бесплатный PDF */
+
+/* Записи гайдов: общая часть лежит в /demo/guides.css */
+.gv{padding:var(--sec) 0 0;text-align:center;--gv-ink:#fff;--gv-mute:#a9a9a9;--gv-a:var(--gold);--gv-x:var(--gut)}
+.gv-sub{margin:16px auto clamp(28px,3.4vw,48px)}.gv .gv-p{box-shadow:0 0 0 1px #4a4a4a,0 28px 54px -26px #000}.gv+.reviews{margin-top:0}
+/* /Записи гайдов */

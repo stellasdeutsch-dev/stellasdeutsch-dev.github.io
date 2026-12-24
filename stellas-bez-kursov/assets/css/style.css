@@ -362,3 +362,8 @@ html:has(dialog[open]){overflow:hidden}
 @media (prefers-reduced-motion:reduce){.pdfb-fan img{transition:none}}
 .pdfb{padding-top:var(--sec);--box:var(--panel);--bul:var(--red);--pr:22px}.pdfb-w{width:min(100% - clamp(16px,5.6vw,80px),1448px);margin-inline:auto}.pdfb-box{border-radius:clamp(46px,6.9vw,100px)}.pdfb-box h2{font-size:clamp(32px,3.9vw,56px)}
 /* /Бесплатный PDF */
+
+/* Записи гайдов: общая часть лежит в /demo/guides.css */
+.gv{padding-top:var(--sec);--gv-ink:var(--ink);--gv-mute:var(--mute);--gv-a:var(--blue)}
+.gv .sub{margin-bottom:clamp(28px,3.4vw,48px);text-wrap:balance}
+/* /Записи гайдов */

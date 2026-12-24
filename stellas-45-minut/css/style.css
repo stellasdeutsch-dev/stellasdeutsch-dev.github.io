@@ -510,3 +510,8 @@ mark{background:#FFE9B8;color:#5B3B00;padding:.1em .4em;border-radius:5px;font-w
 /* демо платформы: общая часть лежит в /demo/embed.css */
 .dm{padding-block:var(--sec);--dm-r:22px}
 .dm .sub{margin-bottom:clamp(28px,3.4vw,48px)}
+
+/* Записи гайдов: общая часть лежит в /demo/guides.css */
+.gv{padding:0 0 var(--sec);--gv-ink:var(--ink);--gv-mute:#6A6B78;--gv-a:var(--coral-ink)}
+.gv .sub{margin-bottom:clamp(28px,3.4vw,48px)}
+/* /Записи гайдов */

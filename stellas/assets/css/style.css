@@ -416,3 +416,8 @@ body{background:linear-gradient(var(--paper),var(--paper)) }
 @media (prefers-reduced-motion:reduce){.pdfb-fan img{transition:none}}
 .pdfb{padding-block:calc(var(--gap)*.45)}.pdfb{--box:linear-gradient(180deg,#d6eaff,#f3f9ff);--bul:#79c6e8;--pr:20px}.pdfb-box{border-radius:var(--r-top) var(--r-top) clamp(36px,5vw,72px) clamp(36px,5vw,72px)}
 /* /Бесплатный PDF */
+
+/* Записи гайдов: общая часть лежит в /demo/guides.css */
+.gv{padding-block:calc(var(--gap)*.45);--gv-ink:var(--ink);--gv-mute:var(--text);--gv-a:#1f6f96;--gv-x:clamp(20px,4.4vw,64px)}
+.gv-sub{margin:14px auto clamp(28px,3.4vw,48px);text-wrap:balance}
+/* /Записи гайдов */

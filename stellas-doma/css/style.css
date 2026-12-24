@@ -607,3 +607,9 @@ a{color:inherit}
 @media (prefers-reduced-motion:reduce){.pdfb-fan img{transition:none}}
 .pdfb{--box:var(--lav) url(../assets/img/bokeh-lav.webp) center/cover;--bul:var(--red);--pr:18px}.pdfb-box{border-radius:var(--r-panel)}.pdfb .h2{text-align:inherit}.sheet.pdfb{margin-bottom:clamp(64px,6.6vw,104px)}
 /* /Бесплатный PDF */
+
+/* Записи гайдов: общая часть лежит в /demo/guides.css */
+.gv{padding:92px 34px 72px;--gv-ink:var(--ink);--gv-mute:var(--ink-2);--gv-a:var(--red)}.gv-in{max-width:1160px;margin-inline:auto}
+.gv-sub{text-align:center;text-wrap:balance;margin:14px auto clamp(28px,3vw,44px);max-width:34em}
+@media (max-width:899px){.gv{padding:56px var(--inset) 26px;--gv-x:var(--inset)}}
+/* /Записи гайдов */

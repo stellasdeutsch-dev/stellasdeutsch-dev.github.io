@@ -318,3 +318,8 @@ img,svg{display:block;max-width:100%;height:auto}b{font-weight:600}i,em{font-sty
 @media (prefers-reduced-motion:reduce){.pdfb-fan img{transition:none}}
 .pdfb{padding-block:clamp(44px,5.4vw,84px);--box:#fff;--bul:var(--blue);--pr:10px}.pdfb-box{border-radius:var(--r)}.pdfb .h2{margin-bottom:0;text-align:inherit}.pdfb-fan{background:var(--blue-g)}
 /* /Бесплатный PDF */
+
+/* Записи гайдов: общая часть лежит в /demo/guides.css */
+.gv{--gv-ink:#2a2a2a;--gv-mute:var(--mute);--gv-a:var(--pink);--gv-x:var(--gut)}.gv .h2{margin-bottom:18px}
+.gv-sub{text-align:center;text-wrap:balance;margin-bottom:clamp(28px,3.4vw,48px)}
+/* /Записи гайдов */
