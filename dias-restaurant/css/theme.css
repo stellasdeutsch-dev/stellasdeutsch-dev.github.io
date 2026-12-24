@@ -1,0 +1,51 @@
+/* Dias English: черный комикс, фото и билеты. Цвета взяты с лендинга Диаса */
+@font-face{font-family:"Old S";src:url(../assets/fonts/OldStandardTT-n400-cyrillic.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0301,U+0400-045F}
+@font-face{font-family:"Old S";src:url(../assets/fonts/OldStandardTT-n400-latin.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"Unb";src:url(../assets/fonts/Unbounded-n500-cyrillic.woff2) format("woff2");font-weight:200 900;font-display:swap;unicode-range:U+0301,U+0400-045F}
+@font-face{font-family:"Unb";src:url(../assets/fonts/Unbounded-n500-latin.woff2) format("woff2");font-weight:200 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"Int";src:url(../assets/fonts/Inter-n400-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F}
+@font-face{font-family:"Int";src:url(../assets/fonts/Inter-n400-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+:root{--gut:clamp(18px,4vw,40px);--sec:clamp(64px,7vw,110px);--r:14px;--rs:12px;
+  --disp:"Old S","Times New Roman",serif;--wide:"Unb",Inter,sans-serif;--text:"Int",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --bg:#000;--ink:#fff;--ink2:#bdbdbd;--ink3:#9a9a9a;--line:#444;--focus:#fff;--link:#ff6d9b;--read:#e8c29a;
+  --acc:#ff3f7c;--card:#141414;--cink:#fff;--cink2:#bdbdbd;--csh:inset 0 0 0 1px #333;--chip:#141414;--quiet:#262626;--hit:#33221f;
+  --pi:#0a0a0a;--pb:#2fd39e;--psh:none;--mark:#c8164c;--on:#ff3f7c;--onk:#0a0a0a;--onsh:none;--ri:#2fd39e;--rik:#0a0a0a;
+  --tray:#0d0d0d;--slip:#f1f1f1;--slipk:#121212;--slip2:#4d4d4d;--slipr:#7b4a1c;--slipl:#bbb;--tipk:#0f7a57;--vid:#171717;
+  --kb:#f1f1f1;--kk:#121212;--kr:#7b4a1c;--gb:#d2ae8b;--gk:#24170d;--gr:#4c2f15;--err:#ff8fb2}
+h2{font:400 clamp(33px,9.4vw,60px)/1.06 var(--disp);text-transform:uppercase;letter-spacing:-.005em}h2 b{font-weight:400;color:var(--acc)}
+h3{font:700 19px/1.3 var(--text)}.h3{font:600 clamp(19px,2vw,26px)/1.3 var(--wide)}
+.logo{font:500 14px/1 var(--wide);letter-spacing:.01em}.logo b{font-weight:800;color:var(--acc)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:0 32px;border-radius:40px;font:700 16px/1 var(--wide);color:#0a0a0a;background:var(--acc);text-decoration:none;transition:transform .3s,filter .3s}
+@media(hover:hover){.btn:hover{transform:translateY(-3px);filter:brightness(1.1)}}.btn:active{transform:scale(.97)}
+.step{font:600 13px/1 var(--wide);color:#0a0a0a;background:var(--pb);border-radius:20px;padding:9px 16px}
+.slip .slip__de b{--mark:#ffb3cb}
+
+/* первый экран: кадры комикса */
+.hero{padding:76px 0 8px}.hero__t{text-align:center;display:grid;justify-items:center;gap:16px}
+.hero h1{font:400 clamp(46px,13.6vw,112px)/.94 var(--disp);text-transform:uppercase;letter-spacing:-.02em}.hero h1 span{display:block}.hero h1 small{display:block;font:500 clamp(14px,3.9vw,22px)/1 var(--wide);letter-spacing:.06em;margin-top:18px;color:var(--pb)}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:30px}.pan{position:relative;overflow:hidden;height:46vw;max-height:330px;border:1px solid #3a3a3a}.pan--big{grid-column:1/-1;height:74vw;max-height:520px}
+.pan img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}.pan--big img{object-position:50% 12%}
+.hb{position:absolute;z-index:2;max-width:82%;padding:9px 14px 10px;border-radius:16px;background:#f1f1f1;color:#121212;font-weight:700;font-size:15px;line-height:1.25;bottom:12px}
+.hb small{display:block;font-weight:500;font-size:13.5px;margin-top:2px;color:#4d4d4d}.hb::before{content:"";position:absolute;top:-10px;left:26px;width:18px;height:12px;background:inherit;clip-path:polygon(0 100%,100% 100%,30% 0)}
+.hb.bub--l{left:10px}.hb.bub--r{right:10px;background:#d2ae8b;color:#24170d}.hb.bub--r small{color:#4c2f15}.pan--big .hb{font-size:20px;bottom:22px;left:18px;padding:12px 18px 13px}.pan--big .hb small{font-size:15px}
+.hb.is-on{animation:pulse .5s infinite alternate}
+
+/* билет с бронью и штрихкоды */
+.bar{display:block;height:34px;background:repeating-linear-gradient(90deg,#0a0a0a 0 2px,transparent 2px 5px,#0a0a0a 5px 6px,transparent 6px 8px,#0a0a0a 8px 12px,transparent 12px 14px)}
+.sign{padding:26px 24px 20px;border-radius:14px;background:radial-gradient(circle at 0 62%,#000 11px,transparent 12px),radial-gradient(circle at 100% 62%,#000 11px,transparent 12px),var(--pb);color:#0a0a0a;rotate:-1.5deg}
+.sign__t{font:800 clamp(28px,8.6vw,42px)/1 var(--wide);text-transform:uppercase}.sign .bar{margin-top:22px}
+.bill .bar{margin-top:18px;height:28px}.bill__h{font:400 40px/1 var(--disp);text-transform:uppercase}.pay__b{rotate:1.5deg}
+.dish img,.vid img{filter:grayscale(1) contrast(1.08)}.dish input:checked+.dish__b{background:#2a1019}.dish input:checked+.dish__b img{filter:none}
+.order__h,.menu h3{font:400 36px/1 var(--disp);text-transform:uppercase}.menu h3{font-size:29px}
+.enjoy button{font:400 clamp(30px,8vw,46px)/1.1 var(--disp)}
+
+/* реклама: строка поиска, как на лендинге */
+.gad{text-align:left;border-radius:20px;padding:24px 20px 28px;background:#141414;box-shadow:inset 0 0 0 1px #3a3a3a}.gad>p{margin-inline:0;color:var(--ink2)}
+.gad .gad__bar{display:flex;align-items:center;gap:12px;min-height:54px;padding:0 18px;border-radius:14px;background:#262626;color:#fff;font-size:16px;margin-bottom:18px;max-width:none}.gad .gad__l{font-size:15px;color:#dcdcdc;margin-bottom:18px;max-width:none}.gad__l span{color:#ff8a92;background:#3a0d12;padding:3px 8px;border-radius:4px;margin-right:4px}
+.gad h2{font-size:clamp(30px,8.4vw,50px)}
+
+.s--p .head{margin-bottom:18px}.feats h3 .ic{color:var(--pb)}
+.who__in img{border:1px solid #3a3a3a}.who h2{font-size:clamp(46px,13vw,84px)}
+.plan{background:var(--acc);color:#0a0a0a}.plan__lv{font:800 34px/1 var(--wide)}.plan__sum b{font:400 74px/.9 var(--disp)}.plan .btn{background:#fff}.plan .bar{margin-top:22px}.plan li{font-weight:600}
+.fin{background:linear-gradient(#000,rgba(0,0,0,.25) 40%,#000 92%),url(../assets/img/taxi-night.webp) 50% 40%/cover}.fin h2{font-size:clamp(46px,13vw,110px)}.fin .lead{color:#e2e2e2}
+@media(min-width:900px){.hero__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:48px;align-items:center}.hero{padding:90px 0 40px}.hero h1{font-size:clamp(48px,5.7vw,76px);white-space:nowrap}.strip{margin:0;grid-template-columns:1.55fr 1fr}.pan{height:264px;max-height:none}.pan--big{grid-column:1;grid-row:1/3;height:auto}.pan--big img{position:absolute;inset:0;object-position:50% 0}.pan--big .hb{font-size:18px}.gad{padding:36px 40px 40px}}
