@@ -6,7 +6,7 @@ window.STELLAS = {
   // Куда ведёт "Напишите нам"
   askUrl: 'https://wa.me/message/D4YYEMPLIMNLA1',
   // Например: '49 €'
-  price: '',
+  price: '30 €',
   // Например: '12 месяцев'
   term: ''
 };

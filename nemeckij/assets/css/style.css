@@ -214,7 +214,7 @@ img,svg{display:block;max-width:100%;height:auto}b{font-weight:600}i,em{font-sty
 .plan__for{margin:8px 0 24px}.plan .dots{text-align:left;padding:0 26px 30px;gap:12px;flex:1;align-content:start}
 .bonus{position:relative;margin-inline:-16px;background:linear-gradient(140deg,#C92BA6 0,#D546B8 42%,#A3187F 100%);color:#fff;text-align:left;padding:26px 42px 30px}
 .bonus h4{font:500 19px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}.bonus ul{display:grid;gap:10px}
-.sum{font:400 clamp(32px,3.2vw,44px)/1.1 var(--serif);margin:36px 0 26px;color:#3A3A3A}.after{margin-top:18px;font-size:15px;color:var(--mute)}
+.sum{font:400 clamp(32px,3.2vw,44px)/1.1 var(--serif);margin:36px 0 6px;color:#3A3A3A}.sum__for{margin-bottom:24px;color:var(--mute)}.after{margin-top:18px;font-size:15px;color:var(--mute)}
 
 /* 9. FAQ */
 .qa{display:grid;gap:12px}.qa details{background:#F6F7F9;border-radius:var(--r)}
