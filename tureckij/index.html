@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* сайт открывается с первого блока, даже если в ссылке есть якорь или страницу обновили посередине */
+(function (h, l) {
+  var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  /* вернулись кнопкой "Назад", например с оплаты: место на странице сохраняем. Из отдельного демо кнопка ведет к цене */
+  if (nav && nav.type === 'back_forward' || l.hash && /\/demo\//.test(document.referrer)) return;
+  if (l.hash) h.replaceState(null, '', l.pathname + l.search);
+  h.scrollRestoration = 'manual';
+  var own = false, top = function () { if (!own && scrollY) scrollTo({ top: 0, behavior: 'instant' }); };
+  ['touchstart', 'pointerdown', 'wheel', 'keydown'].forEach(function (k) { addEventListener(k, function () { own = true; }, { once: true, passive: true, capture: true }); });
+  addEventListener('DOMContentLoaded', top);
+  addEventListener('load', function () { top(); setTimeout(top, 120); setTimeout(function () { top(); h.scrollRestoration = 'auto'; }, 700); });
+})(history, location);
+</script>
+<title>Турецкий самостоятельно с нуля до C1 | Alterna</title>
+<meta name="description" content="Alterna: платформа Тимура для самостоятельного турецкого от A0 до C1. Дорожная карта, 128 гайдов по грамматике, 131 блок лексики, 109 тренажёров. Объяснения на русском.">
+<meta name="theme-color" content="#F8F8F8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Alterna">
+<meta property="og:title" content="Турецкий самостоятельно с нуля до C1">
+<meta property="og:description" content="Готовый план, грамматика на русском, слова и живые фразы в одном месте. Первый урок бесплатно.">
+<meta property="og:image" content="https://stellasdeutsch-dev.github.io/tureckij/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://stellasdeutsch-dev.github.io/tureckij/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://stellasdeutsch-dev.github.io/tureckij/">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/playfair-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/greatvibes-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Course", "name": "Турецкий самостоятельно с нуля до C1", "description": "Alterna: платформа Тимура для самостоятельного турецкого от A0 до C1. Дорожная карта, 128 гайдов по грамматике, 131 блок лексики, 109 тренажёров. Объяснения на русском.", "inLanguage": "ru", "url": "https://stellasdeutsch-dev.github.io/tureckij/", "provider": {"@type": "Organization", "name": "Alterna", "url": "https://stellasdeutsch-dev.github.io/tureckij/"}, "author": {"@type": "Person", "name": "Тимур"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Я совсем не знаю турецкий. Мне подойдёт?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Начинаешь с A0: звуки, гармония гласных, первые предложения о себе. Тест на уровень в этом случае не нужен."}}, {"@type": "Question", "name": "Сколько времени нужно в день?", "acceptedAnswer": {"@type": "Answer", "text": "Начать можно с 5-10 минут: хватит на карточки и одну небольшую тему. Сроки в дорожной карте посчитаны для 5 занятий в неделю по 45-60 минут. Занимаешься меньше, срок растянется, порядок останется."}}, {"@type": "Question", "name": "Мне за 40, память уже не та", "acceptedAnswer": {"@type": "Answer", "text": "Карточки сами возвращают слово, пока оно не запомнится. Заниматься понемногу каждый день легче, чем три часа подряд раз в неделю."}}, {"@type": "Question", "name": "Я уже бросала турецкий", "acceptedAnswer": {"@type": "Answer", "text": "Перерыв ничего не обнуляет. Повторяешь слова на карточках и возвращаешься к последнему модулю. Доступ не сгорает."}}, {"@type": "Question", "name": "Зачем платить, если всё есть на YouTube?", "acceptedAnswer": {"@type": "Answer", "text": "На YouTube есть кусочки. Здесь порядок: что учить сегодня, что завтра, плюс повторение и тесты."}}, {"@type": "Question", "name": "Это подписка?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Платишь один раз, доступ остаётся навсегда. Обновления бесплатно."}}, {"@type": "Question", "name": "Можно с телефона?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Платформа работает в Notion на телефоне, планшете и ноутбуке. Исключение: раздел \"Новая лексика\", для него нужен компьютер и аккаунт Google."}}, {"@type": "Question", "name": "Есть ли живые уроки?", "acceptedAnswer": {"@type": "Answer", "text": "Пока нет. Ты занимаешься в своём темпе, а вопросы о платформе задаёшь Тимуру в WhatsApp."}}, {"@type": "Question", "name": "Как оплатить из моей страны?", "acceptedAnswer": {"@type": "Answer", "text": "Россия: на lava.top выбери оплату в рублях, подойдёт карта российского банка или СБП. Казахстан: карты Kaspi, Halyk, Freedom или Apple Pay. Другие страны: карта, Apple Pay или PayPal. Не проходит? Напиши в WhatsApp."}}, {"@type": "Question", "name": "Как я получу доступ?", "acceptedAnswer": {"@type": "Answer", "text": "После оплаты на lava.top доступ приходит на почту. Письма нет? Проверь папку \"Спам\" и напиши Тимуру."}}, {"@type": "Question", "name": "Можно ли вернуть деньги?", "acceptedAnswer": {"@type": "Answer", "text": "По договору оферты услуга считается оказанной, когда доступ открыт. Поэтому сначала пройди бесплатный урок и посмотри экраны на этой странице."}}]}]}</script>
+<script>
+/* Прячем первый экран до старта анимации только там, где она включится */
+if(matchMedia('(min-width:900px) and (prefers-reduced-motion:no-preference)').matches){document.documentElement.classList.add('intro');setTimeout(function(){document.documentElement.classList.remove('intro')},3500)}
+</script>
+</head>
+<body>
+<a class="skip" href="#price">Перейти к цене</a>
+
+<main>
+<!-- 1. Первый экран -->
+<section class="hero" id="top">
+  <div class="hero__pane" aria-hidden="true"></div>
+  <a class="logo" href="#top" aria-label="Alterna, наверх"><img src="assets/img/favicon.svg" width="72" height="72" alt=""><b>ALTERNA</b></a>
+  <div class="hero__in">
+    <div class="hero__text">
+      <ul class="meta">
+        <li><b class="serif-g">A0-C1</b><span class="dot">уровни</span></li>
+        <li><b class="serif-g">5-10 МИН</b><span class="dot">в день</span></li>
+        <li><b class="serif-g">NOTION</b><span class="dot">формат</span></li>
+      </ul>
+      <p class="over"><span>Платформа для самообучения</span><i class="tag tag--grey">@timur_turkish</i></p>
+      <h1 class="h1"><span class="h1__serif">ТУРЕЦКИЙ</span> <span class="script h1__script" data-t="самостоятельно"><span>самостоятельно</span></span></h1>
+      <p class="hero__lead" data-lead><span>Готовый план <b>от первого слова до C1</b>.</span><span>Объясняем на русском просто, как конструктор</span></p>
+      <div class="buy">
+        <a class="btn" href="#price"><span class="btn__face">Получить доступ</span></a>
+        <p class="buy__side"><span>Доступ</span><b>навсегда</b></p>
+      </div>
+      <p class="by"><img src="assets/img/face.webp" width="112" height="112" alt=""><span><b>Тимур, автор.</b> Сам выучил турецкий с нуля до C1, 4 млн просмотров в Threads</span></p>
+    </div>
+    <div class="hero__pic">
+      <img class="ph ph--back" src="assets/img/phone-situ-480.webp" srcset="assets/img/phone-situ-480.webp 480w, assets/img/phone-situ.webp 766w" sizes="(max-width:899px) 40vw, 360px" width="766" height="1570" alt="Ситуации в Alterna: в аптеке, звонок в скорую, запись к врачу" fetchpriority="low">
+      <img class="ph ph--front" src="assets/img/phone-home-480.webp" srcset="assets/img/phone-home-480.webp 480w, assets/img/phone-home.webp 766w" sizes="(max-width:899px) 48vw, 420px" width="766" height="1570" alt="Главная Alterna для уровней A0-A2 на телефоне" fetchpriority="high">
+      <img class="hero__obj" src="assets/img/cay.webp" width="520" height="540" alt="Стакан турецкого чая на красном блюдце">
+    </div>
+  </div>
+</section>
+
+<!-- 2. Бесплатный PDF -->
+<section class="sec sec--pale pdfb" id="pdf" aria-labelledby="h-pdf">
+  <div class="wrap">
+    <div class="pdfb-box">
+      <div class="pdfb-tx">
+        <h2 class="h2" id="h-pdf"><span class="h2__serif">100 слов</span> <span class="script" data-t="в картинках"><span>в картинках</span></span></h2>
+        <p>Бесплатный PDF для телефона: рисунок, перевод и чтение русскими буквами к каждому слову</p>
+        <ul class="pdfb-li"><li>10 тем: дом, еда, город, здоровье, работа</li><li>Множественное число сразу рядом</li><li>Одна тема в день, и первая сотня твоя</li></ul>
+        <div class="pdfb-go"><a class="btn" href="https://stellasdeutsch-dev.github.io/timur-slova/pdf/100-slov.pdf" target="_blank" rel="noopener" data-goal="pdf"><span class="btn__face">Открыть PDF</span></a><a class="pdfb-dl" href="https://stellasdeutsch-dev.github.io/timur-slova/pdf/100-slov.pdf" download data-goal="pdf">Скачать, 3,6 МБ</a></div>
+      </div>
+      <a class="pdfb-fan" href="https://stellasdeutsch-dev.github.io/timur-slova/pdf/100-slov.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-goal="pdf"><img src="pdf/page-2.webp" width="580" height="1255" alt="" loading="lazy" decoding="async"><img src="pdf/page-3.webp" width="580" height="1255" alt="" loading="lazy" decoding="async"><img src="pdf/page-1.webp" width="580" height="1255" alt="" loading="lazy" decoding="async"></a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Узнаёшь себя? -->
+<section class="sec sec--white" id="problem">
+  <div class="wrap">
+    <h2 class="h2"><span class="h2__serif">Понимаешь турецкий,</span> <span class="script" data-t="а сказать не можешь?"><span>а сказать не можешь?</span></span></h2>
+    <ul class="tiles">
+      <li><i class="ico"><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM72,152a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm32,32a8,8,0,0,1-16,0V72a8,8,0,0,1,16,0Zm32-16a8,8,0,0,1-16,0V88a8,8,0,0,1,16,0Zm32-16a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm32,8a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0Z"/></svg></i><p><b>Живая речь сливается в шум</b>: учебник понятен, а турков не разобрать.</p></li>
+      <li><i class="ico"><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M165.78,224H208a16,16,0,0,0,16-16V170.35A8,8,0,0,0,212.94,163a23.37,23.37,0,0,1-8.94,1.77c-13.23,0-24-11.1-24-24.73s10.77-24.73,24-24.73a23.37,23.37,0,0,1,8.94,1.77A8,8,0,0,0,224,109.65V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36,36,0,0,0-72,0,35.36,35.36,0,0,0,.22,4H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36,36,0,0,0,0,72,35.36,35.36,0,0,0,4-.22V208a16,16,0,0,0,16,16h42.22"/></svg></i><p><b>Фраза не собирается</b>: слова знаешь, а собеседник уже ушёл.</p></li>
+      <li><i class="ico"><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M240,160a32,32,0,1,0-39.93,31,8,8,0,0,0-.07,1,32,32,0,0,1-32,32H144a32,32,0,0,1-32-32V151.48c31.47-4,56-31.47,56-64.31V40a8,8,0,0,0-8-8H136a8,8,0,0,0,0,16h16V87.17c0,26.58-21.25,48.49-47.36,48.83A48,48,0,0,1,56,88V48H72a8,8,0,0,0,0-16H48a8,8,0,0,0-8,8V88a64,64,0,0,0,56,63.49V192a48.05,48.05,0,0,0,48,48h24a48.05,48.05,0,0,0,48-48,8,8,0,0,0-.07-1A32,32,0,0,0,240,160Zm-32,8a8,8,0,1,1,8-8A8,8,0,0,1,208,168Z"/></svg></i><p><b>К врачу и в банк</b> приходится идти с переводчиком.</p></li>
+      <li><i class="ico"><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M212,76V72a44,44,0,0,0-74.86-31.31,3.93,3.93,0,0,0-1.14,2.8v88.72a4,4,0,0,0,6.2,3.33A47.67,47.67,0,0,1,167.68,128a8.18,8.18,0,0,1,8.31,7.58,8,8,0,0,1-8,8.42,32,32,0,0,0-32,32v33.88a4,4,0,0,0,1.49,3.12,47.92,47.92,0,0,0,74.21-17.16,4,4,0,0,0-4.49-5.56A68.06,68.06,0,0,1,192,192h-7.73a8.18,8.18,0,0,1-8.25-7.47,8,8,0,0,1,8-8.53h8a51.6,51.6,0,0,0,24-5.88v0A52,52,0,0,0,212,76Zm-12,36h-4a36,36,0,0,1-36-36V72a8,8,0,0,1,16,0v4a20,20,0,0,0,20,20h4a8,8,0,0,1,0,16ZM88,28A44.05,44.05,0,0,0,44,72v4a52,52,0,0,0-4,94.12h0A51.6,51.6,0,0,0,64,176h7.73A8.18,8.18,0,0,1,80,183.47,8,8,0,0,1,72,192H64a67.48,67.48,0,0,1-15.21-1.73,4,4,0,0,0-4.5,5.55A47.93,47.93,0,0,0,118.51,213a4,4,0,0,0,1.49-3.12V176a32,32,0,0,0-32-32,8,8,0,0,1-8-8.42A8.18,8.18,0,0,1,88.32,128a47.67,47.67,0,0,1,25.48,7.54,4,4,0,0,0,6.2-3.33V43.49a4,4,0,0,0-1.14-2.81A43.85,43.85,0,0,0,88,28Zm8,48a36,36,0,0,1-36,36H56a8,8,0,0,1,0-16h4A20,20,0,0,0,80,76V72a8,8,0,0,1,16,0Z"/></svg></i><p><b>Слова живут два дня</b>, потом учишь их заново.</p></li>
+      <li><i class="ico"><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M220,169.09l-92,53.65L36,169.09A8,8,0,0,0,28,182.91l96,56a8,8,0,0,0,8.06,0l96-56A8,8,0,1,0,220,169.09Z"/><path d="M220,121.09l-92,53.65L36,121.09A8,8,0,0,0,28,134.91l96,56a8,8,0,0,0,8.06,0l96-56A8,8,0,1,0,220,121.09Z"/><path d="M28,86.91l96,56a8,8,0,0,0,8.06,0l96-56a8,8,0,0,0,0-13.82l-96-56a8,8,0,0,0-8.06,0l-96,56a8,8,0,0,0,0,13.82Z"/></svg></i><p><b>Duolingo, YouTube, тетрадка</b> вперемешку, а прогресса не видно.</p></li>
+      <li><i class="ico"><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M160,129.89,175.06,160H144.94l6.36-12.7v0ZM224,48V208a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V48A16,16,0,0,1,48,32H208A16,16,0,0,1,224,48ZM207.16,188.42l-40-80a8,8,0,0,0-14.32,0L139.66,134.8a62.31,62.31,0,0,1-23.61-10A79.61,79.61,0,0,0,135.6,80H152a8,8,0,0,0,0-16H112V56a8,8,0,0,0-16,0v8H56a8,8,0,0,0,0,16h63.48a63.73,63.73,0,0,1-15.3,34.05,65.93,65.93,0,0,1-9-13.61,8,8,0,0,0-14.32,7.12,81.75,81.75,0,0,0,11.4,17.15A63.62,63.62,0,0,1,56,136a8,8,0,0,0,0,16,79.56,79.56,0,0,0,48.11-16.13,78.33,78.33,0,0,0,28.18,13.66l-19.45,38.89a8,8,0,0,0,14.32,7.16L136.94,176h46.12l9.78,19.58a8,8,0,1,0,14.32-7.16Z"/></svg></i><p><b>Турки слышат акцент</b> и сразу переходят на английский.</p></li>
+    </ul>
+    <div class="ask">
+      <p>Хотя бы один пункт про тебя?<br>Значит, ты по адресу.</p>
+      <a class="btn" href="#price"><span class="btn__face">Получить доступ</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Конструктор -->
+<section class="sec sec--pale lego" id="kak">
+  <div class="wrap">
+    <h2 class="h2"><span class="h2__serif">Турецкий собирается</span> <span class="script" data-t="как конструктор"><span>как конструктор</span></span></h2>
+    <p class="lego__lead">Обычно его учат кусочками, и слова не складываются в речь. А у турецкого слова есть корень, и к нему по очереди крепятся детали. <b>Нажимай на детали и смотри, как растёт фраза.</b></p>
+    <div class="lego__box" data-lego>
+      <div class="lego__pick" role="group" aria-label="Выбери фразу">
+        <button type="button" aria-pressed="true">Я не приду</button><button type="button" aria-pressed="false">С моими друзьями</button><button type="button" aria-pressed="false">Мы говорим</button>
+      </div>
+      <div class="lego__row"><button type="button" class="brick b0"><b lang="tr">gel</b><i>приходить</i></button><button type="button" class="brick b1"><b lang="tr">me</b><i>не</i></button><button type="button" class="brick b2"><b lang="tr">yeceğ</b><i>будущее</i></button><button type="button" class="brick b3"><b lang="tr">im</b><i>я</i></button></div>
+      <p class="lego__out" aria-live="polite"><b lang="tr">gelmeyeceğim</b><span>я не приду</span></p>
+    </div>
+    <ul class="lego__facts"><li><b>Читается как пишется</b>Выучишь алфавит и уже читаешь</li><li><b>Нет рода и артиклей</b>Запоминать род слова не придётся</li><li><b>Исключений почти нет</b>Правило работает и завтра</li></ul>
+  </div>
+</section>
+
+<!-- 5. Что внутри -->
+<section class="sec marble inside" id="inside">
+  <div class="wrap">
+    <h2 class="h2"><span class="h2__serif">Что внутри</span> <span class="script" data-t="платформы?"><span>платформы?</span></span></h2>
+    <div class="stage">
+      <div class="stage__pic">
+        <img class="fern fern--l" src="assets/img/frond.webp" width="628" height="464" alt="" loading="lazy">
+        <img class="fern fern--r" src="assets/img/frond.webp" width="628" height="464" alt="" loading="lazy">
+        <img class="podium" src="assets/img/podium.webp" width="1840" height="500" alt="" loading="lazy">
+        <img class="ph sp sp--l" src="assets/img/phone-themes-480.webp" srcset="assets/img/phone-themes-480.webp 480w, assets/img/phone-themes.webp 766w" sizes="(max-width:899px) 42vw, 300px" width="766" height="1570" alt="Темы лексики в Alterna: еда, ресторан, семья" loading="lazy">
+        <img class="ph sp sp--r" src="assets/img/phone-map-480.webp" srcset="assets/img/phone-map-480.webp 480w, assets/img/phone-map.webp 766w" sizes="(max-width:899px) 42vw, 300px" width="766" height="1570" alt="Дорожная карта A0-A1-A2 в Alterna" loading="lazy">
+      </div>
+      <ul class="cards">
+        <li class="card"><h3>План</h3><p>Дорожные карты A0-A2 и B1-C1 <b>по модулям</b>. Видно, что учить сегодня и что завтра.</p></li>
+        <li class="card"><h3>Грамматика</h3><p><b>128 гайдов</b> на русском: падежи, времена, суффиксы. Каждая тема с примерами.</p></li>
+        <li class="card"><h3>Лексика</h3><p><b>131 блок</b> по темам: рядом с фразой перевод и чтение кириллицей.</p></li>
+        <li class="card"><h3>Тренажёры</h3><p><b>109 интерактивных</b> заданий: слова, диалоги, аудирование.</p></li>
+        <li class="card"><h3>Разговор</h3><p><b>Готовые фразы</b>, слова-связки и роли для практики с Gemini и ChatGPT.</p></li>
+        <li class="card"><h3>Библиотека</h3><p><b>1716 фильмов, книг</b> и подкастов, разложенных по уровням.</p></li>
+      </ul>
+    </div>
+  </div>
+  <a class="btn btn--edge" href="#price"><span class="btn__face">Получить доступ</span></a>
+</section>
+
+<!-- 6. Под твою цель -->
+<section class="sec sec--pale exams goals" id="goals">
+  <div class="wrap split">
+    <div class="split__text">
+      <h2 class="h2 h2--left"><span class="script" data-t="Зачем тебе"><span>Зачем тебе</span></span> <span class="h2__serif">турецкий?</span></h2>
+      <ul class="aim">
+        <li class="is-on"><button type="button" id="g0" aria-expanded="true" aria-controls="gp0">Живу в Турции</button><div id="gp0" class="aim__p"><p>Врач, аптека, касса, возврат, запись по телефону. Решаешь дела без переводчика.</p></div></li>
+        <li><button type="button" id="g1" aria-expanded="false" aria-controls="gp1">Смотрю сериалы</button><div id="gp1" class="aim__p"><p>Живые фразы и слова-связки, фильмы и мультфильмы под твой уровень. Субтитры нужны всё реже.</p></div></li>
+        <li><button type="button" id="g2" aria-expanded="false" aria-controls="gp2">Семья и партнёр</button><div id="gp2" class="aim__p"><p>Темы про семью, дом, еду и характер. За общим столом ты участвуешь в разговоре.</p></div></li>
+        <li><button type="button" id="g3" aria-expanded="false" aria-controls="gp3">Работа</button><div id="gp3" class="aim__p"><p>36 гайдов: поиск, собеседование, общение с коллегами и клиентами.</p></div></li>
+        <li><button type="button" id="g4" aria-expanded="false" aria-controls="gp4">Экзамен</button><div id="gp4" class="aim__p"><p>32 блока к TÖMER и TYS от A1 до C1: формат, образцы заданий, типичные ошибки.</p></div></li>
+        <li><button type="button" id="g5" aria-expanded="false" aria-controls="gp5">Говорю на казахском, узбекском, кыргызском</button><div id="gp5" class="aim__p"><p>Гармония гласных и порядок слов уже знакомы. Тимур сам казах и показывает, где языки совпадают.</p></div></li>
+      </ul>
+    </div>
+    <div class="split__pic">
+      <span class="split__bg" aria-hidden="true"></span>
+      <div class="mac"><div class="mac__scr"><img src="assets/img/desk-situ.webp" width="1100" height="688" alt="Раздел ситуаций Alterna: больница, аптека, покупки и сервис" loading="lazy"><img src="assets/img/desk-home.webp" width="1100" height="688" alt="Главная Alterna с подборкой: Ютуб, мультфильмы, подкасты" loading="lazy"><img src="assets/img/desk-themes.webp" width="1100" height="688" alt="Темы лексики Alterna: еда, ресторан, семья, дом" loading="lazy"><img src="assets/img/desk-work.webp" width="1100" height="688" alt="Раздел Alterna: услуги, работа, документы, госорганы" loading="lazy"><img src="assets/img/desk-exam.webp" width="1100" height="688" alt="Дорожная карта Alterna: сроки, словарный запас, тесты и экзамены" loading="lazy"><img src="assets/img/desk-levels.webp" width="1100" height="688" alt="Модули уровня A0 в Alterna: звуки, гармония гласных, первые предложения" loading="lazy"></div><img class="mac__f" src="assets/img/mac-frame.webp" width="1300" height="816" alt="" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Как проходит обучение, закреплённая сцена -->
+<section class="prog" id="path">
+  <div class="prog__pin">
+    <div class="wrap">
+      <h2 class="prog__title">Как проходит обучение</h2>
+      <div class="tabs" role="tablist" aria-label="Этапы обучения">
+        <button class="tab is-on" role="tab" id="t0" aria-controls="s0" aria-selected="true">Старт</button>
+        <button class="tab" role="tab" id="t1" aria-controls="s1" aria-selected="false" tabindex="-1">План</button>
+        <button class="tab" role="tab" id="t2" aria-controls="s2" aria-selected="false" tabindex="-1">Грамматика</button>
+        <button class="tab" role="tab" id="t3" aria-controls="s3" aria-selected="false" tabindex="-1">Слова</button>
+        <button class="tab" role="tab" id="t4" aria-controls="s4" aria-selected="false" tabindex="-1">Разговор</button>
+      </div>
+      <div class="sheet">
+        <div class="sheet__phone" aria-hidden="true">
+          <div class="scr">
+            <img src="assets/img/screen-start.webp" width="600" height="1293" alt="" loading="lazy">
+            <img src="assets/img/screen-map.webp" width="600" height="1293" alt="" loading="lazy">
+            <img src="assets/img/screen-cases.webp" width="600" height="1293" alt="" loading="lazy">
+            <img src="assets/img/screen-themes.webp" width="600" height="1293" alt="" loading="lazy">
+            <img src="assets/img/screen-talk.webp" width="600" height="1293" alt="" loading="lazy">
+          </div>
+          <img class="frame" src="assets/img/phone-frame.webp" width="640" height="1312" alt="" loading="lazy">
+        </div>
+        <div class="steps">
+          <article class="step is-on" role="tabpanel" id="s0" aria-labelledby="t0">
+            <div class="step__do"><h3>Тест уровня</h3><p class="cap">Что делаешь:</p>
+              <ol><li>Открываешь страницу <b>"Начни здесь"</b></li><li>Проходишь тест от A0 до C1</li><li>Начинаешь с нуля? Тест можно пропустить</li></ol></div>
+            <div class="res"><span class="res__tab">Результат</span><ul><li>Знаешь, с какого модуля идти</li><li>Первые шаги собраны на одной странице</li></ul></div>
+          </article>
+          <article class="step" role="tabpanel" id="s1" aria-labelledby="t1">
+            <div class="step__do"><h3>Дорожная карта</h3><p class="cap">Что делаешь:</p>
+              <ol><li>Открываешь <b>свой модуль</b></li><li>Проходишь темы по ссылкам сверху вниз</li><li>Отмечаешь галочкой то, что уже умеешь</li></ol></div>
+            <div class="res"><span class="res__tab">Результат</span><ul><li>Каждый день ясно, что учить</li><li>После перерыва продолжаешь с того же места</li></ul></div>
+          </article>
+          <article class="step" role="tabpanel" id="s2" aria-labelledby="t2">
+            <div class="step__do"><h3>Корень и детали</h3><p class="cap">Что делаешь:</p>
+              <ol><li>Читаешь гайд по <b>одной теме</b></li><li>Смотришь примеры с переводом</li><li>Закрепляешь в тренажёре</li></ol></div>
+            <div class="res"><span class="res__tab">Результат</span><ul><li>Длинное слово разбираешь по частям</li><li>58 гайдов для A1-A2, 70 для B1-C1</li></ul></div>
+          </article>
+          <article class="step" role="tabpanel" id="s3" aria-labelledby="t3">
+            <div class="step__do"><h3>Слова на каждый день</h3><p class="cap">Что делаешь:</p>
+              <ol><li>Берёшь тему: <b>еда, семья, ресторан</b></li><li>Читаешь фразу, рядом чтение кириллицей</li><li>Повторяешь на карточках 5-10 минут</li></ol></div>
+            <div class="res"><span class="res__tab">Результат</span><ul><li>Карточки возвращают слово, пока оно не запомнится</li><li>Занятие помещается в дорогу или перерыв</li></ul></div>
+          </article>
+          <article class="step" role="tabpanel" id="s4" aria-labelledby="t4">
+            <div class="step__do"><h3>Выход в речь</h3><p class="cap">Что делаешь:</p>
+              <ol><li>Учишь фразы целиком: <b>bence öyle değil</b></li><li>Добавляешь связки yani, şey, aslında</li><li>Репетируешь по ролям с Gemini или ChatGPT</li></ol></div>
+            <div class="res"><span class="res__tab">Результат</span><ul><li>Отвечаешь сразу целой фразой</li><li>Ошибаться можно, пока репетируешь</li></ul></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Маршрут по уровням -->
+<section class="sec sec--white" id="levels">
+  <div class="wrap">
+    <h2 class="h2"><span class="h2__serif">Шесть уровней,</span> <span class="script" data-t="один маршрут"><span>один маршрут</span></span></h2>
+    <ol class="lv">
+      <li><h3>A0</h3><p class="lv__do">Читаю и представляюсь</p><p class="lv__t"><b>4 недели</b>200 слов</p></li>
+      <li><h3>A1</h3><p class="lv__do">Справляюсь в магазине и кафе</p><p class="lv__t"><b>11 недель</b>700 слов</p></li>
+      <li><h3>A2</h3><p class="lv__do">Говорю о прошлом и планах</p><p class="lv__t"><b>12 недель</b>1500 слов</p></li>
+      <li><h3>B1</h3><p class="lv__do">Говорю о быте и работе</p><p class="lv__t"><b>3-4 месяца</b>3000 слов</p></li>
+      <li><h3>B2</h3><p class="lv__do">Спорю и смотрю сериалы</p><p class="lv__t"><b>4-5 месяцев</b>5000 слов</p></li>
+      <li><h3>C1</h3><p class="lv__do">Учусь и работаю на турецком</p><p class="lv__t"><b>5-6 месяцев</b>8000+ слов</p></li>
+    </ol>
+    <p class="note note--c">Сроки из дорожных карт Alterna: 5 занятий в неделю по 45-60 минут. Занимаешься по 5-10 минут в день? Выйдет дольше, порядок останется.</p>
+  </div>
+</section>
+
+<!-- 9. Цифры -->
+<section class="sec marble nums" id="numbers">
+  <span class="slab" aria-hidden="true"></span>
+  <div class="wrap nums__in">
+    <div>
+      <h2 class="h2 h2--left"><span class="h2__serif">Платформа</span> <span class="script" data-t="в цифрах"><span>в цифрах</span></span></h2>
+      <dl class="stats">
+        <div><dt>гайдов по грамматике</dt><dd><span class="cnt" data-to="128">128</span></dd></div>
+        <div><dt>блок лексики по темам</dt><dd><span class="cnt" data-to="131">131</span></dd></div>
+        <div><dt>интерактивных тренажёров</dt><dd><span class="cnt" data-to="109">109</span></dd></div>
+        <div><dt>фильмов, книг и подкастов</dt><dd><span class="cnt" data-to="1716">1716</span></dd></div>
+      </dl>
+      <p class="note">А ещё 36 гайдов для работы и 32 блока к экзаменам от A1 до C1.</p>
+    </div>
+    <img class="nums__mac" src="assets/img/mac-home-900.webp" srcset="assets/img/mac-home-900.webp 900w, assets/img/mac-home.webp 1600w" sizes="(max-width:899px) 94vw, 780px" width="1600" height="1004" alt="Главная Alterna для уровней A0-A2 на ноутбуке" loading="lazy">
+  </div>
+</section>
+
+<!-- 10. Бесплатный урок -->
+<section class="sec sec--pale" id="lesson">
+  <div class="wrap less">
+    <div class="less__pic" aria-hidden="true">
+      <div class="less__ph"><img src="assets/img/screen-lesson.webp" width="706" height="1522" alt="" loading="lazy"><img class="frame" src="assets/img/phone-frame.webp" width="640" height="1312" alt="" loading="lazy"></div>
+      <p class="say say--a"><b lang="tr">Çıkış nerede?</b>Где выход?</p>
+      <p class="say say--b"><b lang="tr">Bir daha, lütfen.</b>Ещё раз, пожалуйста.</p>
+      <p class="say say--c"><b lang="tr">Teşekkürler.</b>Спасибо.</p>
+    </div>
+    <div class="less__text">
+      <h2 class="h2 h2--left"><span class="h2__serif">Первый урок</span> <span class="script" data-t="бесплатно"><span>бесплатно</span></span></h2>
+      <p>Самолёт сел в Стамбуле, а ты не знаешь ни одного слова. Через 5 минут здороваешься, спрашиваешь дорогу и просишь повторить.</p>
+      <ul class="dots"><li><b>11 фраз и слов</b> с озвучкой</li><li><b>4 задания</b>, диалог и мини-тест</li><li>Без регистрации и карты</li></ul>
+      <a class="btn" href="https://stellasdeutsch-dev.github.io/alterna-guides/d.a1.01/" target="_blank" rel="noopener" data-lesson data-goal="lesson"><span class="btn__face">Пройти урок</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Отзывы -->
+<section class="sec sec--white reviews" id="reviews">
+  <div class="wrap reviews__head">
+    <h2 class="h2"><span class="h2__serif">Что пишут</span> <span class="script" data-t="ученики"><span>ученики</span></span></h2>
+  </div>
+  <div class="tape" tabindex="0" role="region" aria-label="Отзывы учеников, листай вбок">
+    <div class="tape__row">
+      <div class="tape__col" style="--w:350px"><figure><img src="assets/reviews/r01.webp" width="520" height="460" alt="Отзыв: понимала турецкий на слух, теперь разбирает грамматику, и вести диалоги стало легче" loading="lazy" draggable="false"></figure></div>
+      <div class="tape__col" style="--w:440px"><figure><img src="assets/reviews/r07.webp" width="570" height="272" alt="Отзыв: материалы распределены по уровням, объяснения понятные и с примерами" loading="lazy" draggable="false"></figure><figure><img src="assets/reviews/r09.webp" width="577" height="228" alt="Отзыв: лучший старт в турецкий с нуля, курс чёткий и структурированный" loading="lazy" draggable="false"></figure></div>
+      <div class="tape__col" style="--w:350px"><figure><img src="assets/reviews/r02.webp" width="520" height="697" alt="Отзыв: материалы отлично подходят и к занятиям с репетитором, и для самостоятельной учёбы" loading="lazy" draggable="false"></figure></div>
+      <div class="tape__col" style="--w:470px"><figure><img src="assets/reviews/r08.webp" width="615" height="452" alt="Отзыв: здесь видны и скорость, и результат, и удовольствие от процесса" loading="lazy" draggable="false"></figure><figure><img src="assets/reviews/r10.webp" width="978" height="279" alt="Отзыв: каждый день узнаёт что-то новое, уроки в интересном формате" loading="lazy" draggable="false"></figure></div>
+      <div class="tape__col" style="--w:350px"><figure><img src="assets/reviews/r03.webp" width="520" height="652" alt="Отзыв: на платформе есть и лексика, и грамматика, и практика чтения, слушания, речи и письма" loading="lazy" draggable="false"></figure></div>
+    </div>
+  </div>
+  <div class="tape__nav"><button type="button" data-tape="-1" aria-label="Назад"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M168.49,199.51a12,12,0,0,1-17,17l-80-80a12,12,0,0,1,0-17l80-80a12,12,0,0,1,17,17L97,128Z"/></svg></button><button type="button" data-tape="1" aria-label="Дальше"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M184.49,136.49l-80,80a12,12,0,0,1-17-17L159,128,87.51,56.49a12,12,0,1,1,17-17l80,80A12,12,0,0,1,184.49,136.49Z"/></svg></button></div>
+</section>
+
+
+<!-- 12. Автор -->
+<section class="sec marble" id="author">
+  <div class="wrap">
+    <div class="who">
+      <div class="who__pic"><img src="assets/img/author.webp" width="720" height="960" alt="Тимур, автор Alterna, на набережной Антальи" loading="lazy"><img class="cert" src="assets/img/cert.webp" width="900" height="624" alt="Сертификат Тимура по турецкому языку, уровень C1" loading="lazy"></div>
+      <div class="who__text">
+        <h2 class="h2 h2--left"><span class="h2__serif">Привет, я</span> <span class="script" data-t="Тимур"><span>Тимур</span></span></h2>
+        <p class="who__say">Я из Казахстана, живу и учусь в Анталье. Турецкий начинал с нуля и дошёл до C1. Тоже забывал слова, путался в суффиксах и молчал, когда турки говорили быстро. Всё, что мне помогло, я собрал в Alterna.</p>
+        <ul class="dots"><li>Сертификат <b>уровня C1</b></li><li><b>4 млн просмотров</b> в Threads</li><li><b>2,5 тыс.</b> человек читают Telegram-канал</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13. Цена -->
+<section class="sec sec--pale price" id="price">
+  <div class="wrap">
+    <h2 class="h2"><span class="h2__serif">Один платёж,</span> <span class="script" data-t="весь путь"><span>весь путь</span></span></h2>
+    <div class="plans plans--2">
+      <article class="plan">
+        <i class="plan__ico"><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M205.41,159.07a60.9,60.9,0,0,1-31.83,8.86,71.71,71.71,0,0,1-27.36-5.66A55.55,55.55,0,0,0,136,194.51V224a8,8,0,0,1-8.53,8,8.18,8.18,0,0,1-7.47-8.25V211.31L81.38,172.69A52.5,52.5,0,0,1,63.44,176a45.82,45.82,0,0,1-23.92-6.67C17.73,156.09,6,125.62,8.27,87.79a8,8,0,0,1,7.52-7.52c37.83-2.23,68.3,9.46,81.5,31.25A46,46,0,0,1,103.74,140a4,4,0,0,1-6.89,2.43l-19.2-20.1a8,8,0,0,0-11.31,11.31l53.88,55.25c.06-.78.13-1.56.21-2.33a68.56,68.56,0,0,1,18.64-39.46l50.59-53.46a8,8,0,0,0-11.31-11.32l-49,51.82a4,4,0,0,1-6.78-1.74c-4.74-17.48-2.65-34.88,6.4-49.82,17.86-29.48,59.42-45.26,111.18-42.22a8,8,0,0,1,7.52,7.52C250.67,99.65,234.89,141.21,205.41,159.07Z"/></svg></i>
+        <h3>A0-A2</h3><p class="plan__for">Начинаю с нуля или почти с нуля</p>
+        <ul class="dots"><li>Дорожная карта на 27 недель</li><li>58 гайдов: от алфавита до падежей и времён</li><li>Слова с переводом и чтением кириллицей</li><li>Врач, аптека, магазин, касса</li><li>Контрольная точка после каждого уровня</li></ul>
+      </article>
+      <article class="plan">
+        <i class="plan__ico"><svg aria-hidden="true" viewBox="0 0 256 256" fill="currentColor"><path d="M176,207.24a119,119,0,0,0,16-7.73V240a8,8,0,0,1-16,0Zm11.76-88.43-56-29.87a8,8,0,0,0-7.52,14.12L171,128l17-9.06Zm64-29.87-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V130.67L171,128l-43,22.93L43.83,106l0,0L25,96,128,41.07,231,96l-18.78,10-.06,0L188,118.94a8,8,0,0,1,4,6.93v73.64a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12Z"/></svg></i>
+        <h3>B1-C1</h3><p class="plan__for">База есть, хочу говорить свободно</p>
+        <ul class="dots"><li>Дорожная карта по модулям</li><li>70 гайдов по грамматике</li><li>36 гайдов для работы</li><li>Чтение, слушание, разговор, письмо</li><li>Таблица прогресса по темам</li></ul>
+      </article>
+    </div>
+    <div class="pay">
+      <div class="pay__text"><h3>Обе части в одном доступе</h3><ul><li>131 блок лексики и 109 тренажёров</li><li>32 блока к экзаменам от A1 до C1</li><li>1716 фильмов, книг и подкастов</li><li>Доступ навсегда, обновления бесплатно</li></ul></div>
+      <div class="pay__box">
+        <p class="sum" data-price>30 €</p>
+        <p class="sum__for">один раз за весь путь A0-C1</p>
+        <a class="btn btn--full" data-buy data-goal="buy" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener"><span class="btn__face">Купить A0-C1</span></a>
+        <p class="after">Карты России и СБП, Kaspi, Halyk, Freedom, Apple Pay, PayPal. Доступ приходит на почту.</p>
+        <p class="after"><a href="https://docs.google.com/document/d/1Cqd_cRXItySNCJ6avrhWWzH2eskAl4A3aVYJxl9Hz5k/edit?usp=sharing" target="_blank" rel="noopener">Договор оферты</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 14. Вопросы -->
+<section class="sec sec--white faq" id="faq">
+  <div class="wrap wrap--s">
+    <h2 class="h2"><span class="h2__serif">Частые</span> <span class="script" data-t="вопросы"><span>вопросы</span></span></h2>
+    <div class="qa">
+      <details open><summary>Я совсем не знаю турецкий. Мне подойдёт?</summary><p>Да. Начинаешь с A0: звуки, гармония гласных, первые предложения о себе. Тест на уровень в этом случае не нужен.</p></details>
+      <details><summary>Сколько времени нужно в день?</summary><p>Начать можно с 5-10 минут: хватит на карточки и одну небольшую тему. Сроки в дорожной карте посчитаны для 5 занятий в неделю по 45-60 минут. Занимаешься меньше, срок растянется, порядок останется.</p></details>
+      <details><summary>Мне за 40, память уже не та</summary><p>Карточки сами возвращают слово, пока оно не запомнится. Заниматься понемногу каждый день легче, чем три часа подряд раз в неделю.</p></details>
+      <details><summary>Я уже бросала турецкий</summary><p>Перерыв ничего не обнуляет. Повторяешь слова на карточках и возвращаешься к последнему модулю. Доступ не сгорает.</p></details>
+      <details><summary>Зачем платить, если всё есть на YouTube?</summary><p>На YouTube есть кусочки. Здесь порядок: что учить сегодня, что завтра, плюс повторение и тесты.</p></details>
+      <details><summary>Это подписка?</summary><p>Нет. Платишь один раз, доступ остаётся навсегда. Обновления бесплатно.</p></details>
+      <details><summary>Можно с телефона?</summary><p>Да. Платформа работает в Notion на телефоне, планшете и ноутбуке. Исключение: раздел "Новая лексика", для него нужен компьютер и аккаунт Google.</p></details>
+      <details><summary>Есть ли живые уроки?</summary><p>Пока нет. Ты занимаешься в своём темпе, а вопросы о платформе задаёшь <a href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">Тимуру в WhatsApp</a>.</p></details>
+      <details><summary>Как оплатить из моей страны?</summary><p>Россия: на lava.top выбери оплату в рублях, подойдёт карта российского банка или СБП. Казахстан: карты Kaspi, Halyk, Freedom или Apple Pay. Другие страны: карта, Apple Pay или PayPal. Не проходит? <a href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">Напиши в WhatsApp</a>.</p></details>
+      <details><summary>Как я получу доступ?</summary><p>После оплаты на lava.top доступ приходит на почту. Письма нет? Проверь папку "Спам" и напиши Тимуру.</p></details>
+      <details><summary>Можно ли вернуть деньги?</summary><p>По <a href="https://docs.google.com/document/d/1Cqd_cRXItySNCJ6avrhWWzH2eskAl4A3aVYJxl9Hz5k/edit?usp=sharing" target="_blank" rel="noopener">договору оферты</a> услуга считается оказанной, когда доступ открыт. Поэтому сначала пройди бесплатный урок и посмотри экраны на этой странице.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 15. Финал -->
+<section class="sec sec--pale last" id="start">
+  <div class="wrap">
+    <div class="banner">
+      <div class="banner__text">
+        <h2>ПЕРВЫЙ ШАГ</h2>
+        <ul><li>Тест покажет твой уровень</li><li>Карта даст план на неделю</li><li>Первая тема займёт 5-10 минут</li></ul>
+      </div>
+      <img class="banner__pic" src="assets/img/ipad.webp" width="702" height="916" alt="Главная Alterna на планшете" loading="lazy">
+      <div class="banner__box"><b>A0-C1</b><a class="btn btn--full" href="#price"><span class="btn__face">Получить доступ</span></a><p>Открой карту и начни сегодня</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="logo logo--foot" href="#top" aria-label="Alterna, наверх"><img src="assets/img/favicon.svg" width="72" height="72" alt="" loading="lazy"><b>ALTERNA</b></a>
+    <nav aria-label="Документы и контакты">
+      <a href="https://docs.google.com/document/d/1Cqd_cRXItySNCJ6avrhWWzH2eskAl4A3aVYJxl9Hz5k/edit?usp=sharing" target="_blank" rel="noopener">Договор оферты</a>
+      <a href="https://t.me/timur_turkish" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener" data-goal="ask">WhatsApp</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/vendor/gsap.min.js" defer></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/vendor/SplitText.min.js" defer></script>
+<script src="assets/js/vendor/lenis.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
