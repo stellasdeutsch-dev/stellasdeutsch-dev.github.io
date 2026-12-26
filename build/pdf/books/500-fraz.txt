@@ -1,0 +1,525 @@
+# 👋|Знакомство|первые слова|Знакомство
+Hallo, ich heiße Anna.|Привет, меня зовут Анна
+Freut mich, Sie kennenzulernen.|Приятно с Вами познакомиться
+Wie heißt du?|Как тебя зовут?
+Woher kommen Sie?|Откуда Вы?
+Ich komme aus Kasachstan.|Я из Казахстана
+Wo wohnst du?|Где ты живешь?
+Ich wohne seit einem Jahr hier.|Я живу здесь уже год
+Was machen Sie beruflich?|Кем Вы работаете?
+Ich lerne seit drei Monaten Deutsch.|Я учу немецкий три месяца
+Welche Sprachen sprichst du?|На каких языках ты говоришь?
+Wie alt bist du?|Сколько тебе лет?
+Bist du verheiratet?|Ты женат? Ты замужем?
+Ich habe zwei Kinder.|У меня двое детей
+Das ist mein Bruder.|Это мой брат
+Können wir uns duzen?|Можем перейти на ты?
+Wie schreibt man das?|Как это пишется?
+Bist du zum ersten Mal hier?|Ты здесь впервые?
+Hast du Instagram?|У тебя есть Instagram?
+Gibst du mir deine Nummer?|Дашь мне свой номер?
+Es war schön, dich kennenzulernen.|Приятно было познакомиться
+# 💬|Легкий разговор|о погоде и делах|Легкий разговор
+Wie geht es Ihnen?|Как Ваши дела?
+Mir geht es gut, danke. Und dir?|Хорошо, спасибо. А у тебя?
+Es geht so.|Так себе
+Was gibt's Neues?|Что нового?
+Nichts Besonderes.|Ничего особенного
+Lange nicht gesehen!|Давно не виделись!
+Wie war dein Wochenende?|Как прошли выходные?
+Ich war die ganze Zeit zu Hause.|Я все время был(а) дома
+Was machst du gerade?|Что ты сейчас делаешь?
+Heute ist es richtig kalt.|Сегодня очень холодно
+Schönes Wetter heute, oder?|Хорошая сегодня погода, да?
+Es soll morgen regnen.|Завтра обещают дождь
+Was machst du in deiner Freizeit?|Чем занимаешься в свободное время?
+Ich höre gern Musik.|Я люблю слушать музыку
+Das klingt interessant.|Звучит интересно
+Echt? Erzähl mal!|Правда? Расскажи!
+Ach so, jetzt verstehe ich.|А, теперь понимаю
+Ich muss jetzt leider los.|Мне, к сожалению, пора
+Grüß deine Familie von mir.|Передай привет семье
+Bis zum nächsten Mal!|До следующего раза!
+# 🙏|Вежливость|просьбы и извинения|Вежливость
+Entschuldigung, darf ich kurz stören?|Извините, можно Вас на минуту?
+Könnten Sie mir bitte helfen?|Не могли бы Вы мне помочь?
+Darf ich Sie etwas fragen?|Можно Вас кое о чем спросить?
+Vielen Dank für Ihre Hilfe.|Большое спасибо за помощь
+Gern geschehen.|Не за что, рад(а) помочь
+Kein Problem.|Без проблем
+Es tut mir leid.|Мне очень жаль
+Das war keine Absicht.|Это вышло случайно
+Entschuldigen Sie die Verspätung.|Извините за опоздание
+Das macht nichts.|Ничего страшного
+Ist hier noch frei?|Здесь свободно?
+Darf ich mal vorbei?|Можно пройти?
+Nach Ihnen, bitte.|После Вас, пожалуйста
+Einen Moment, bitte.|Одну минуту, пожалуйста
+Können Sie kurz darauf aufpassen?|Присмотрите за этим минутку?
+Stört es Sie, wenn ich das Fenster öffne?|Не против, если я открою окно?
+Das ist sehr nett von Ihnen.|Это очень мило с Вашей стороны
+Nein danke, das ist nicht nötig.|Нет, спасибо, не нужно
+Ich wünsche Ihnen einen schönen Tag.|Желаю Вам хорошего дня
+Danke, gleichfalls!|Спасибо, и Вам того же!
+# 🤔|Когда не понял|спокойно переспросить|Не понял(а)
+Wie bitte?|Простите, что?
+Ich verstehe Sie leider nicht.|Я Вас, к сожалению, не понимаю
+Können Sie das bitte wiederholen?|Повторите это, пожалуйста
+Bitte sprechen Sie etwas langsamer.|Говорите, пожалуйста, помедленнее
+Mein Deutsch ist noch nicht so gut.|Мой немецкий пока не очень хорош
+Was bedeutet das?|Что это значит?
+Wie sagt man das auf Deutsch?|Как это сказать по-немецки?
+Können Sie das bitte aufschreiben?|Запишите это, пожалуйста
+Können Sie das einfacher erklären?|Можете объяснить проще?
+Meinen Sie heute oder morgen?|Вы имеете в виду сегодня или завтра?
+Habe ich das richtig verstanden?|Я правильно понял(а)?
+Ich habe nur die Hälfte verstanden.|Я понял(а) только половину
+Mir fehlt gerade das Wort.|Не могу подобрать слово
+Wie spricht man das aus?|Как это произносится?
+Können Sie mich bitte korrigieren?|Поправляйте меня, пожалуйста
+Sprechen Sie Englisch oder Russisch?|Вы говорите по-английски или по-русски?
+Bitte noch einmal von vorne.|Еще раз с начала, пожалуйста
+Moment, ich schaue kurz nach.|Минутку, сейчас посмотрю
+Jetzt habe ich es verstanden.|Теперь я понял(а)
+Danke für Ihre Geduld.|Спасибо за терпение
+# ☕|В кафе|кофе и пирог|Кафе
+Ich hätte gern einen Kaffee.|Мне, пожалуйста, кофе
+Einen Cappuccino zum Mitnehmen, bitte.|Капучино с собой, пожалуйста
+Zum Hieressen oder zum Mitnehmen?|Здесь или с собой?
+Mit Hafermilch, bitte.|На овсяном молоке, пожалуйста
+Ohne Zucker, bitte.|Без сахара, пожалуйста
+Was für Kuchen haben Sie heute?|Какие пироги есть сегодня?
+Ich nehme ein Stück Apfelkuchen.|Я возьму кусочек яблочного пирога
+Haben Sie auch Tee?|А чай у Вас есть?
+Ein Glas Leitungswasser, bitte.|Стакан воды из-под крана, пожалуйста
+Können wir draußen sitzen?|Можно сесть на улице?
+Ist dieser Tisch frei?|Этот столик свободен?
+Wo kann ich hier bestellen?|Где здесь можно заказать?
+Bringen Sie mir noch einen, bitte.|Принесите мне еще один, пожалуйста
+Gibt es hier WLAN?|Здесь есть Wi-Fi?
+Wie lautet das Passwort?|Какой пароль?
+Gibt es hier eine Steckdose?|Здесь есть розетка?
+Wo ist die Toilette, bitte?|Подскажите, где туалет?
+Der Kaffee schmeckt sehr gut.|Кофе очень вкусный
+Ich lade dich ein.|Я угощаю
+Kann ich mit Karte zahlen?|Можно оплатить картой?
+# 🍽️|В ресторане|от брони до счета|Ресторан
+Ich möchte einen Tisch reservieren.|Я хочу забронировать столик
+Für zwei Personen um 19 Uhr.|На двоих на 19:00
+Ich habe auf den Namen Kim reserviert.|У меня бронь на имя Ким
+Die Speisekarte, bitte.|Меню, пожалуйста
+Was können Sie empfehlen?|Что Вы посоветуете?
+Haben Sie vegetarische Gerichte?|Есть вегетарианские блюда?
+Ist da Schweinefleisch drin?|Там есть свинина?
+Ich habe eine Nussallergie.|У меня аллергия на орехи
+Ich nehme die Suppe des Tages.|Я возьму суп дня
+Für mich das Gleiche, bitte.|Мне то же самое, пожалуйста
+Bitte nicht so scharf.|Не слишком остро, пожалуйста
+Was möchten Sie trinken?|Что будете пить?
+Wir haben noch nicht gewählt.|Мы еще не выбрали
+Guten Appetit!|Приятного аппетита!
+Entschuldigung, das habe ich nicht bestellt.|Извините, я это не заказывал(а)
+Das Essen ist leider kalt.|Еда, к сожалению, холодная
+Könnten wir noch etwas Brot haben?|Можно нам еще хлеба?
+Die Rechnung, bitte.|Счет, пожалуйста
+Zusammen oder getrennt?|Вместе или раздельно?
+Stimmt so.|Сдачи не надо
+# 🛒|В супермаркете|касса и полки|Супермаркет
+Wo finde ich die Milch?|Где найти молоко?
+Haben Sie frisches Brot?|Есть свежий хлеб?
+Ich suche glutenfreie Nudeln.|Я ищу макароны без глютена
+Was kostet ein Kilo Tomaten?|Сколько стоит килограмм помидоров?
+Ist das im Angebot?|Это по акции?
+Ich hätte gern 200 Gramm Käse.|Мне 200 граммов сыра, пожалуйста
+Am Stück oder geschnitten?|Куском или нарезать?
+Darf es sonst noch etwas sein?|Что-нибудь еще?
+Danke, das ist alles.|Спасибо, это все
+Wo ist die Kasse?|Где касса?
+Stehen Sie auch an?|Вы тоже в очереди?
+Möchten Sie vor? Sie haben nur ein Teil.|Пройдете вперед? У Вас одна вещь
+Haben Sie eine Tüte für mich?|У Вас найдется пакет?
+Brauchen Sie den Kassenbon?|Вам нужен чек?
+Ja, den Bon bitte.|Да, чек, пожалуйста
+Ich zahle bar.|Я плачу наличными
+Können Sie 50 Euro wechseln?|Можете разменять 50 евро?
+Wo ist der Pfandautomat?|Где автомат для сдачи бутылок?
+Der Preis stimmt nicht.|Цена не сходится
+Wie lange haben Sie heute geöffnet?|До скольки Вы сегодня открыты?
+# 👗|Одежда и покупки|примерить и вернуть|Одежда
+Ich schaue mich nur um, danke.|Я просто смотрю, спасибо
+Kann ich das anprobieren?|Можно это примерить?
+Wo sind die Umkleidekabinen?|Где примерочные?
+Haben Sie das in Größe M?|Это есть в размере M?
+Das ist mir zu groß.|Мне это велико
+Das ist mir zu eng.|Мне это тесно
+Gibt es das auch in Schwarz?|А в черном цвете это есть?
+Wie steht mir das?|Как мне это?
+Das steht dir super!|Тебе очень идет!
+Welche Schuhgröße haben Sie?|Какой у Вас размер обуви?
+Was kostet diese Jacke?|Сколько стоит эта куртка?
+Das ist mir zu teuer.|Для меня это дорого
+Gibt es einen Rabatt?|Есть скидка?
+Ich nehme es.|Я беру
+Ich überlege es mir noch.|Я еще подумаю
+Können Sie es als Geschenk einpacken?|Можете завернуть в подарок?
+Ich möchte das umtauschen.|Я хочу это обменять
+Kann ich das zurückgeben?|Можно это вернуть?
+Der Reißverschluss ist kaputt.|Молния сломана
+Hier ist der Kassenbon.|Вот чек
+# 🗺️|В городе|спросить дорогу|Город
+Entschuldigung, wo ist der Bahnhof?|Извините, где вокзал?
+Wie komme ich zum Zentrum?|Как добраться до центра?
+Ist es weit von hier?|Это далеко отсюда?
+Kann man zu Fuß gehen?|Можно дойти пешком?
+Gehen Sie immer geradeaus.|Идите все время прямо
+Biegen Sie links ab.|Поверните налево
+Die zweite Straße rechts.|Вторая улица направо
+An der Ampel über die Straße.|У светофора через дорогу
+Es ist gleich um die Ecke.|Это сразу за углом
+Gegenüber der Post.|Напротив почты
+Ich habe mich verlaufen.|Я заблудился (заблудилась)
+Können Sie mir das auf der Karte zeigen?|Покажете мне это на карте?
+Gibt es hier in der Nähe eine Bank?|Есть ли поблизости банк?
+Ich suche diese Adresse.|Я ищу этот адрес
+Ich bin auch nicht von hier.|Я тоже не местный (не местная)
+Wie lange dauert es zu Fuß?|Сколько идти пешком?
+Was kostet der Eintritt?|Сколько стоит вход?
+Gibt es eine Ermäßigung für Studenten?|Есть скидка для студентов?
+Können Sie ein Foto von uns machen?|Сфотографируете нас?
+Was sollte man hier unbedingt sehen?|Что здесь стоит посмотреть?
+# 🚆|Поезд и автобус|билеты и пересадки|Поезд, автобус
+Eine Fahrkarte nach Köln, bitte.|Один билет до Кельна, пожалуйста
+Einfach oder hin und zurück?|В одну сторону или туда и обратно?
+Wann fährt der nächste Zug?|Когда следующий поезд?
+Von welchem Gleis fährt er ab?|С какого пути он отправляется?
+Muss ich umsteigen?|Мне нужно делать пересадку?
+Wo muss ich aussteigen?|Где мне выходить?
+Fährt dieser Bus zum Bahnhof?|Этот автобус идет до вокзала?
+Der Zug hat 20 Minuten Verspätung.|Поезд опаздывает на 20 минут
+Der Zug fällt heute aus.|Поезд сегодня отменен
+Ich habe meinen Anschluss verpasst.|Я не успел(а) на пересадку
+Ist dieser Platz besetzt?|Это место занято?
+Ich habe diesen Platz reserviert.|У меня бронь на это место
+Die Fahrkarten, bitte!|Билеты, пожалуйста!
+Mein Ticket ist auf dem Handy.|Мой билет в телефоне
+Der Automat funktioniert nicht.|Автомат не работает
+Gilt das Ticket auch im Bus?|Билет действует и в автобусе?
+Wo kann ich das Ticket entwerten?|Где пробить билет?
+Wie viele Stationen sind es noch?|Сколько еще остановок?
+Ich steige hier aus.|Я здесь выхожу
+Können Sie mir mit dem Koffer helfen?|Поможете мне с чемоданом?
+# ✈️|Аэропорт и такси|в пути без нервов|Аэропорт, такси
+Wo ist der Check-in für Berlin?|Где регистрация на Берлин?
+Ich möchte mein Gepäck aufgeben.|Я хочу сдать багаж
+Ich habe nur Handgepäck.|У меня только ручная кладь
+Einen Fensterplatz, bitte.|Место у окна, пожалуйста
+Hier ist mein Reisepass.|Вот мой паспорт
+Wo ist Gate 12?|Где выход номер 12?
+Wann beginnt das Boarding?|Когда начнется посадка?
+Mein Flug wurde gestrichen.|Мой рейс отменили
+Mein Koffer ist nicht angekommen.|Мой чемодан не прилетел
+Was ist der Grund Ihrer Reise?|Какова цель Вашей поездки?
+Ich besuche meine Familie.|Я еду к родственникам
+Ich bleibe zwei Wochen.|Я пробуду две недели
+Wo ist der Ausgang?|Где выход?
+Wie komme ich vom Flughafen in die Stadt?|Как добраться из аэропорта в город?
+Können Sie mir ein Taxi rufen?|Вызовете мне такси?
+Zu dieser Adresse, bitte.|По этому адресу, пожалуйста
+Was kostet die Fahrt ungefähr?|Сколько примерно стоит поездка?
+Ich habe es sehr eilig.|Я очень спешу
+Halten Sie bitte hier.|Остановите здесь, пожалуйста
+Kann ich eine Quittung haben?|Можно мне квитанцию?
+# 🏨|В отеле|заезд и просьбы|Отель
+Ich habe ein Zimmer reserviert.|У меня забронирован номер
+Haben Sie noch ein Zimmer frei?|У Вас есть свободный номер?
+Ein Doppelzimmer für drei Nächte.|Двухместный номер на три ночи
+Was kostet das Zimmer pro Nacht?|Сколько стоит номер за ночь?
+Ist das Frühstück inklusive?|Завтрак включен?
+Von wann bis wann gibt es Frühstück?|С какого до какого часа завтрак?
+Ab wann kann ich einchecken?|С какого времени можно заселиться?
+Bis wann muss ich auschecken?|До скольки нужно выехать?
+Wo ist der Aufzug?|Где лифт?
+Kann ich mein Gepäck hier lassen?|Можно оставить здесь багаж?
+Die Heizung funktioniert nicht.|Отопление не работает
+Es gibt kein warmes Wasser.|Нет горячей воды
+Im Zimmer ist es zu laut.|В номере слишком шумно
+Kann ich ein anderes Zimmer bekommen?|Можно мне другой номер?
+Ich brauche noch ein Handtuch.|Мне нужно еще одно полотенце
+Ich habe meinen Schlüssel verloren.|Я потерял(а) ключ
+Die Schlüsselkarte geht nicht.|Карта от номера не работает
+Können Sie mich um sieben wecken?|Разбудите меня в семь?
+Ich möchte eine Nacht länger bleiben.|Я хочу остаться еще на ночь
+Ich reise heute ab.|Я сегодня уезжаю
+# 🔑|Поиск квартиры|от звонка до ключей|Квартира
+Ist die Wohnung noch frei?|Квартира еще свободна?
+Ich rufe wegen der Wohnung an.|Я звоню по поводу квартиры
+Wann kann ich sie besichtigen?|Когда можно ее посмотреть?
+Wie hoch ist die Warmmiete?|Сколько стоит аренда с коммунальными?
+Was ist in den Nebenkosten enthalten?|Что входит в коммунальные?
+Wie hoch ist die Kaution?|Какой залог?
+Ab wann ist die Wohnung verfügbar?|С какого числа квартира свободна?
+Ist die Küche eingerichtet?|Кухня оборудована?
+Sind Haustiere erlaubt?|Можно с животными?
+Wie viele Zimmer hat die Wohnung?|Сколько комнат в квартире?
+In welchem Stock liegt sie?|На каком она этаже?
+Gibt es einen Balkon?|Балкон есть?
+Ist der Mietvertrag befristet?|Договор аренды на определенный срок?
+Ich habe ein festes Einkommen.|У меня постоянный доход
+Welche Unterlagen brauchen Sie?|Какие документы Вам нужны?
+Hier ist meine Schufa-Auskunft.|Вот моя справка Schufa
+Die Wohnung gefällt mir sehr.|Квартира мне очень нравится
+Ich würde sie gern nehmen.|Я бы ее снял(а)
+Wann bekomme ich die Schlüssel?|Когда я получу ключи?
+Ich brauche eine Wohnungsgeberbestätigung.|Мне нужна справка от арендодателя
+# 🏠|Дом и соседи|ремонт и тишина|Дом и соседи
+Ich bin gerade eingezogen.|Я недавно въехал(а)
+Ich wohne im dritten Stock.|Я живу на 4-м этаже (по-немецки 3-й)
+Der Wasserhahn tropft.|Кран капает
+Die Waschmaschine ist kaputt.|Стиральная машина сломалась
+Das Licht im Flur geht nicht.|В коридоре не горит свет
+Wann kommt der Handwerker?|Когда придет мастер?
+Der Abfluss ist verstopft.|Слив засорился
+Können Sie das reparieren?|Вы можете это починить?
+Ich habe mich ausgesperrt.|Я захлопнул(а) дверь без ключа
+Haben Sie mein Paket angenommen?|Вы приняли мою посылку?
+Könnten Sie bitte etwas leiser sein?|Можно, пожалуйста, потише?
+Ab 22 Uhr ist Ruhezeit.|После 22:00 время тишины
+Wir feiern am Samstag, ist das in Ordnung?|Мы празднуем в субботу, Вы не против?
+Wohin kommt der Biomüll?|Куда выбрасывать биоотходы?
+Wann wird der Müll abgeholt?|Когда вывозят мусор?
+Wer ist diese Woche mit Putzen dran?|Кто убирает на этой неделе?
+Darf ich mir eine Leiter leihen?|Можно одолжить лестницу?
+Könnten Sie meine Blumen gießen?|Не польете мои цветы?
+Ich bringe den Müll raus.|Я вынесу мусор
+Mach bitte das Fenster zu.|Закрой, пожалуйста, окно
+# 🩺|У врача|что и где болит|У врача
+Ich brauche einen Termin beim Arzt.|Мне нужно записаться к врачу
+Ich habe um zehn Uhr einen Termin.|Я записан(а) на десять часов
+Es ist dringend.|Это срочно
+Hier ist meine Versichertenkarte.|Вот моя страховая карта
+Ich bin zum ersten Mal hier.|Я здесь впервые
+Was fehlt Ihnen?|Что Вас беспокоит?
+Ich habe Halsschmerzen.|У меня болит горло
+Mein Rücken tut weh.|У меня болит спина
+Ich habe seit gestern Fieber.|У меня со вчерашнего дня температура
+Mir ist schwindelig.|У меня кружится голова
+Mir ist schlecht.|Меня тошнит
+Ich habe Husten und Schnupfen.|У меня кашель и насморк
+Seit wann haben Sie die Schmerzen?|Как давно у Вас болит?
+Hier tut es weh.|Вот здесь болит
+Ich bin gegen Penicillin allergisch.|У меня аллергия на пенициллин
+Ich nehme regelmäßig Medikamente.|Я постоянно принимаю лекарства
+Ich brauche eine Krankschreibung.|Мне нужен больничный
+Muss ich nüchtern kommen?|Нужно приходить натощак?
+Wann bekomme ich die Ergebnisse?|Когда будут результаты?
+Gute Besserung!|Выздоравливайте!
+# 💊|Аптека и помощь|когда нужно срочно|Аптека, SOS
+Haben Sie etwas gegen Kopfschmerzen?|Есть что-нибудь от головной боли?
+Ich habe ein Rezept.|У меня есть рецепт
+Brauche ich dafür ein Rezept?|Для этого нужен рецепт?
+Wie oft muss ich das nehmen?|Как часто это принимать?
+Dreimal täglich nach dem Essen.|Три раза в день после еды
+Hat das Nebenwirkungen?|Есть побочные действия?
+Ist das auch für Kinder geeignet?|Это подходит детям?
+Ich brauche Pflaster.|Мне нужен пластырь
+Wann kann ich das abholen?|Когда можно это забрать?
+Welche Apotheke hat heute Notdienst?|Какая аптека сегодня дежурит?
+Hilfe!|Помогите!
+Rufen Sie bitte einen Krankenwagen!|Вызовите скорую!
+Es gab einen Unfall.|Произошла авария
+Er ist bewusstlos.|Он без сознания
+Sie bekommt keine Luft.|Она не может дышать
+Wo ist das nächste Krankenhaus?|Где ближайшая больница?
+Rufen Sie die Polizei!|Вызовите полицию!
+Mein Portemonnaie wurde gestohlen.|У меня украли кошелек
+Ich habe meinen Pass verloren.|Я потерял(а) паспорт
+Lassen Sie mich in Ruhe!|Оставьте меня в покое!
+# 🏛️|В ведомстве|документы и окошки|Ведомства
+Ich möchte mich anmelden.|Я хочу оформить прописку
+Ich brauche einen Termin.|Мне нужен термин (запись)
+Wo muss ich hin?|Куда мне идти?
+Welches Zimmer ist das?|Какой это кабинет?
+Muss ich eine Nummer ziehen?|Нужно взять талон?
+Ich möchte einen Antrag stellen.|Я хочу подать заявление
+Welches Formular brauche ich?|Какая форма мне нужна?
+Können Sie mir beim Ausfüllen helfen?|Поможете мне заполнить?
+Was muss ich hier eintragen?|Что мне здесь написать?
+Wo muss ich unterschreiben?|Где расписаться?
+Welche Unterlagen fehlen noch?|Каких документов не хватает?
+Reicht eine Kopie?|Копии достаточно?
+Ich möchte meinen Aufenthaltstitel verlängern.|Я хочу продлить ВНЖ
+Wie lange dauert die Bearbeitung?|Сколько это рассматривают?
+Was kostet das?|Сколько это стоит?
+Bekomme ich eine Bestätigung?|Я получу подтверждение?
+Ich habe einen Brief von Ihnen bekommen.|Я получил(а) от Вас письмо
+Wer ist dafür zuständig?|Кто этим занимается?
+Kann ich das online machen?|Это можно сделать онлайн?
+Darf ich einen Dolmetscher mitbringen?|Можно прийти с переводчиком?
+# 🏦|Банк и почта|счет и посылки|Банк и почта
+Ich möchte ein Konto eröffnen.|Я хочу открыть счет
+Was kostet das Konto im Monat?|Сколько стоит счет в месяц?
+Wo ist der nächste Geldautomat?|Где ближайший банкомат?
+Meine Karte wurde eingezogen.|Банкомат забрал мою карту
+Ich möchte meine Karte sperren.|Я хочу заблокировать карту
+Ich habe meine PIN vergessen.|Я забыл(а) ПИН-код
+Ich möchte Geld überweisen.|Я хочу перевести деньги
+Wie lange dauert die Überweisung?|Сколько идет перевод?
+Ich möchte Geld einzahlen.|Я хочу внести деньги на счет
+Können Sie mir die IBAN aufschreiben?|Запишите мне IBAN, пожалуйста
+Ich möchte ein Paket abholen.|Я хочу забрать посылку
+Dieses Paket geht nach Polen.|Эта посылка в Польшу
+Was kostet das Porto?|Сколько стоит отправка?
+Eine Briefmarke für Europa, bitte.|Марку по Европе, пожалуйста
+Per Einschreiben, bitte.|Заказным письмом, пожалуйста
+Wann kommt das Paket an?|Когда посылка дойдет?
+Kann ich die Sendung verfolgen?|Можно отследить отправление?
+Mein Paket ist nicht angekommen.|Моя посылка не пришла
+Hier ist mein Ausweis.|Вот мой документ
+Wo ist der nächste Briefkasten?|Где ближайший почтовый ящик?
+# 📱|Телефон и письма|звонок и сообщение|Телефон, письма
+Guten Tag, hier spricht Anna Kim.|Добрый день, это Анна Ким
+Kann ich bitte mit Frau Weber sprechen?|Можно поговорить с госпожой Вебер?
+Worum geht es?|По какому вопросу?
+Einen Moment, ich verbinde Sie.|Минуту, я Вас соединю
+Sie ist gerade nicht da.|Ее сейчас нет на месте
+Können Sie mich zurückrufen?|Можете мне перезвонить?
+Ich rufe später noch einmal an.|Я перезвоню позже
+Ich höre Sie sehr schlecht.|Я очень плохо Вас слышу
+Können Sie das buchstabieren?|Продиктуйте по буквам, пожалуйста
+Mein Akku ist fast leer.|У меня почти села батарея
+Danke für Ihren Anruf.|Спасибо за звонок
+Auf Wiederhören!|До свидания! (по телефону)
+Schick mir das per WhatsApp.|Пришли мне это в WhatsApp
+Hast du meine Nachricht bekommen?|Ты получил(а) мое сообщение?
+Ich melde mich morgen.|Я напишу или позвоню завтра
+Sehr geehrte Damen und Herren,|Уважаемые дамы и господа,
+Im Anhang finden Sie meine Unterlagen.|Во вложении мои документы
+Ich warte auf Ihre Antwort.|Жду Вашего ответа
+Vielen Dank im Voraus.|Заранее большое спасибо
+Mit freundlichen Grüßen|С уважением (в конце письма)
+# 🤝|Собеседование|рассказать о себе|Собеседование
+Danke für die Einladung.|Спасибо за приглашение
+Erzählen Sie etwas über sich.|Расскажите немного о себе
+Ich habe als Verkäufer gearbeitet.|Я работал продавцом
+Ich habe drei Jahre Erfahrung.|У меня три года опыта
+Ich habe Informatik studiert.|Я изучал(а) информатику
+Mein Abschluss ist anerkannt.|Мой диплом признан
+Ich lerne schnell.|Я быстро учусь
+Ich arbeite gern im Team.|Мне нравится работать в команде
+Ich bin zuverlässig und pünktlich.|Я надежный и пунктуальный человек
+Was sind Ihre Stärken?|Какие у Вас сильные стороны?
+Warum möchten Sie bei uns arbeiten?|Почему Вы хотите работать у нас?
+Die Stelle passt gut zu mir.|Эта вакансия мне подходит
+Wie sieht ein typischer Arbeitstag aus?|Как выглядит обычный рабочий день?
+Wie sind die Arbeitszeiten?|Какой график работы?
+Ist die Stelle in Vollzeit oder Teilzeit?|Это полный или неполный день?
+Wie hoch ist das Gehalt?|Какая зарплата?
+Wie lang ist die Probezeit?|Сколько длится испытательный срок?
+Ab wann können Sie anfangen?|Когда Вы можете начать?
+Ich kann sofort anfangen.|Я могу начать сразу
+Wann höre ich von Ihnen?|Когда ждать ответа?
+# 💼|На работе|с коллегами|Работа
+Ich bin neu im Team.|Я новичок в команде
+Wer ist mein Ansprechpartner?|К кому мне обращаться?
+Können Sie mir das kurz zeigen?|Покажете мне это?
+Was soll ich als Nächstes machen?|Что мне делать дальше?
+Bis wann muss das fertig sein?|К какому сроку это нужно?
+Ich kümmere mich darum.|Я этим займусь
+Ich bin damit fertig.|Я это закончил(а)
+Ich brauche noch etwas Zeit.|Мне нужно еще немного времени
+Da ist mir ein Fehler passiert.|Я допустил(а) ошибку
+Wann haben wir die Besprechung?|Когда у нас совещание?
+Ich mache kurz Pause.|Я сделаю небольшой перерыв
+Kommst du mit in die Kantine?|Пойдешь с нами в столовую?
+Ich bin krank und kann nicht kommen.|Я болею и не смогу прийти
+Ich komme heute etwas später.|Я сегодня приду чуть позже
+Ich möchte Urlaub beantragen.|Я хочу взять отпуск
+Können wir die Schicht tauschen?|Можем поменяться сменами?
+Ich mache heute Homeoffice.|Я сегодня работаю из дома
+Wann wird das Gehalt überwiesen?|Когда придет зарплата?
+Schönen Feierabend!|Хорошего вечера после работы!
+Ich möchte kündigen.|Я хочу уволиться
+# 📚|Учеба и курсы|на уроке и экзамене|Учеба
+Ich möchte mich für den Kurs anmelden.|Я хочу записаться на курс
+Welches Niveau hat der Kurs?|Какой уровень у курса?
+Wann beginnt der Unterricht?|Когда начинается занятие?
+Ich habe eine Frage.|У меня вопрос
+Können Sie das an die Tafel schreiben?|Напишите это на доске, пожалуйста
+Auf welcher Seite sind wir?|На какой мы странице?
+Was ist die Hausaufgabe?|Что задали на дом?
+Ich habe die Hausaufgabe vergessen.|Я забыл(а) домашнее задание
+Kannst du mir das erklären?|Можешь мне это объяснить?
+Ist das richtig so?|Так правильно?
+Kann ich deine Notizen sehen?|Можно посмотреть твой конспект?
+Ich war letzte Woche krank.|На прошлой неделе я болел(а)
+Wann ist die Prüfung?|Когда экзамен?
+Ich lerne für die Prüfung.|Я готовлюсь к экзамену
+Ich bin total aufgeregt.|Я очень волнуюсь
+Ich habe die Prüfung bestanden!|Я сдал(а) экзамен!
+Ich bin leider durchgefallen.|Я, к сожалению, не сдал(а)
+Wann bekomme ich das Zertifikat?|Когда я получу сертификат?
+Wollen wir zusammen lernen?|Поучимся вместе?
+Übung macht den Meister.|Мастерство приходит с практикой
+# 🎉|Друзья и встречи|договориться и прийти|Друзья
+Hast du heute Abend Zeit?|У тебя есть время сегодня вечером?
+Wollen wir uns treffen?|Встретимся?
+Wann und wo treffen wir uns?|Когда и где встречаемся?
+Passt dir Freitag um sechs?|Тебе подходит пятница в шесть?
+Ja, das passt mir gut.|Да, мне удобно
+Da kann ich leider nicht.|В это время я не могу
+Vielleicht ein anderes Mal.|Может, в другой раз
+Hast du Lust auf Kino?|Хочешь в кино?
+Ich komme gern!|С удовольствием приду!
+Soll ich etwas mitbringen?|Мне что-нибудь принести?
+Ich verspäte mich um zehn Minuten.|Я опоздаю на десять минут
+Ich bin gleich da.|Я сейчас буду
+Wo bist du gerade?|Ты сейчас где?
+Kommt rein!|Заходите!
+Fühl dich wie zu Hause.|Чувствуй себя как дома
+Möchtest du etwas trinken?|Хочешь что-нибудь выпить?
+Prost!|За здоровье!
+Alles Gute zum Geburtstag!|С днем рождения!
+Danke für den schönen Abend.|Спасибо за чудесный вечер
+Komm gut nach Hause!|Хорошо тебе добраться до дома!
+# 💡|Мнение и спор|согласиться и возразить|Мнение
+Ich finde das gut.|Мне это нравится
+Meiner Meinung nach ist das falsch.|По-моему, это неверно
+Was denkst du darüber?|Что ты об этом думаешь?
+Ich bin deiner Meinung.|Я с тобой согласен (согласна)
+Da hast du recht.|Тут ты прав(а)
+Das sehe ich anders.|Я смотрю на это иначе
+Das stimmt nicht ganz.|Это не совсем так
+Bist du sicher?|Ты уверен(а)?
+Ich bin mir nicht sicher.|Я не уверен(а)
+Es kommt darauf an.|Смотря по ситуации
+Einerseits ja, andererseits nein.|С одной стороны да, с другой нет
+Das ist mir egal.|Мне все равно
+Das ist mir wichtig.|Для меня это важно
+Lass mich bitte ausreden.|Дай мне, пожалуйста, договорить
+Was meinst du damit?|Что ты имеешь в виду?
+Du hast mich falsch verstanden.|Ты меня неправильно понял(а)
+Ich habe eine bessere Idee.|У меня есть идея получше
+Das ist ein guter Punkt.|Хорошая мысль
+Wir finden schon eine Lösung.|Мы найдем решение
+Einverstanden!|Договорились!
+# 💛|Эмоции|радость и поддержка|Эмоции
+Ich freue mich so!|Я так рад(а)!
+Das ist ja toll!|Это же здорово!
+Herzlichen Glückwunsch!|Поздравляю!
+Ich bin stolz auf dich.|Я тобой горжусь
+Ich bin heute müde.|Я сегодня устал(а)
+Ich habe Stress.|У меня стресс
+Ich mache mir Sorgen.|Я переживаю
+Ich bin enttäuscht.|Я разочарован(а)
+Das nervt mich.|Меня это раздражает
+Was ist los?|Что случилось?
+Ist alles in Ordnung?|Все в порядке?
+Mach dir keine Sorgen.|Не переживай
+Das wird schon wieder.|Все наладится
+Ich bin für dich da.|Я рядом, можешь на меня рассчитывать
+Du schaffst das!|У тебя получится!
+Ich drücke dir die Daumen.|Держу за тебя кулачки
+Kopf hoch!|Не вешай нос!
+Ich vermisse dich.|Я скучаю по тебе
+Ich hab dich lieb.|Ты мне очень дорог(а)
+Ruf mich an, wenn du reden willst.|Позвони, если захочешь поговорить
