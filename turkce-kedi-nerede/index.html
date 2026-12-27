@@ -286,10 +286,30 @@ section,.hero{overflow-x:clip}
 
 /* отзывы */
 .s-rev{background:var(--fis2);overflow:clip}
-.revs{margin-top:32px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(var(--pad),calc((100vw - 1080px)/2 + var(--pad)));padding:6px max(var(--pad),calc((100vw - 1080px)/2 + var(--pad))) 14px;scrollbar-width:none}
+.revs{--in:max(var(--pad),calc((100vw - 1080px)/2 + var(--pad)));margin-top:30px;display:flex;align-items:flex-start;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--in);padding:6px var(--in) 14px;scrollbar-width:none;overscroll-behavior-x:contain;cursor:grab}
 .revs::-webkit-scrollbar{display:none}
-.revs li{flex:none;width:min(80vw,350px);scroll-snap-align:start;background:#fff;border-radius:26px 26px 26px 6px;padding:22px 22px 24px;font-size:18px;line-height:1.45}
-.revs li:nth-child(even){background:var(--ink);color:#fff}
+.revs.drag{scroll-snap-type:none;cursor:grabbing;user-select:none;-webkit-user-select:none}
+.revs li{flex:none;width:min(88vw,500px);scroll-snap-align:start;display:grid;gap:26px}
+.revs figure{margin:0}
+.revs figcaption{font:800 23px/1.15 Dis,Txt;letter-spacing:-.01em;margin-bottom:12px;text-wrap:balance}
+.shot{display:block;width:100%;border-radius:18px;overflow:hidden;cursor:zoom-in}
+.shot img{width:100%}
+.revs.drag .shot{cursor:grabbing}
+.rnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px;max-width:380px}
+.arr:disabled{opacity:.28;cursor:default}
+.s-rev .dots button:before{background:#C3CF97}
+.s-rev .dots button[aria-current=true]:before{background:var(--cat)}
+.rz{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(59,22,48,.94);color:#fff;flex-direction:column}
+.rz[open]{display:flex}
+.rz::backdrop{background:none}
+.rzs{flex:1;min-height:0;overflow:auto;display:flex;padding:8px}
+.rzs img{margin:auto;flex:none;width:min(100%,760px);max-width:none;height:auto;border-radius:14px;cursor:zoom-in}
+.rzs img.big{width:max(150%,640px);cursor:zoom-out}
+@media (min-width:760px){.rzs img.big{width:1080px}}
+.rzb{flex:none;display:flex;align-items:center;gap:12px;padding:12px var(--pad) max(14px,env(safe-area-inset-bottom))}
+.rzb .arr{background:#fff;color:var(--ink)}
+.rzb .btn{margin-left:auto;background:var(--cat);color:var(--ink);min-height:52px}
+.rzb span{font-weight:700;min-width:4.4em;text-align:center}
 
 /* цена */
 .s-price{background:var(--shell)}
@@ -564,13 +584,14 @@ footer a{display:inline-block;padding:8px 0}
 </section>
 
 <section class="s-rev" id="otzyvy">
- <div class="wrap"><h2>Что пишут ученики</h2><p class="lead" style="margin-top:18px">Имена скрыты, слова без правок. Длинные сообщения показаны частично.</p></div>
- <ul class="revs" tabindex="0" aria-label="Отзывы учеников, листай вбок">
-  <li>Понимать понимала, но говорить не говорила. … Сейчас разбираю грамматику и уже понимаю почему я отвечаю именно так. Сразу появилась уверенность и вести диалоги стало легче.</li>
-  <li>По одному из тренажёров я подготовилась к встрече, и на ней действительно были такие вопросы, и я смогла на них ответить</li>
-  <li>Я несколько раз начинала учить турецкий язык и каждый раз говорила себе, зачем мне это нужно!? Но благодаря Вам я каждый день изучаю что-то новое, хотя бы просто читаю.</li>
-  <li>У меня приобретен курс с нуля, и это лучший старт в турецкий, который можно придумать)</li>
-  <li>Установила платформу на телефон. … Все материалы распределены по уровням. … если меня интересует какой-то конкретный вопрос, я читаю объяснения на платформе, где все понятно и с примерами.</li>
+ <div class="wrap"><h2>Что пишут ученики</h2><p class="lead" style="margin-top:18px">Скриншоты из личной переписки с Тимуром. Нажми на любой, чтобы рассмотреть, и ещё раз, чтобы увеличить.</p><div class="rnav"><button class="arr" id="rprev" aria-label="Предыдущие отзывы"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="dots" id="rdots"></div><button class="arr" id="rnext" aria-label="Следующие отзывы"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+ <ul class="revs" id="revs" tabindex="0" aria-label="Скриншоты отзывов, листай вбок">
+  <li><figure><figcaption>Сразу появилась уверенность и вести диалоги стало легче</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o1.webp" width="474" height="460" loading="lazy" draggable="false" alt="Скриншот отзыва: Доброй ночи! У меня есть Турецкий на слуху так я его и выучила. Понимать понимала, но говорить не говорила. Сейчас разбираю грамматику и уже понимаю почему я отвечаю именно так. Сразу появилась уверенность и вести диалоги стало легче. Сразу барьер прошел."></button></figure></li>
+  <li><figure><figcaption>По одному из тренажёров я подготовилась к встрече</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o2.webp" width="549" height="228" loading="lazy" draggable="false" alt="Скриншот отзыва: Здравствуйте. Платформа очень классная. Самое крутое для меня, интерактивные тренажёры по новой лексике. По одному из тренажёров я подготовилась к встрече, и на ней действительно были такие вопросы, и я смогла на них ответить."></button></figure><figure><figcaption>Это лучший старт в турецкий</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o3.webp" width="556" height="228" loading="lazy" draggable="false" alt="Скриншот отзыва: Я долго присматривалась к разным курсам и ни на секунду не усомнилась, что сделала правильный выбор. У меня приобретен курс с нуля, и это лучший старт в турецкий, который можно придумать."></button></figure></li>
+  <li><figure><figcaption>Это смешно и помогает легче запомнить информацию</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o4.webp" width="456" height="688" loading="lazy" draggable="false" alt="Скриншот отзыва: Занимаюсь с репетитором, получается раз в неделю. Ваши материалы отлично использую в качестве доп материалов, но и для самостоятельного изучения отлично подойдут. Очень нравится подача через личные истории, это смешно и помогает легче запомнить информацию."></button></figure></li>
+  <li><figure><figcaption>Читаю объяснения на платформе, где все понятно и с примерами</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o5.webp" width="548" height="272" loading="lazy" draggable="false" alt="Скриншот отзыва: Установила платформу на телефон. Все материалы распределены по уровням. Если меня интересует какой-то конкретный вопрос, я читаю объяснения на платформе, где все понятно и с примерами."></button></figure><figure><figcaption>Всё продумано и структурировано</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o6.webp" width="540" height="146" loading="lazy" draggable="false" alt="Скриншот отзыва: Платформа мне очень понравилась, пока разбираюсь, но уже вижу, что всё продумано и структурировано. Особенно нравится, что сразу есть всё необходимое для моего уровня."></button></figure></li>
+  <li><figure><figcaption>Задействованы все составляющие: и лексика, и грамматика</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o7.webp" width="454" height="652" loading="lazy" draggable="false" alt="Скриншот отзыва: Сравнительно недавно я приобрела доступ к площадке Alterna и хотела бы выразить Тимуру огромную благодарность за его бесценный и полезный труд! Задействованы все составляющие: и лексика, и грамматика, а практическое применение чтения, слушания, разговорной речи и письма."></button></figure></li>
+  <li><figure><figcaption>Здесь я вижу и скорость, и результат, и удовольствие от процесса!</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o8.webp" width="550" height="452" loading="lazy" draggable="false" alt="Скриншот отзыва: Не скажу, что изучение турецкого даётся мне сложно. Но здесь я вижу и скорость, и результат, и удовольствие от процесса! Всем, кто сомневается, рекомендую попробовать эту методику."></button></figure><figure><figcaption>Благодаря Вам я каждый день изучаю что-то новое</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o9.webp" width="936" height="279" loading="lazy" draggable="false" alt="Скриншот отзыва: Доброе утро, Тимур! Я несколько раз начинала учить турецкий язык и каждый раз говорила себе, зачем мне это нужно!? Но благодаря Вам я каждый день изучаю что-то новое, хотя бы просто читаю."></button></figure></li>
  </ul>
 </section>
 
@@ -613,6 +634,7 @@ footer a{display:inline-block;padding:8px 0}
   <footer><p>Тимур Ахметов, Alterna. Эмре, Айше и кот придуманы для этого гайда.</p><a href="https://docs.google.com/document/d/1Cqd_cRXItySNCJ6avrhWWzH2eskAl4A3aVYJxl9Hz5k/edit?usp=sharing" rel="noopener">Договор оферты</a></footer>
  </div>
 </section>
+<dialog class="rz" id="rz" aria-label="Отзыв крупно"><div class="rzs"><img id="rzi" src="data:," alt=""></div><div class="rzb"><button class="arr" id="rzp" aria-label="Предыдущий отзыв"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span id="rzn"></span><button class="arr" id="rzr" aria-label="Следующий отзыв"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button class="btn" id="rzx">Закрыть</button></div></dialog>
 <dialog class="dm" id="dm" aria-label="Демо платформы Alterna"><div class="dmh"><b>Демо платформы</b><button class="btn" id="dmx">Закрыть</button></div><div class="dmf" id="dmf"></div></dialog>
 
 <script>
@@ -740,6 +762,31 @@ const up=e=>{if(x0===null)return;x0=null;scr.classList.remove('drag');void scr.o
  if(e.type==='pointercancel')go(c);else if(Math.abs(dx)<1)go(c+1);else go(Math.abs(dx)>18||fast?c+(dx<0?1:-1):c)};
 scr.addEventListener('pointerup',up);scr.addEventListener('pointercancel',up);
 go(0)}
+
+/* отзывы: скриншоты листаются, по нажатию открываются крупно */
+{const tr=$('#revs'),it=$$('li',tr),pv=$('#rprev'),nx=$('#rnext'),dt=$('#rdots');
+const pad=()=>parseFloat(getComputedStyle(tr).scrollPaddingLeft)||20,max=()=>tr.scrollWidth-tr.clientWidth,pos=i=>Math.min(max(),Math.max(0,it[i].offsetLeft-tr.offsetLeft-pad()));
+it.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Отзывы, часть '+(i+1)+' из '+it.length);b.onclick=()=>to(i);dt.append(b)});
+const cur=()=>{const s=tr.scrollLeft;if(s>=max()-4)return it.length-1;let k=0,m=1e9;it.forEach((_,i)=>{const d=Math.abs(pos(i)-s);if(d<m-1){m=d;k=i}});return k};
+const to=i=>tr.scrollTo({left:pos(i),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const upd=()=>{const k=cur();$$('button',dt).forEach((b,i)=>b.setAttribute('aria-current',i===k));pv.disabled=tr.scrollLeft<4;nx.disabled=tr.scrollLeft>=max()-4};
+const step=d=>{const s=tr.scrollLeft;let i;if(d>0){i=it.findIndex((_,k)=>pos(k)>s+6);if(i<0)i=it.length-1}else{i=0;it.forEach((_,k)=>{if(pos(k)<s-6)i=k})}to(i)};
+pv.onclick=()=>step(-1);nx.onclick=()=>step(1);
+let q=0;tr.addEventListener('scroll',()=>{cancelAnimationFrame(q);q=requestAnimationFrame(upd)},{passive:true});new ResizeObserver(upd).observe(tr);upd();
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}});
+/* мышкой можно тянуть */
+let x0=null,s0=0,mv=0;
+tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;x0=e.clientX;s0=tr.scrollLeft;mv=0});
+addEventListener('pointermove',e=>{if(x0===null)return;const d=e.clientX-x0;mv=Math.max(mv,Math.abs(d));if(mv>5){tr.classList.add('drag');tr.scrollLeft=s0-d}});
+addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(mv<=5)return;const s=tr.scrollLeft;let k=cur();if(Math.abs(d)>50){if(d<0){const n=it.findIndex((_,i)=>pos(i)>=s-1);k=n<0?it.length-1:n}else{k=0;it.forEach((_,i)=>{if(pos(i)<=s+1)k=i})}}to(k);setTimeout(()=>tr.classList.remove('drag'),420)});
+/* крупно */
+const z=$('#rz'),zi=$('#rzi'),bs=$$('button.shot',tr);let zk=0;
+const put=i=>{zk=(i+bs.length)%bs.length;const m=$('img',bs[zk]);zi.src=m.src;zi.alt=m.alt;zi.style.aspectRatio=m.getAttribute('width')+'/'+m.getAttribute('height');zi.classList.remove('big');zi.parentElement.scrollTo(0,0);$('#rzn').textContent=(zk+1)+' из '+bs.length};
+bs.forEach((b,i)=>b.addEventListener('click',()=>{if(mv>5){mv=0;return}put(i);z.showModal();history.pushState({rz:1},'')}));
+$('#rzx').onclick=()=>z.close();zi.onclick=()=>zi.classList.toggle('big');$('#rzp').onclick=()=>put(zk-1);$('#rzr').onclick=()=>put(zk+1);
+z.addEventListener('click',e=>{if(e.target===z||e.target.classList.contains('rzs'))z.close()});
+z.addEventListener('keydown',e=>{if(e.key==='ArrowRight')put(zk+1);if(e.key==='ArrowLeft')put(zk-1)});
+z.addEventListener('close',()=>{if(history.state&&history.state.rz)history.back()});addEventListener('popstate',()=>{if(z.open)z.close()})}
 
 /* демо открывается окном, человек остаётся на странице */
 {const dm=$('#dm'),f=$('#dmf');
