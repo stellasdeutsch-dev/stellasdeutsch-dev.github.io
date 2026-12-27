@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Чей чемодан? Мой, твой, его по-турецки</title>
+<meta name="description" content="Шесть одинаковых чемоданов на ленте в Стамбуле. Чей какой, видно по бирке: bavulum, bavulun, bavulu. Бесплатный гайд Тимура по притяжательным суффиксам, уровень A1.">
+<link rel="canonical" href="https://stellasdeutsch-dev.github.io/turkce-bavul-kimin/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Чей чемодан? Ответь по-турецки">
+<meta property="og:description" content="Мой, твой, его, наш, ваш, их: шесть бирок к любому слову за десять минут.">
+<meta property="og:image" content="https://stellasdeutsch-dev.github.io/turkce-bavul-kimin/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://stellasdeutsch-dev.github.io/turkce-bavul-kimin/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFC91F">
+<link rel="icon" href="media/icon.png">
+<link rel="preload" href="fonts/d-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/t-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/case.webp" as="image">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-say" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.5 9.500z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.300a8 8 0 0 1 0 11.4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+ <symbol id="i-l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></symbol>
+ <symbol id="i-r" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></symbol>
+ <symbol id="i-to" viewBox="0 0 32 24"><path d="M2 12h26M19 3l9 9-9 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"/></symbol>
+ <symbol id="i-ok" viewBox="0 0 20 20"><path d="M3.5 10.500l4.2 4.2 8.8-9.4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></symbol>
+</svg>
+
+<main>
+<section class="hero" id="top">
+ <div class="hsky">
+  <header class="bar"><a href="https://t.me/timur_turkish" rel="noopener">Тимур Туркиш</a><span>Гайд для A1</span></header>
+  <div class="hin">
+   <div class="htx">
+    <h1>Чей чемодан?</h1>
+    <p class="lead">Большой компанией прилетели в Стамбул. Чемоданы у всех одинаковые, брали на одной распродаже. Хозяина выдаёт бирка.</p>
+   </div>
+   <div class="sign" id="sign" aria-live="polite">
+    <div class="sgq"><span>Сними с ленты</span><b id="want">мой чемодан</b></div>
+    <p class="sga" id="said">Чужой скажет, чей он. Лента тянется</p>
+   </div>
+  </div>
+ </div>
+ <div class="stage" id="stage">
+  <div class="beltim" id="beltim"></div>
+  <div class="cases" id="cases"></div>
+  <div class="hatch" aria-hidden="true"><div class="strips" id="strips"><i></i><i></i><i></i><i></i><i></i></div><div class="hbox"><b>6</b><span lang="tr">bagaj</span></div></div>
+  <ol class="slots" id="slots" aria-label="Чьи чемоданы уже сняты"><li data-o="ben">мой</li><li data-o="sen">твой</li><li data-o="o">его</li><li data-o="biz">наш</li><li data-o="siz">ваш</li><li data-o="onlar">их</li></ol>
+ </div>
+ <div class="won" id="won" hidden>
+  <div class="wrap">
+   <p class="wonh">Все шесть чемоданов у хозяев</p>
+   <p class="lead">Слово на всех одно: <b lang="tr">bavul</b>. Менялась только бирка.</p>
+   <div class="btns"><a class="btn" href="#birka">Как читать бирки</a><button class="btn l" id="again">Запустить ленту снова</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="s-pass" id="birka">
+ <div class="wrap">
+  <h2>Слово само себе паспорт</h2>
+  <p class="lead">По-русски говоришь два слова: моя машина. Турок говорит одно: <b lang="tr">arabam</b>. Хозяин едет в хвосте, как бирка на ручке.</p>
+  <ul class="trio">
+   <li><div class="ru"><b class="pre">мой</b> <span>дом</span></div><svg class="to"><use href="#i-to"/></svg><div class="tr big" lang="tr">ev<i class="sfx">im</i></div><button class="say" data-say="evim" aria-label="Послушать evim"><svg><use href="#i-say"/></svg></button></li>
+   <li><div class="ru"><b class="pre">моя</b> <span>машина</span></div><svg class="to"><use href="#i-to"/></svg><div class="tr big" lang="tr">araba<i class="sfx">m</i></div><button class="say" data-say="arabam" aria-label="Послушать arabam"><svg><use href="#i-say"/></svg></button></li>
+   <li><div class="ru"><b class="pre">мой</b> <span>телефон</span></div><svg class="to"><use href="#i-to"/></svg><div class="tr big" lang="tr">telefon<i class="sfx">um</i></div><button class="say" data-say="telefonum" aria-label="Послушать telefonum"><svg><use href="#i-say"/></svg></button></li>
+  </ul>
+  <p class="note">В учебнике такие бирки называются <b lang="tr">iyelik ekleri</b>, притяжательные суффиксы.</p>
+ </div>
+</section>
+
+<section class="s-board" id="tablo">
+ <div class="wrap">
+  <h2>Один корень, шесть хозяев</h2>
+  <p class="lead">Выбери вещь. Табло покажет, как она звучит у каждого.</p>
+  <div class="trays" id="trays" role="group" aria-label="Вещи на досмотре"></div>
+  <div class="board" id="board">
+   <div class="bh"><span lang="tr">kimin?</span><b id="bword"></b></div>
+   <div class="rows" id="rows"></div>
+  </div>
+  <div class="press">
+   <button class="sw" id="press" role="switch" aria-checked="false"><i></i><span>Сказать с нажимом</span></button>
+   <p id="presst">Хватает одного слова: <b lang="tr">evim</b>, мой дом.</p>
+  </div>
+ </div>
+</section>
+
+<section class="s-gate" id="vyhod">
+ <div class="wrap">
+  <h2>Гласную в бирке выбирает последняя гласная слова</h2>
+  <p class="lead">Найди последнюю гласную и отправь слово на нужный выход.</p>
+  <div class="fly" id="fly" aria-live="polite"></div>
+  <div class="gates" id="gates">
+   <button class="gate" data-g="ı"><span class="gs">после <b lang="tr">a, ı</b></span><span class="gd"><i></i><i></i><b lang="tr">ı</b></span></button>
+   <button class="gate" data-g="i"><span class="gs">после <b lang="tr">e, i</b></span><span class="gd"><i></i><i></i><b lang="tr">i</b></span></button>
+   <button class="gate" data-g="u"><span class="gs">после <b lang="tr">o, u</b></span><span class="gd"><i></i><i></i><b lang="tr">u</b></span></button>
+   <button class="gate" data-g="ü"><span class="gs">после <b lang="tr">ö, ü</b></span><span class="gd"><i></i><i></i><b lang="tr">ü</b></span></button>
+  </div>
+ </div>
+</section>
+
+<section class="s-pil" id="podushka">
+ <div class="wrap">
+  <h2>Буква s работает подушкой</h2>
+  <p class="lead">Слово кончилось на гласную? Бирка короткая: <b lang="tr">arabam, araban</b>. А в “его машине” сталкиваются две гласные. Турок подкладывает между ними <b lang="tr">s</b>.</p>
+  <div class="crash" id="crash" lang="tr"><span class="cl" id="cl">araba</span><img id="cp" src="media/pillow.webp" width="640" height="597" alt="Красная дорожная подушка с буквой s"><span class="cr" id="cr">ı</span></div>
+  <div class="cres"><span class="big" lang="tr" id="cw"></span><button class="say" id="csay" aria-label="Послушать"><svg><use href="#i-say"/></svg></button><p id="cru"></p></div>
+  <div class="chips" id="cch" role="group" aria-label="Другие слова"></div>
+ </div>
+</section>
+
+<section class="s-ray" id="rentgen">
+ <div class="wrap rg">
+  <div class="rtx">
+   <h2>На просвет видно, какая буква размякла</h2>
+   <p class="lead">Четыре глухие буквы в конце слова не любят стоять перед гласной и становятся мягче. Веди рамку по чемодану.</p>
+   <ul class="soft" id="soft" lang="tr">
+    <li data-k="kitap"><span>kita<b>p</b></span><svg><use href="#i-to"/></svg><span>kita<b>b</b><i class="sfx">ım</i></span><em lang="ru">моя книга</em></li>
+    <li data-k="agac"><span>ağa<b>ç</b></span><svg><use href="#i-to"/></svg><span>ağa<b>c</b><i class="sfx">ım</i></span><em lang="ru">моё дерево</em></li>
+    <li data-k="kagit"><span>kâğı<b>t</b></span><svg><use href="#i-to"/></svg><span>kâğı<b>d</b><i class="sfx">ım</i></span><em lang="ru">моя бумага</em></li>
+    <li data-k="kopek"><span>köpe<b>k</b></span><svg><use href="#i-to"/></svg><span>köpe<b>ğ</b><i class="sfx">im</i></span><em lang="ru">моя собака</em></li>
+   </ul>
+   <p class="note">Короткие слова обычно держатся: <b lang="tr">saç, saçım</b>, мои волосы. И перед <b lang="tr">-lar</b> всё на месте, там согласная: <b lang="tr">kitapları</b>, их книга.</p>
+  </div>
+  <div class="ray" id="ray" role="slider" tabindex="0" aria-label="Рамка рентгена" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">
+   <img src="media/x-plain.webp" width="1000" height="1300" loading="lazy" alt="Закрытый чемодан" draggable="false">
+   <div class="rin"><img src="media/x-ray.webp" width="1000" height="1300" loading="lazy" alt="Чемодан на просвет: книга, дерево, конверт, игрушечная собака и ключ" draggable="false"></div>
+   <div class="rbar" aria-hidden="true"><i></i></div>
+   <span class="pin" data-k="kitap" style="left:35%;top:35%" lang="tr">p<svg><use href="#i-to"/></svg>b</span>
+   <span class="pin" data-k="agac" style="left:66.5%;top:31%" lang="tr">ç<svg><use href="#i-to"/></svg>c</span>
+   <span class="pin" data-k="kagit" style="left:33.5%;top:64%" lang="tr">t<svg><use href="#i-to"/></svg>d</span>
+   <span class="pin" data-k="kopek" style="left:63%;top:73%" lang="tr">k<svg><use href="#i-to"/></svg>ğ</span>
+  </div>
+ </div>
+</section>
+
+<section class="s-twin" id="bliznecy">
+ <div class="wrap">
+  <h2>На двух чемоданах написано evi. Нажми на оба</h2>
+  <div class="twins" id="twins">
+   <button class="twin" aria-expanded="false"><img src="media/case.webp" width="720" height="945" loading="lazy" alt=""><span class="lbl" lang="tr"><b>ev<i>i</i></b></span><span class="tx"><b lang="tr">Onun evi büyük.</b>Его дом большой. Рядом стоит <span lang="tr">onun</span>, значит, бирка хозяина.</span></button>
+   <button class="twin" aria-expanded="false"><img src="media/case.webp" width="720" height="945" loading="lazy" alt=""><span class="lbl" lang="tr"><b>ev<i>i</i></b></span><span class="tx"><b lang="tr">Evi görüyorum.</b>Я вижу дом. Хозяина нет, это винительный падеж: вижу что?</span></button>
+  </div>
+  <p class="note">У слов на гласную близнецы расходятся сами: <b lang="tr">arabası</b> его машина, <b lang="tr">arabayı görüyorum</b> вижу машину.</p>
+ </div>
+</section>
+
+<section class="s-test" id="proverka">
+ <div class="wrap">
+  <h2>Зелёный коридор: десять вопросов</h2>
+  <p class="lead">Таможенник смотрит на бирки. За каждый верный ответ ставит штамп.</p>
+  <div class="cust"><div class="quiz" id="quiz"></div><div class="visa" id="visa" aria-hidden="true"></div></div>
+ </div>
+</section>
+
+<section class="s-sheet" id="shpargalka">
+ <div class="wrap sheet">
+  <a class="shimg" href="media/shpargalka-bavul-kimin.png" download aria-label="Скачать шпаргалку"><img src="media/shpargalka.webp" width="800" height="1422" loading="lazy" alt="Шпаргалка: шесть бирок, выбор гласной, буква s и смягчение согласных"></a>
+  <div><h2>Шпаргалка в ручную кладь</h2><p class="lead">Шесть хозяев, четыре гласные, подушка s и мягкие буквы на одной картинке. Сохрани в телефон.</p><a class="btn" href="media/shpargalka-bavul-kimin.png" download>Скачать шпаргалку</a></div>
+ </div>
+</section>
+
+<!-- платформа -->
+<section class="s-kg" id="znakomo">
+ <div class="wrap">
+  <h2>Узнаёшь свой багаж?</h2>
+  <ul class="kg" id="kg">
+   <li>Суффиксов много, и непонятно, какой ставить первым</li>
+   <li>Сегодня алфавит, завтра прошедшее время, порядка нет</li>
+   <li>Слова забываются через пару дней</li>
+   <li>Турки говорят быстро, и знакомые слова сливаются</li>
+   <li>К врачу и в аптеку идёшь с переводчиком</li>
+  </ul>
+  <div class="scale"><div class="led"><b id="led">31,4</b><span>кг</span></div><p>Можно 23. Остальное снимем: дальше покажу, где турецкий лежит по порядку.</p></div>
+  <a class="btn y" href="#cena">Получить доступ</a>
+ </div>
+</section>
+
+<section class="s-lap" id="alterna">
+ <div class="wrap">
+  <h2>Ноутбук достаём отдельно. Внутри Alterna</h2>
+  <p class="lead">Alterna это моя платформа: турецкий от A0 до C1, разложенный по порядку, с объяснениями на русском. Открывается на телефоне и ноутбуке. Экран листается.</p>
+  <div class="lap" id="lap" role="group" aria-roledescription="карусель" aria-label="Экраны платформы Alterna">
+   <div class="lapimg"><img src="media/laptop.webp" width="1500" height="1080" loading="lazy" alt="Ноутбук в лотке досмотра"><div class="scr" id="scr"></div></div>
+   <div class="lapnav"><button class="arr" id="lprev" aria-label="Предыдущий экран"><svg><use href="#i-l"/></svg></button><p class="cap" id="lcap"></p><button class="arr" id="lnext" aria-label="Следующий экран"><svg><use href="#i-r"/></svg></button></div>
+   <div class="dots" id="ldots"></div>
+  </div>
+  <div class="demo"><p>Хочешь понажимать? Часть разделов открыта, регистрация не нужна.</p><button class="btn" id="demo">Открыть демо платформы</button></div>
+ </div>
+</section>
+
+<section class="s-num" id="vnutri">
+ <div class="wrap">
+  <h2>Что летит с тобой</h2>
+  <ul class="nums" id="nums">
+   <li><b data-n="128">128</b><div><h3>гайдов по грамматике</h3><p>58 для A1-A2 и 70 для B1-C1</p></div></li>
+   <li><b data-n="131">131</b><div><h3>блок слов и фраз</h3><p>с переводом и чтением кириллицей</p></div></li>
+   <li><b data-n="109">109</b><div><h3>интерактивных тренажёров</h3><p>закрепляешь тему, пока она свежая</p></div></li>
+   <li><b data-n="1716">1716</b><div><h3>фильмов, книг и подкастов</h3><p>разложены по уровням</p></div></li>
+   <li><b data-n="36">36</b><div><h3>гайдов для работы</h3><p>собеседование, коллеги, клиенты</p></div></li>
+   <li><b data-n="32">32</b><div><h3>блока к экзаменам</h3><p>формат и задания от A1 до C1</p></div></li>
+  </ul>
+  <a class="btn y" href="#cena">Получить доступ</a>
+ </div>
+</section>
+
+<section class="s-way" id="put">
+ <div class="wrap">
+  <h2>Рейс из A0 в C1</h2>
+  <p class="lead">Тест покажет, с какой остановки ты садишься. Дальше ведёт дорожная карта: гайд, слова по теме, тренажёр, проверка.</p>
+  <div class="way" id="way">
+   <svg id="wsvg" aria-hidden="true"><path id="wbase"/><path id="wdone"/></svg>
+   <img class="plane" id="plane" src="media/plane.webp" width="260" height="260" loading="lazy" alt="">
+   <ol>
+    <li><b>A0</b><div><h3>Читаю и представляюсь</h3><p>4 недели, около 200 слов. Звуки, гармония гласных, первые фразы о себе</p></div></li>
+    <li><b>A1</b><div><h3>Справляюсь в магазине и кафе</h3><p>11 недель, около 700 слов. Падежи, моё и чужое, три времени. Этот гайд отсюда</p></div></li>
+    <li><b>A2</b><div><h3>Рассказываю о прошлом и планах</h3><p>12 недель, около 1500 слов. Врач, банк, документы, гостиница</p></div></li>
+    <li><b>B1</b><div><h3>Говорю о быте и работе</h3><p>3-4 месяца, около 3000 слов. Уже понятна суть новостей</p></div></li>
+    <li><b>B2</b><div><h3>Спорю и смотрю сериалы</h3><p>4-5 месяцев, около 5000 слов. Сложные предложения и стиль речи</p></div></li>
+    <li><b>C1</b><div><h3>Учусь и работаю на турецком</h3><p>5-6 месяцев, больше 8000 слов. Отдельный модуль к TÖMER</p></div></li>
+   </ol>
+  </div>
+  <p class="note">Сроки ориентировочные, при 5 занятиях в неделю по 45-60 минут. Занимаешься меньше? Выйдет дольше, порядок останется.</p>
+ </div>
+</section>
+
+<section class="s-tim" id="timur">
+ <div class="wrap timg">
+  <div class="tpic"><img class="tph" src="media/timur-portret.webp" width="720" height="900" loading="lazy" alt="Тимур, автор Alterna, в тёмно-зелёном свитере у светлой стены"><img class="cert" src="media/sertifikat.webp" width="920" height="632" loading="lazy" alt="Сертификат C1 по турецкому языку, TÖMER университета Акдениз, на имя Тимура Ахметова"></div>
+  <div>
+   <h2>Привет, я Тимур</h2>
+   <p class="lead">Я из Казахстана, живу и учусь в Анталье. Турецкий начинал с нуля и дошёл до C1, сертификат рядом. Путался в суффиксах, молчал, когда турки говорили быстро. Всё, что помогло мне, лежит в Alterna по порядку.</p>
+   <ul class="facts"><li><b>4 млн</b>просмотров в Threads</li><li><b>2,5 тыс.</b>человек читают канал</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="s-rev" id="otzyvy">
+ <div class="wrap"><h2>Что пишут ученики</h2><p class="lead">Скриншоты из личной переписки с Тимуром. Нажми на любой, чтобы рассмотреть, и ещё раз, чтобы увеличить.</p><div class="rnav"><button class="arr" id="rprev" aria-label="Предыдущие отзывы"><svg><use href="#i-l"/></svg></button><div class="dots" id="rdots"></div><button class="arr" id="rnext" aria-label="Следующие отзывы"><svg><use href="#i-r"/></svg></button></div></div>
+ <ul class="revs" id="revs" tabindex="0" aria-label="Скриншоты отзывов, листай вбок">
+  <li><figure><figcaption>Сразу появилась уверенность и вести диалоги стало легче</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o1.webp" width="474" height="460" loading="lazy" draggable="false" alt="Скриншот отзыва: Доброй ночи! У меня есть Турецкий на слуху так я его и выучила. Понимать понимала, но говорить не говорила. Сейчас разбираю грамматику и уже понимаю почему я отвечаю именно так. Сразу появилась уверенность и вести диалоги стало легче. Сразу барьер прошел."></button></figure></li>
+  <li><figure><figcaption>По одному из тренажёров я подготовилась к встрече</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o2.webp" width="549" height="228" loading="lazy" draggable="false" alt="Скриншот отзыва: Здравствуйте. Платформа очень классная. Самое крутое для меня, интерактивные тренажёры по новой лексике. По одному из тренажёров я подготовилась к встрече, и на ней действительно были такие вопросы, и я смогла на них ответить."></button></figure><figure><figcaption>Это лучший старт в турецкий</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o3.webp" width="556" height="228" loading="lazy" draggable="false" alt="Скриншот отзыва: Я долго присматривалась к разным курсам и ни на секунду не усомнилась, что сделала правильный выбор. У меня приобретен курс с нуля, и это лучший старт в турецкий, который можно придумать."></button></figure></li>
+  <li><figure><figcaption>Это смешно и помогает легче запомнить информацию</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o4.webp" width="456" height="688" loading="lazy" draggable="false" alt="Скриншот отзыва: Занимаюсь с репетитором, получается раз в неделю. Ваши материалы отлично использую в качестве доп материалов, но и для самостоятельного изучения отлично подойдут. Очень нравится подача через личные истории, это смешно и помогает легче запомнить информацию."></button></figure></li>
+  <li><figure><figcaption>Читаю объяснения на платформе, где все понятно и с примерами</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o5.webp" width="548" height="272" loading="lazy" draggable="false" alt="Скриншот отзыва: Установила платформу на телефон. Все материалы распределены по уровням. Если меня интересует какой-то конкретный вопрос, я читаю объяснения на платформе, где все понятно и с примерами."></button></figure><figure><figcaption>Всё продумано и структурировано</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o6.webp" width="540" height="146" loading="lazy" draggable="false" alt="Скриншот отзыва: Платформа мне очень понравилась, пока разбираюсь, но уже вижу, что всё продумано и структурировано. Особенно нравится, что сразу есть всё необходимое для моего уровня."></button></figure></li>
+  <li><figure><figcaption>Задействованы все составляющие: и лексика, и грамматика</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o7.webp" width="454" height="652" loading="lazy" draggable="false" alt="Скриншот отзыва: Сравнительно недавно я приобрела доступ к площадке Alterna и хотела бы выразить Тимуру огромную благодарность за его бесценный и полезный труд! Задействованы все составляющие: и лексика, и грамматика, а практическое применение чтения, слушания, разговорной речи и письма."></button></figure></li>
+  <li><figure><figcaption>Здесь я вижу и скорость, и результат, и удовольствие от процесса!</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o8.webp" width="550" height="452" loading="lazy" draggable="false" alt="Скриншот отзыва: Не скажу, что изучение турецкого даётся мне сложно. Но здесь я вижу и скорость, и результат, и удовольствие от процесса! Всем, кто сомневается, рекомендую попробовать эту методику."></button></figure><figure><figcaption>Благодаря Вам я каждый день изучаю что-то новое</figcaption><button class="shot" aria-label="Открыть отзыв крупно"><img src="media/o9.webp" width="936" height="279" loading="lazy" draggable="false" alt="Скриншот отзыва: Доброе утро, Тимур! Я несколько раз начинала учить турецкий язык и каждый раз говорила себе, зачем мне это нужно!? Но благодаря Вам я каждый день изучаю что-то новое, хотя бы просто читаю."></button></figure></li>
+ </ul>
+</section>
+
+<section class="s-price" id="cena">
+ <div class="wrap">
+  <h2>Один билет на весь путь</h2>
+  <div class="tick" id="tick">
+   <div class="tk1">
+    <div class="tkh"><b>Alterna</b><span>Посадочный талон</span></div>
+    <div class="tkr"><b>A0</b><svg viewBox="0 0 220 40" aria-hidden="true"><path d="M4 20h196" stroke="currentColor" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><path d="M186 8l16 12-16 12" fill="none" stroke="currentColor" stroke-width="4"/></svg><b>C1</b></div>
+    <ul>
+     <li><svg><use href="#i-ok"/></svg>128 гайдов по грамматике</li>
+     <li><svg><use href="#i-ok"/></svg>131 блок лексики и 109 тренажёров</li>
+     <li><svg><use href="#i-ok"/></svg>1716 фильмов, книг и подкастов</li>
+     <li><svg><use href="#i-ok"/></svg>36 гайдов для работы, 32 блока к экзаменам</li>
+     <li><svg><use href="#i-ok"/></svg>Новые материалы бесплатно</li>
+    </ul>
+   </div>
+   <div class="tk2">
+    <p class="sum">30 €</p>
+    <p class="once">Один раз. Доступ навсегда</p>
+    <a class="btn r" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" rel="noopener">Купить Alterna</a>
+    <a class="btn l" href="https://wa.me/message/RCHLEOGGLZ5OC1" rel="noopener">Спросить в WhatsApp</a>
+    <small>Оплата на lava.top, подписки нет. Плюс комиссия сервиса, сумму видно заранее.</small>
+   </div>
+  </div>
+  <div class="parts">
+   <div><h3>A0-A2</h3><p>Начинаю с нуля или почти с нуля: карта по модулям, гармония гласных, все шесть падежей, врач, аптека, магазин</p></div>
+   <div><h3>B1-C1</h3><p>База есть, хочу говорить свободно: своя карта, чтение, слушание, разговор, письмо, таблица прогресса по темам</p></div>
+  </div>
+  <p class="both">Обе части открываются сразу.</p>
+ </div>
+</section>
+
+<section class="s-faq" id="voprosy">
+ <div class="wrap">
+  <h2>Частые вопросы</h2>
+  <div class="faq">
+   <details><summary>Я совсем не знаю турецкий. Подойдёт?</summary><p>Да. Начинаешь с A0: звуки и буквы, гармония гласных, первые предложения. Всё объясняется на русском.</p></details>
+   <details><summary>База уже есть. С чего начать?</summary><p>Пройди тест на уровень внутри платформы. Он покажет, с какой части и с какого модуля идти.</p></details>
+   <details><summary>Мало времени, успею?</summary><p>Хватит 5-10 минут в день. Доступ остаётся навсегда, поэтому догонять никого не надо.</p></details>
+   <details><summary>На чём заниматься?</summary><p>Alterna открывается в Notion на телефоне, планшете и ноутбуке.</p></details>
+   <details><summary>Есть подготовка к экзамену?</summary><p>Да, 32 блока к экзаменам уровней от A1 до C1. Они входят в общий доступ.</p></details>
+   <details><summary>Как оплатить?</summary><p>На lava.top. Из России картой или по СБП, из других стран картой, Apple Pay или PayPal. Не проходит? Напиши в WhatsApp, разберёмся.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<section class="s-end">
+ <div class="wrap endg">
+  <div class="etx">
+   <h2>Чемоданы разобрали. Поехали в город</h2>
+   <p class="lead">Открываешь страницу “Начни здесь”, проходишь тест и видишь свой первый модуль.</p>
+   <div class="btns"><a class="btn r" href="#cena">Получить доступ</a><a class="btn l" href="https://t.me/timur_turkish" rel="noopener">Открыть канал Тимур Туркиш</a></div>
+   <p class="note">Напиши в комментариях, сколько штампов вышло из десяти. Кот прилетел с нами из гайда <a href="../turkce-kedi-nerede/">“Где кот?”</a>.</p>
+  </div>
+  <img class="cart" src="media/trolley.webp" width="1100" height="1100" loading="lazy" alt="Тележка с двумя чемоданами, сверху сидит рыжий кот">
+ </div>
+ <footer class="wrap"><p>Тимур Ахметов, Alterna. История с чемоданами придумана для этого гайда.</p></footer>
+</section>
+
+<dialog class="rz" id="rz" aria-label="Отзыв крупно"><div class="rzs"><img id="rzi" src="data:," alt=""></div><div class="rzb"><button class="arr" id="rzp" aria-label="Предыдущий отзыв"><svg><use href="#i-l"/></svg></button><span id="rzn"></span><button class="arr" id="rzr" aria-label="Следующий отзыв"><svg><use href="#i-r"/></svg></button><button class="btn y" id="rzx">Закрыть</button></div></dialog>
+<dialog class="dm" id="dm" aria-label="Демо платформы Alterna"><div class="dmh"><b>Демо платформы</b><button class="btn" id="dmx">Закрыть</button></div><div class="dmf" id="dmf"></div></dialog>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/SplitText.min.js" defer></script>
+<script src="vendor/MotionPathPlugin.min.js" defer></script>
+<script src="app.js?v=1" defer></script>
+<script src="anim.js?v=1" defer></script>
+</body>
+</html>
