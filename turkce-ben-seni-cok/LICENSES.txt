@@ -1,0 +1,4 @@
+Шрифты Sofia Sans и Sofia Sans Extra Condensed: SIL Open Font License 1.1, https://github.com/lettersoup/Sofia-Sans
+Анимация: GSAP 3.15.1, ScrollTrigger, SplitText, Flip и MotionPathPlugin, стандартная лицензия GSAP, https://gsap.com/standard-license
+3D паром, персонажи, пристань и город собраны и отрендерены в Blender для этой страницы.
+Скриншоты, отзывы, фото и сертификат: материалы Alterna Turkish.
