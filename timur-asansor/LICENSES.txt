@@ -1,0 +1,4 @@
+Шрифты Yeseva One, Golos Text, Handjet: SIL Open Font License 1.1, https://fonts.google.com
+Анимация: GSAP 3, ScrollTrigger и SplitText, стандартная лицензия GSAP, https://gsap.com/standard-license
+Соседи, квартиры, крыша, ключ, кнопки и ноутбук собраны и отрендерены в Blender для этой страницы.
+Скриншоты, отзывы, фото и сертификат: материалы Alterna Turkish.
