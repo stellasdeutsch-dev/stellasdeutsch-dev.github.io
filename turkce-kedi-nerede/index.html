@@ -40,6 +40,7 @@ h3{font-size:24px;line-height:1.12}
 .lead{font-size:19px;max-width:34em;text-wrap:pretty}
 .wrap{max-width:1080px;margin:0 auto;padding-inline:var(--pad)}
 section{padding-block:var(--gap);position:relative}
+section,.hero{overflow-x:clip}
 [lang=tr]{hyphens:none}
 
 /* хвост: главный знак страницы */
@@ -53,6 +54,7 @@ section{padding-block:var(--gap);position:relative}
 .wag .tail svg{animation:wag .9s cubic-bezier(.37,0,.63,1) 2}
 @keyframes wag{0%,100%{transform:rotate(0)}30%{transform:rotate(16deg)}70%{transform:rotate(-14deg)}}
 .big{font-size:clamp(42px,12.4vw,76px);line-height:1.1}
+.big u,.big b{display:inline-block}
 .big u{text-decoration:none;box-shadow:inset 0 -.13em 0 var(--rose)}
 .big b{font-weight:inherit;box-shadow:inset 0 -.13em 0 var(--sky)}
 
@@ -89,7 +91,7 @@ section{padding-block:var(--gap);position:relative}
 .spot{position:absolute;border-radius:14px}
 .spot:focus-visible{outline-color:#fff;box-shadow:0 0 0 6px var(--ink)}
 .house .no{position:absolute;pointer-events:none;font-weight:700;background:var(--ink);color:#fff;border-radius:10px;padding:4px 10px;font-size:16px;transform:translate(-50%,-50%);animation:no 1.3s forwards;white-space:nowrap;z-index:4}
-.house .no.yes{background:var(--shell);color:var(--ink);font:800 24px/1.15 Dis,Txt;padding:4px 8px 6px 12px;animation-duration:1.5s}
+.house .no.yes{background:var(--shell);color:var(--ink);font:800 24px/1.15 Dis,Txt;padding:4px 8px 6px 12px;animation-duration:1.5s;z-index:7}
 @keyframes no{0%{opacity:0;transform:translate(-50%,-20%)}15%,75%{opacity:1;transform:translate(-50%,-50%)}100%{opacity:0;transform:translate(-50%,-80%)}}
 .done{padding:20px var(--pad) 0;display:none;gap:14px}
 .done.on{display:grid}
@@ -102,6 +104,7 @@ section{padding-block:var(--gap);position:relative}
 .row img{width:104px;height:104px;border-radius:20px;object-fit:cover}
 .row .dis{font-size:clamp(27px,7.6vw,40px);line-height:1.15}
 .row p{color:var(--ink2);font-size:17px}
+.prep{display:inline-block}
 .note{margin-top:34px;max-width:36em}
 
 /* два взгляда */
@@ -120,7 +123,7 @@ section{padding-block:var(--gap);position:relative}
 .colh{font-weight:700;font-size:17px;line-height:1.25;padding:10px 12px;border-radius:14px;background:var(--rose)}
 .colh b{display:block;font:800 24px/1.1 Dis,Txt;letter-spacing:.02em}
 .rowh{grid-column:1/-1;font-weight:700;font-size:17px;line-height:1.25;margin-top:8px;padding:10px 12px;border-radius:14px;background:var(--sky)}
-.card{position:relative;display:block;border-radius:20px;overflow:hidden;aspect-ratio:1;text-align:left;background:#fff;transition:transform .15s}
+.card{position:relative;display:block;border-radius:20px;overflow:hidden;aspect-ratio:1;text-align:left;background:#fff}
 .card img{width:100%;height:100%;object-fit:cover}
 .card span.lb{position:absolute;left:8px;bottom:8px;background:var(--shell);border-radius:11px;padding:3px 6px 4px 10px;font:800 21px/1.15 Dis,Txt}
 .card[aria-pressed=true]{box-shadow:0 0 0 4px var(--ink)}
@@ -130,14 +133,14 @@ section{padding-block:var(--gap);position:relative}
 .s-sah{background:var(--rose);padding-bottom:64px}
 .sah{margin:14px auto 0;width:min(100%,760px)}
 .ltrs{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;max-width:640px}
-.ltrs button{aspect-ratio:1/1.12;border-radius:46% 46% 42% 42%/56% 56% 42% 42%;background:#F1E2BE;box-shadow:inset 0 -5px 0 #D9C290;font:800 clamp(22px,6.6vw,32px)/1 Dis,Txt;transition:transform .15s,background .15s}
-.ltrs button[aria-pressed=true]{background:#A9CB4C;box-shadow:inset 0 -5px 0 #86A834;transform:translateY(-5px)}
+.ltrs button{aspect-ratio:1/1.12;border-radius:46% 46% 42% 42%/56% 56% 42% 42%;background:#F1E2BE;box-shadow:inset 0 -5px 0 #D9C290;font:800 clamp(22px,6.6vw,32px)/1 Dis,Txt;transition:background .15s}
+.ltrs button[aria-pressed=true]{background:#A9CB4C;box-shadow:inset 0 -5px 0 #86A834;translate:0 -5px}
 .sahw{margin-top:20px;display:flex;align-items:center;gap:14px;min-height:92px}
 .sahw p{line-height:1.25}
 
 /* соседка */
 .s-ays{background:var(--sky);padding-top:0}
-.s-ays .pic{width:100%;max-height:640px;object-fit:cover;object-position:50% 60%}
+.s-ays .pic{width:100%;object-fit:cover;object-position:50% 60%}
 .s-ays .wrap{padding-top:36px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .chip{min-height:48px;padding:8px 18px;border-radius:14px;background:var(--shell);font-weight:700;font-size:18px}
@@ -211,30 +214,99 @@ section{padding-block:var(--gap);position:relative}
 .sheet img{width:min(100%,400px);height:auto;border-radius:10px;transform:rotate(-1.6deg)}
 .sheet .btn{margin-top:22px}
 
-/* реклама 2 */
-.s-alt{background:var(--shell);padding-bottom:0}
+/* узнаёшь себя */
+.s-prob{background:var(--ink);color:#fff}
+.prob{margin:34px 0 36px;display:grid;gap:22px}
+.prob li{font:800 clamp(25px,6.6vw,42px)/1.12 Dis,Txt;letter-spacing:-.01em;max-width:21em;text-wrap:balance;will-change:transform}
+.s-prob .lead{color:#EFE2EA}
+.s-prob .btn{margin-top:26px}
+
+/* Alterna: мешок и ноутбук */
+.s-alt{background:var(--shell)}
 .sackrow{display:grid}
 .sackrow img{width:min(58vw,300px);justify-self:center;margin-top:20px}
-.laptop{margin:16px calc(var(--pad)*-1) 0;max-width:none;width:calc(100% + var(--pad)*2)}
-.inside{margin-top:22px;display:grid;gap:18px}
-.inside li{display:grid;grid-template-columns:122px 1fr;gap:14px;align-items:baseline;line-height:1.35}
-.inside b{font:800 40px/1 Dis,Txt;letter-spacing:-.03em;white-space:nowrap}
-.tim{margin-top:64px;display:grid;gap:22px}
-.tim .who{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center}
-.tim .who img{width:112px;height:112px;border-radius:50%;object-fit:cover}
-.tim .cert{border-radius:12px;width:min(100%,460px)}
-.revs{margin-top:44px;display:grid;gap:14px}
-.revs img{border-radius:16px;width:100%;max-width:549px}
+.lap{margin:28px calc(var(--pad)*-1) 0}
+.lapimg{position:relative;max-width:940px;margin:0 auto}
+.lapimg>img{width:100%}
+.scr{position:absolute;left:0;top:0;width:1000px;height:625px;transform-origin:0 0;overflow:hidden;border-radius:10px;background:#fff;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;visibility:hidden}
+.scr.on{visibility:visible}
+.scr.drag{cursor:grabbing}
+.scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none;transition:transform .5s cubic-bezier(.22,.8,.3,1);will-change:transform}
+.scr.drag img,.scr img.jump{transition:none}
+.lapnav{display:grid;grid-template-columns:52px 1fr 52px;gap:12px;align-items:center;max-width:560px;margin:6px auto 0;padding:0 var(--pad)}
+.arr{width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;transition:transform .15s}
+.arr:active{transform:scale(.92)}
+.arr svg{width:22px;height:22px}
+.cap{text-align:center;line-height:1.3;min-height:4.4em;display:flex;flex-direction:column;justify-content:center;font-size:17px;color:var(--ink2);text-wrap:balance}
+.cap b{font:800 23px/1.15 Dis,Txt;color:var(--ink);margin-bottom:3px}
+.dots{display:flex;justify-content:center}
+.dots button{width:32px;height:44px;display:grid;place-items:center}
+.dots button:before{content:"";width:11px;height:11px;border-radius:11px;background:#D5DDB9;transition:width .25s,background .25s}
+.dots button[aria-current=true]:before{width:26px;background:var(--cat)}
+.demo{margin:26px auto 0;max-width:560px;text-align:center;display:grid;gap:14px;justify-items:center;text-wrap:balance}
 
+/* демо окном поверх страницы */
+.dm{width:min(1180px,100vw - 48px);height:min(840px,100dvh - 48px);max-width:none;max-height:none;margin:auto;padding:0;border:0;border-radius:22px;overflow:hidden;background:#fff;color:var(--ink);flex-direction:column}
+.dm[open]{display:flex}
+.dm::backdrop{background:rgba(59,22,48,.6)}
+.dmh{flex:none;display:flex;align-items:center;justify-content:space-between;padding:8px 8px 8px 20px;background:var(--fis)}
+.dmh .btn{min-height:44px;padding:8px 18px;border-radius:12px;font-size:16px}
+.dmf{flex:1;min-height:0}
+.dmf iframe{display:block;width:100%;height:100%;border:0}
+@media (max-width:759px){.dm{width:100vw;height:100dvh;border-radius:0}}
+
+/* цифры */
+.s-in{background:var(--fis2)}
+.nums{margin:36px 0 40px;display:grid;grid-template-columns:1fr 1fr;gap:34px 18px}
+.nums b{display:block;font:800 clamp(50px,15vw,92px)/.95 Dis,Txt;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.nums h3{font-size:20px;margin-top:8px;text-wrap:balance}
+.nums p{font-size:16px;line-height:1.35;color:var(--ink2);margin-top:5px}
+
+/* путь: хвост растёт */
+.s-way{background:var(--sky)}
+.way{position:relative;margin-top:30px}
+.kot{width:132px;position:relative;z-index:2;margin-left:-14px}
+#wtail{position:absolute;left:0;top:0;width:104px;overflow:visible;z-index:1}
+.way ol{padding:4px 0 0 104px;display:grid;gap:12px}
+.way li{background:var(--shell);border-radius:22px;padding:16px 18px 18px;display:grid;gap:6px;transform-origin:0 50%}
+.way li b{font:800 38px/1 Dis,Txt;letter-spacing:-.02em;width:max-content;padding:3px 10px 5px;margin-left:-6px;border-radius:0 .3em .3em 0;transition:background .3s}
+.way li.on b{background:var(--cat)}
+.way h3{font-size:21px}
+.way p{font-size:16px;line-height:1.4;color:var(--ink2);margin-top:4px}
+.fine{font-size:16px;line-height:1.45;margin-top:26px;max-width:38em}
+
+/* Тимур */
+.s-tim{background:var(--shell);overflow:clip}
+.timg{display:grid;gap:34px}
+.tpic{position:relative;width:min(100%,430px);padding-bottom:64px}
+.tph{width:84%;border-radius:30px;aspect-ratio:4/5;object-fit:cover}
+.tpic .cert{position:absolute;right:0;bottom:0;width:56%;border-radius:10px;transform:rotate(4deg);box-shadow:0 0 0 6px var(--shell)}
+.facts{margin-top:26px;display:flex;gap:34px;flex-wrap:wrap;line-height:1.3}
+.facts b{display:block;font:800 40px/1.05 Dis,Txt;letter-spacing:-.02em}
+
+/* отзывы */
+.s-rev{background:var(--fis2);overflow:clip}
+.revs{margin-top:32px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(var(--pad),calc((100vw - 1080px)/2 + var(--pad)));padding:6px max(var(--pad),calc((100vw - 1080px)/2 + var(--pad))) 14px;scrollbar-width:none}
+.revs::-webkit-scrollbar{display:none}
+.revs li{flex:none;width:min(80vw,350px);scroll-snap-align:start;background:#fff;border-radius:26px 26px 26px 6px;padding:22px 22px 24px;font-size:18px;line-height:1.45}
+.revs li:nth-child(even){background:var(--ink);color:#fff}
+
+/* цена */
 .s-price{background:var(--shell)}
-.price{background:var(--cat);border-radius:32px;padding:32px 24px 28px;display:grid;gap:20px}
-.price .sum{font:800 clamp(92px,28vw,170px)/.85 Dis,Txt;letter-spacing:-.03em}
+.price{margin-top:30px;background:var(--cat);border-radius:32px;padding:32px 24px 28px;display:grid;gap:20px}
+.price .sum{font:800 clamp(92px,28vw,170px)/.85 Dis,Txt;letter-spacing:-.03em;width:max-content;transform-origin:0 60%}
+.price .pr{display:grid;gap:20px}
 .price ul{display:grid;gap:8px;font-weight:600}
 .price li{padding-left:30px;position:relative;line-height:1.35}
 .price li svg{position:absolute;left:0;top:.18em;width:20px;height:20px}
-.price .btns{display:grid;gap:10px}
+.price .btns,.ebtn{display:grid;gap:10px}
 .price small{font-size:16px;line-height:1.4}
-.faq{margin-top:28px}
+.parts{margin-top:14px;display:grid;gap:12px}
+.parts>div{background:var(--fis2);border-radius:24px;padding:20px 22px 22px}
+.parts h3{font-size:30px}
+.parts p{font-size:17px;line-height:1.4;margin-top:6px}
+.faq{margin-top:84px}
+.faq h2{margin-bottom:16px}
 .faq details{border-bottom:2px solid var(--fis)}
 .faq summary{list-style:none;cursor:pointer;padding:18px 36px 18px 0;font-weight:700;font-size:20px;line-height:1.25;position:relative}
 .faq summary::-webkit-details-marker{display:none}
@@ -242,10 +314,19 @@ section{padding-block:var(--gap);position:relative}
 .faq details[open] summary:after{transform:translateY(-25%) rotate(225deg)}
 .faq details p{padding:0 0 20px;max-width:36em}
 
-.s-end{background:var(--fis);padding-bottom:40px}
-.s-end .btn{margin-top:24px}
-footer{margin-top:72px;font-size:16px;line-height:1.5;color:#4b2a40}
+.s-end{background:var(--fis);padding:64px 0 40px}
+.s-price{padding-bottom:calc(var(--gap) + 150px)}
+.endcat{position:absolute;bottom:100%;width:230px;height:216px;overflow:hidden;margin-left:-8px}
+.endcat img{width:230px}
+.ebtn{margin-top:26px;justify-items:start}
+footer{margin-top:64px;font-size:16px;line-height:1.5;color:#4b2a40}
 footer a{display:inline-block;padding:8px 0}
+
+/* лапки */
+.paw{position:absolute;width:26px;height:26px;color:var(--ink);pointer-events:none;z-index:5}
+.picw{overflow:hidden;max-height:640px}
+.picw .pic{will-change:transform}
+.fly{position:absolute;z-index:6;pointer-events:none;font:700 19px/1 Txt;background:var(--ink);color:#fff;border-radius:10px;padding:5px 9px 7px}
 
 @media (min-width:760px){
  :root{--pad:32px;--gap:120px}
@@ -260,9 +341,12 @@ footer a{display:inline-block;padding:8px 0}
  .ppl{grid-template-columns:repeat(6,1fr)}
  .three{max-width:none;grid-template-columns:repeat(3,1fr)}.three li{display:grid;gap:2px}.three .dis{font-size:60px}
  .price{grid-template-columns:1fr 1fr;padding:48px;align-items:center;gap:32px}
- .revs{grid-template-columns:1fr 1fr;align-items:start}
- .inside{grid-template-columns:1fr 1fr;gap:26px 40px}
- .tim{grid-template-columns:1fr 460px;align-items:center}
+ .nums{grid-template-columns:repeat(3,1fr);gap:48px 32px}
+ .timg{grid-template-columns:430px 1fr;align-items:center;gap:60px}
+ .parts{grid-template-columns:1fr 1fr}.parts>p{grid-column:1/-1}
+ .way li{grid-template-columns:110px 1fr;align-items:start;padding:20px 26px 24px}
+ .way ol{padding-left:128px;max-width:860px}
+ .ebtn{grid-template-columns:max-content max-content}
  .sheet{grid-template-columns:1fr 400px;align-items:center}
  .sackrow{grid-template-columns:1fr 400px;align-items:center}
 }
@@ -275,7 +359,7 @@ footer a{display:inline-block;padding:8px 0}
  .msg.me{justify-self:start;margin-left:48px}
  .msg.me .dis{font-size:36px}
 }
-@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.spr i{transform:translateX(-40%)}.house .no.yes{background:var(--shell);color:var(--ink);font:800 24px/1.15 Dis,Txt;padding:4px 8px 6px 12px;animation-duration:1.5s}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.spr i{transform:translateX(-40%)}.house .no.yes{background:var(--shell);color:var(--ink);font:800 24px/1.15 Dis,Txt;padding:4px 8px 6px 12px;animation-duration:1.5s;z-index:7}
 .house .no{animation:none}}
 </style>
 </head>
@@ -307,9 +391,9 @@ footer a{display:inline-block;padding:8px 0}
   <h2>Вместо предлога турок цепляет хвост</h2>
   <p class="lead" style="margin-top:18px">По-русски кот сидит <b>в</b> шкафу, <b>на</b> столе или <b>у</b> соседки. Три предлога. Турок берёт слово и цепляет один хвост сзади. Впереди пусто.</p>
   <div class="rows">
-   <div class="row"><img src="media/c-dolapta.webp" width="600" height="600" loading="lazy" alt="Кот сидит в шкафу"><div><p>в шкафу</p><span class="dis" lang="tr"><span class="w">dolap<i class="tail">ta<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></div><button class="say" data-say="Dolapta." aria-label="Послушать: Dolapta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button></div>
-   <div class="row"><img src="media/c-masada.webp" width="600" height="600" loading="lazy" alt="Кот сидит на столе"><div><p>на столе</p><span class="dis" lang="tr"><span class="w">masa<i class="tail">da<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></div><button class="say" data-say="Masada." aria-label="Послушать: Masada"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button></div>
-   <div class="row"><img src="media/ayse-s.webp" width="600" height="600" loading="lazy" alt="Кот сидит в окне рядом с Айше"><div><p>у Айше</p><span class="dis" lang="tr"><span class="w">Ayşe'<i class="tail">de<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></div><button class="say" data-say="Ayşe'de." aria-label="Послушать: Ayşe'de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button></div>
+   <div class="row"><img src="media/c-dolapta.webp" width="600" height="600" loading="lazy" alt="Кот сидит в шкафу"><div><p><span class="prep">в</span> шкафу</p><span class="dis" lang="tr"><span class="w">dolap<i class="tail">ta<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></div><button class="say" data-say="Dolapta." aria-label="Послушать: Dolapta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button></div>
+   <div class="row"><img src="media/c-masada.webp" width="600" height="600" loading="lazy" alt="Кот сидит на столе"><div><p><span class="prep">на</span> столе</p><span class="dis" lang="tr"><span class="w">masa<i class="tail">da<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></div><button class="say" data-say="Masada." aria-label="Послушать: Masada"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button></div>
+   <div class="row"><img src="media/ayse-s.webp" width="600" height="600" loading="lazy" alt="Кот сидит в окне рядом с Айше"><div><p><span class="prep">у</span> Айше</p><span class="dis" lang="tr"><span class="w">Ayşe'<i class="tail">de<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></div><button class="say" data-say="Ayşe'de." aria-label="Послушать: Ayşe'de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button></div>
   </div>
   <p class="note">В учебнике это <b lang="tr">bulunma hâli</b>, местный падеж. Он отвечает на три вопроса: <b lang="tr">Nerede?</b> где, <b lang="tr">Kimde?</b> у кого, <b lang="tr">Nede?</b> в чём или на чём.</p>
  </div>
@@ -340,7 +424,7 @@ footer a{display:inline-block;padding:8px 0}
 </section>
 
 <section class="s-ays" id="imena">
- <img class="pic" src="media/ayse.webp" width="1100" height="880" loading="lazy" alt="Соседка Айше в красном свитере выглядывает из окна, рядом на подоконнике сидит кот">
+ <div class="picw"><img class="pic" src="media/ayse.webp" width="1100" height="880" loading="lazy" alt="Соседка Айше в красном свитере выглядывает из окна, рядом на подоконнике сидит кот"></div>
  <div class="wrap">
   <h2>Дома пусто. Кот у соседки</h2>
   <p class="lead" style="margin-top:18px">После имени, города и района перед хвостом ставят апостроф. Так видно, где кончилось имя. В речи его не слышно, на письме забывать нельзя.</p>
@@ -402,46 +486,118 @@ footer a{display:inline-block;padding:8px 0}
  </div>
 </section>
 
+<section class="s-prob" id="znakomo">
+ <div class="wrap">
+  <h2>Узнаёшь себя?</h2>
+  <ul class="prob">
+   <li>Суффиксов много, и непонятно, какой ставить первым</li>
+   <li>Сегодня алфавит, завтра прошедшее время, порядка нет</li>
+   <li>Слова забываются через пару дней</li>
+   <li>Турки говорят быстро, и знакомые слова сливаются</li>
+   <li>К врачу и в аптеку идёшь с переводчиком</li>
+  </ul>
+  <p class="lead">Хотя бы один пункт про тебя? Дальше покажу место, где турецкий лежит по порядку.</p>
+  <a class="btn o" href="#cena">Получить доступ</a>
+ </div>
+</section>
+
 <section class="s-alt" id="alterna">
  <div class="wrap">
   <div class="sackrow">
    <div><h2>Кота в мешке не продаю. Показываю, что внутри</h2>
-   <p class="lead" style="margin-top:18px">Alterna это мой турецкий, разложенный по полкам. Грамматика, слова, фразы, фильмы и план, что делать сегодня. Объяснения на русском.</p></div>
+   <p class="lead" style="margin-top:18px">Alterna это мой турецкий, разложенный по полкам. Объяснения на русском, открывается на телефоне и ноутбуке. Экран ниже листается.</p></div>
    <img src="media/sack.webp" width="573" height="601" loading="lazy" alt="Рыжий кот выглядывает из мешка">
   </div>
-  <img class="laptop" src="media/laptop.webp" width="1029" height="525" loading="lazy" alt="Ноутбук с подборкой ресурсов Alterna для уровня A1: ютуб, мультфильмы, подкасты, приложения. Рядом лежит кот.">
-  <ul class="inside">
-   <li><b>128</b><span>гайдов по грамматике, от алфавита до причастий</span></li>
-   <li><b>131</b><span>блок слов и фраз с чтением кириллицей: врач, банк, аренда, работа</span></li>
-   <li><b>1716</b><span>фильмов, книг, мультфильмов и подкастов по уровням</span></li>
-   <li><b>A0-C1</b><span>тест на уровень и дорожная карта по неделям</span></li>
-  </ul>
-  <div class="tim">
-   <div><div class="who"><img src="media/timur.webp" width="320" height="320" loading="lazy" alt="Тимур Ахметов на выпускном университета Акдениз"><h3>Я Тимур. Прошёл этот путь сам</h3></div>
-   <p style="margin-top:18px;max-width:32em">Я из Казахстана, учусь в Анталье. Турецкий начинал с нуля и дошёл до C1. Путался в суффиксах, молчал, когда турки говорили быстро. Всё, что помогло, сложил в Alterna.</p></div>
-   <img class="cert" src="media/cert.webp" width="920" height="638" loading="lazy" alt="Сертификат C1 по турецкому языку, TÖMER университета Акдениз, на имя Тимура Ахметова">
+  <div class="lap" id="lap" role="group" aria-roledescription="карусель" aria-label="Экраны платформы Alterna">
+   <div class="lapimg"><img src="media/laptop.webp?v=2" width="985" height="818" loading="lazy" alt="Ноутбук с платформой Alterna, рядом лежит рыжий кот"><div class="scr" id="scr"></div></div>
+   <div class="lapnav"><button class="arr" id="lprev" aria-label="Предыдущий экран"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><p class="cap" id="lcap"></p><button class="arr" id="lnext" aria-label="Следующий экран"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+   <div class="dots" id="ldots"></div>
   </div>
-  <div class="revs">
-   <img src="media/r71.webp" width="549" height="228" loading="lazy" alt="Отзыв: самое крутое для меня, интерактивные тренажёры по новой лексике с озвучкой. По одному из них подготовилась к встрече, на ней действительно были такие вопросы, и я смогла на них ответить">
-   <img src="media/r72.webp" width="540" height="146" loading="lazy" alt="Отзыв: платформа очень понравилась, всё продумано и структурировано, сразу есть всё необходимое для моего уровня">
+  <div class="demo"><p>Хочешь понажимать? Часть разделов открыта, регистрация не нужна.</p><button class="btn" id="demo">Открыть демо платформы</button></div>
+ </div>
+</section>
+
+<section class="s-in" id="vnutri">
+ <div class="wrap">
+  <h2>Весь турецкий в одной платформе</h2>
+  <ul class="nums">
+   <li><b data-n="128">128</b><h3>гайдов по грамматике</h3><p>58 для A1-A2 и 70 для B1-C1</p></li>
+   <li><b data-n="131">131</b><h3>блок слов и фраз</h3><p>с переводом и чтением кириллицей</p></li>
+   <li><b data-n="109">109</b><h3>интерактивных тренажёров</h3><p>закрепляешь тему, пока она свежая</p></li>
+   <li><b data-n="1716">1716</b><h3>фильмов, книг и подкастов</h3><p>разложены по уровням</p></li>
+   <li><b data-n="36">36</b><h3>гайдов для работы</h3><p>собеседование, коллеги, клиенты</p></li>
+   <li><b data-n="32">32</b><h3>блока к экзаменам</h3><p>формат и задания от A1 до C1</p></li>
+  </ul>
+  <a class="btn o" href="#cena">Получить доступ</a>
+ </div>
+</section>
+
+<section class="s-way" id="put">
+ <div class="wrap">
+  <h2>Хвост растёт от A0 до C1</h2>
+  <p class="lead" style="margin-top:18px">Тест покажет твой уровень, а дорожная карта ведёт дальше: гайд, слова по теме, тренажёр, проверка в конце.</p>
+  <div class="way" id="way">
+   <img class="kot" src="media/kot.webp" width="252" height="425" loading="lazy" alt="Рыжий кот сидит наверху, его хвост тянется вниз через все уровни">
+   <svg id="wtail" aria-hidden="true"></svg>
+   <ol>
+    <li><b>A0</b><div><h3>Читаю и представляюсь</h3><p>4 недели, около 200 слов. Звуки, гармония гласных, первые фразы о себе</p></div></li>
+    <li><b>A1</b><div><h3>Справляюсь в магазине и кафе</h3><p>11 недель, около 700 слов. Падежи и три времени, этот гайд отсюда</p></div></li>
+    <li><b>A2</b><div><h3>Рассказываю о прошлом и планах</h3><p>12 недель, около 1500 слов. Врач, банк, документы, гостиница</p></div></li>
+    <li><b>B1</b><div><h3>Говорю о быте и работе</h3><p>3-4 месяца, около 3000 слов. Уже понятна суть новостей</p></div></li>
+    <li><b>B2</b><div><h3>Спорю и смотрю сериалы</h3><p>4-5 месяцев, около 5000 слов. Сложные предложения и стиль речи</p></div></li>
+    <li><b>C1</b><div><h3>Учусь и работаю на турецком</h3><p>5-6 месяцев, больше 8000 слов. Отдельный модуль к TÖMER</p></div></li>
+   </ol>
+  </div>
+  <p class="fine">Сроки ориентировочные, при 5 занятиях в неделю по 45-60 минут. Занимаешься меньше? Выйдет дольше, порядок останется.</p>
+ </div>
+</section>
+
+<section class="s-tim" id="timur">
+ <div class="wrap timg">
+  <div class="tpic"><img class="tph" src="media/timur-antalya.webp" width="720" height="960" loading="lazy" alt="Тимур на набережной Антальи"><img class="cert" src="media/cert.webp" width="920" height="638" loading="lazy" alt="Сертификат C1 по турецкому языку, TÖMER университета Акдениз, на имя Тимура Ахметова"></div>
+  <div>
+   <h2>Привет, я Тимур</h2>
+   <p class="lead" style="margin-top:18px">Я из Казахстана, живу и учусь в Анталье. Турецкий начинал с нуля и дошёл до C1, сертификат на фото. Путался в суффиксах, молчал, когда турки говорили быстро. Всё, что помогло мне, лежит в Alterna по порядку.</p>
+   <ul class="facts"><li><b>4 млн</b>просмотров в Threads</li><li><b>2,5 тыс.</b>человек читают канал</li></ul>
   </div>
  </div>
 </section>
 
+<section class="s-rev" id="otzyvy">
+ <div class="wrap"><h2>Что пишут ученики</h2><p class="lead" style="margin-top:18px">Имена скрыты, слова без правок. Длинные сообщения показаны частично.</p></div>
+ <ul class="revs" tabindex="0" aria-label="Отзывы учеников, листай вбок">
+  <li>Понимать понимала, но говорить не говорила. … Сейчас разбираю грамматику и уже понимаю почему я отвечаю именно так. Сразу появилась уверенность и вести диалоги стало легче.</li>
+  <li>По одному из тренажёров я подготовилась к встрече, и на ней действительно были такие вопросы, и я смогла на них ответить</li>
+  <li>Я несколько раз начинала учить турецкий язык и каждый раз говорила себе, зачем мне это нужно!? Но благодаря Вам я каждый день изучаю что-то новое, хотя бы просто читаю.</li>
+  <li>У меня приобретен курс с нуля, и это лучший старт в турецкий, который можно придумать)</li>
+  <li>Установила платформу на телефон. … Все материалы распределены по уровням. … если меня интересует какой-то конкретный вопрос, я читаю объяснения на платформе, где все понятно и с примерами.</li>
+ </ul>
+</section>
+
 <section class="s-price" id="cena">
  <div class="wrap">
+  <h2>Весь путь одним платежом</h2>
   <div class="price">
-   <div><h3>Alterna, весь турецкий</h3><p class="sum">30 €</p><p style="margin-top:14px;font-weight:700;font-size:20px">Один раз. Доступ навсегда</p></div>
-   <div style="display:grid;gap:20px">
-    <ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>Все уровни, от A0 до C1</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>Тест на уровень и план по неделям</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>Карточки, которые возвращают забытые слова</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>Новые материалы бесплатно</li></ul>
+   <div><h3>Alterna, A0-C1</h3><p class="sum">30 €</p><p style="margin-top:14px;font-weight:700;font-size:20px">Один раз. Доступ навсегда</p></div>
+   <div class="pr">
+    <ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>128 гайдов по грамматике</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>131 блок лексики и 109 тренажёров</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>1716 фильмов, книг и подкастов</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>36 гайдов для работы, 32 блока к экзаменам</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>Новые материалы бесплатно</li></ul>
     <div class="btns"><a class="btn" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" rel="noopener">Купить Alterna</a><a class="btn l" href="https://wa.me/message/RCHLEOGGLZ5OC1" rel="noopener">Спросить в WhatsApp</a></div>
-    <small>Плюс комиссия сервиса оплаты, сумму видно заранее.</small>
+    <small>Оплата на lava.top, подписки нет. Плюс комиссия сервиса, сумму видно заранее.</small>
    </div>
   </div>
-  <div class="faq">
-   <details><summary>У меня совсем ноль</summary><p>Начинаешь с A0: звуки, гармония гласных, первые фразы о себе. Всё объясняется на русском.</p></details>
-   <details><summary>Мало времени</summary><p>Хватит 5-10 минут в день. Доступ остаётся навсегда, поэтому догонять никого не надо.</p></details>
-   <details><summary>Чем платить?</summary><p>Картой Kaspi, Halyk или Freedom. Не проходит? Напиши в WhatsApp, разберёмся.</p></details>
+  <div class="parts">
+   <div><h3>A0-A2</h3><p>Начинаю с нуля или почти с нуля: карта по модулям, гармония гласных, все шесть падежей, врач, аптека, магазин</p></div>
+   <div><h3>B1-C1</h3><p>База есть, хочу говорить свободно: своя карта, чтение, слушание, разговор, письмо, таблица прогресса по темам</p></div>
+   <p>Обе части открываются сразу.</p>
+  </div>
+  <div class="faq" id="voprosy">
+   <h2>Частые вопросы</h2>
+   <details><summary>Я совсем не знаю турецкий. Подойдёт?</summary><p>Да. Начинаешь с A0: звуки и буквы, гармония гласных, первые предложения. Всё объясняется на русском.</p></details>
+   <details><summary>База уже есть. С чего начать?</summary><p>Пройди тест на уровень внутри платформы. Он покажет, с какой части и с какого модуля идти.</p></details>
+   <details><summary>Мало времени, успею?</summary><p>Хватит 5-10 минут в день. Доступ остаётся навсегда, поэтому догонять никого не надо.</p></details>
+   <details><summary>На чём заниматься?</summary><p>Alterna открывается в Notion на телефоне, планшете и ноутбуке.</p></details>
+   <details><summary>Есть подготовка к экзамену?</summary><p>Да, 32 блока к экзаменам уровней от A1 до C1. Они входят в общий доступ.</p></details>
+   <details><summary>Как оплатить?</summary><p>На lava.top. Из России картой или по СБП, из других стран картой, Apple Pay или PayPal. Не проходит? Напиши в WhatsApp, разберёмся.</p></details>
   </div>
  </div>
 </section>
@@ -449,12 +605,15 @@ footer a{display:inline-block;padding:8px 0}
 
 <section class="s-end">
  <div class="wrap">
-  <h2>Новые гайды выходят в Telegram</h2>
-  <p class="lead" style="margin-top:18px">Там же можно написать в комментариях, сколько звонков из десяти вышло. Кот читает.</p>
-  <a class="btn" href="https://t.me/timur_turkish" rel="noopener">Открыть канал Тимур Туркиш</a>
+  <div class="endcat"><img src="media/kot-peek.webp" width="328" height="389" loading="lazy" alt="Рыжий кот выглядывает из-за края"></div>
+  <h2>Кот пойман. Теперь турецкий</h2>
+  <p class="lead" style="margin-top:18px">Открываешь страницу “Начни здесь”, проходишь тест и видишь свой первый модуль.</p>
+  <div class="ebtn"><a class="btn o" href="#cena">Получить доступ</a><a class="btn l" href="https://t.me/timur_turkish" rel="noopener">Открыть канал Тимур Туркиш</a></div>
+  <p class="fine">В канале выходят новые гайды. Напиши в комментариях, сколько звонков из десяти вышло. Кот читает.</p>
   <footer><p>Тимур Ахметов, Alterna. Эмре, Айше и кот придуманы для этого гайда.</p><a href="https://docs.google.com/document/d/1Cqd_cRXItySNCJ6avrhWWzH2eskAl4A3aVYJxl9Hz5k/edit?usp=sharing" rel="noopener">Договор оферты</a></footer>
  </div>
 </section>
+<dialog class="dm" id="dm" aria-label="Демо платформы Alterna"><div class="dmh"><b>Демо платформы</b><button class="btn" id="dmx">Закрыть</button></div><div class="dmf" id="dmf"></div></dialog>
 
 <script>
 (()=>{
@@ -474,7 +633,7 @@ const pick=()=>{if(!syn)return;const v=syn.getVoices();voice=v.find(x=>/^tr/i.te
 if(syn){pick();syn.addEventListener&&syn.addEventListener('voiceschanged',pick)}else document.body.classList.add('novoice');
 const speak=t=>{if(!syn||document.body.classList.contains('novoice'))return;syn.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='tr-TR';if(voice)u.voice=voice;u.rate=.88;syn.speak(u)};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say)});
-const wag=el=>{el.classList.remove('wag');void el.offsetWidth;el.classList.add('wag')};
+const wag=el=>{el.classList.remove('wag');void el.offsetWidth;el.classList.add('wag');window.kedi&&kedi.snap(el)};
 const press=(box,b)=>$$('button',box).forEach(x=>x.setAttribute('aria-pressed',x===b));
 
 /* места */
@@ -498,11 +657,11 @@ Object.keys(P).sort((a,b)=>P[b].w*P[b].h-P[a].w*P[a].h).forEach(k=>{const p=P[k]
 const show=()=>{order.forEach((k,i)=>spr[k].classList.toggle('on',i===Math.min(n,7)));[n,n+1].forEach(i=>order[i]&&spr[order[i]].load())};
 house.addEventListener('click',e=>{const b=e.target.closest('.spot');if(!b||lock||n>=8)return;const k=b.dataset.k,[w,ru,Ru]=S[k];
  if(k!==order[n]){const s=document.createElement('span');s.className='no';s.lang='tr';s.textContent=cap(k)+' değil';const p=P[k];s.style.left=`clamp(80px,${pct(p.l+p.w/2,W)},calc(100% - 80px))`;s.style.top=pct(p.t+p.h/2,H);house.append(s);setTimeout(()=>s.remove(),1400);
-  if(!ans.dataset.k)ans.innerHTML=`<div><span class="dis" lang="tr">${cap(k)} değil</span><small>${Ru} его нет</small></div>`;speak(cap(k)+' değil');return}
+  if(!ans.dataset.k)ans.innerHTML=`<div><span class="dis" lang="tr">${cap(k)} değil</span><small>${Ru} его нет</small></div>`;window.kedi&&kedi.miss(ans);speak(cap(k)+' değil');return}
  lock=true;ans.dataset.k=k;ans.innerHTML=`<div class="pop"><span class="dis" lang="tr">Kedi ${word(w,k.slice(w.length))}</span><small>Кот ${ru}</small></div><button class="say" data-say="Kedi ${k}." aria-label="Послушать">${SPK}</button>`;speak(`Kedi ${k}.`);
- const y=document.createElement('span'),py=P[k];y.className='no yes';y.lang='tr';y.innerHTML=word(w,k.slice(w.length));y.style.left=`clamp(80px,${pct(py.l+py.w/2,W)},calc(100% - 80px))`;y.style.top=pct(py.t-26,H);house.append(y);setTimeout(()=>y.remove(),1500);
+ const y=document.createElement('span'),py=P[k];y.className='no yes';y.lang='tr';y.innerHTML=word(w,k.slice(w.length));y.style.left=`clamp(80px,${pct(py.l+py.w/2,W)},calc(100% - 80px))`;y.style.top=pct(py.t-26,H);house.append(y);setTimeout(()=>y.remove(),1500);window.kedi&&kedi.found(pct(py.l+py.w/2,W),pct(py.t+py.h/2,H));
  n++;cnt.textContent=n+' из 8';
- setTimeout(()=>{lock=false;show();if(n===8){done.classList.add('on');cnt.textContent='Кот пойман';done.scrollIntoView({block:'nearest'})}},n===8?900:1500)});
+ setTimeout(()=>{lock=false;show();if(n===8){window.kedi&&kedi.win();done.classList.add('on');cnt.textContent='Кот пойман';done.scrollIntoView({block:'nearest'})}},n===8?900:1500)});
 $('#again').addEventListener('click',()=>{n=0;delete ans.dataset.k;cnt.textContent='0 из 8';ans.innerHTML='<div>Нажми туда, где сидит кот</div>';done.classList.remove('on');show();$('#top').scrollIntoView()});
 show();
 
@@ -548,6 +707,63 @@ const E=[['Ali parkda',`Ali ${word('park','ta')}`,'Али в парке. Бук�
 const errs=$('#errs');E.forEach(([b,g,w])=>{const el=document.createElement('button');el.className='err';el.setAttribute('aria-expanded','false');el.innerHTML=`<span class="bad" lang="tr">${b}</span><span class="hint">Показать, как надо</span><span class="good" lang="tr">${g}</span><span class="why">${w}</span>`;errs.append(el)});
 errs.addEventListener('click',e=>{const b=e.target.closest('.err');if(!b)return;const on=b.classList.toggle('on');b.setAttribute('aria-expanded',on);if(on)speak($('.good',b).textContent)});
 
+/* ноутбук: экраны платформы */
+{const HM=[0.700785,0.001997,0.103415,0.0,0.529151,0.029117,0.0,0.0044,1.0],SW=1000,SH=625,D=[
+ ['home','Главная','План, грамматика, слова и подборки на одной странице'],
+ ['chisla','Гайд про числа','Числа, возраст и цены в картинках'],
+ ['temy','Слова по темам','Еда, ресторан, семья, транспорт, дом. Всего 131 блок'],
+ ['saat','Гайд про время','Который час по-турецки, история у часовой башни'],
+ ['dela','Турецкий для дел','Врач, аптека, касса, возврат товара'],
+ ['firin','Гайд про множественное число','Урок в пекарне в Кадыкёе'],
+ ['treker','Трекер занятий','Видно, сколько ты читаешь, слушаешь и говоришь']];
+const lap=$('#lap'),scr=$('#scr'),box=scr.parentElement,dots=$('#ldots'),cp=$('#lcap'),n=D.length;
+let c=0,used=false,seen=false,hover=false,tm=0;
+const im=D.map(([k,t,d])=>{const i=new Image();i.alt=t+'. '+d;i.draggable=false;i.dataset.s='media/s-'+k+'.webp';i.pos=null;scr.append(i);return i});
+D.forEach(([,t],i)=>{const b=document.createElement('button');b.setAttribute('aria-label',t);b.onclick=()=>{stop();go(i)};dots.append(b)});
+const off=i=>{let o=(i-c)%n;if(o<0)o+=n;return o>n/2?o-n:o};
+const draw=dx=>im.forEach((x,i)=>{const o=off(i);x.classList.toggle('jump',x.pos===null||Math.abs(o-x.pos)>1);x.pos=o;x.style.transform='translateX('+(o*100+dx)+'%)';x.setAttribute('aria-hidden',o!==0);if(seen&&Math.abs(o)<2&&!x.src)x.src=x.dataset.s});
+const go=i=>{c=(i+n)%n;draw(0);const [,t,d]=D[c];cp.innerHTML='<b>'+t+'</b>'+d;$$('button',dots).forEach((b,k)=>b.setAttribute('aria-current',k===c))};
+const fit=()=>{const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;const m=(r,q)=>HM[r*3+q]*[w,h,1][r]*[1/SW,1/SH,1][q];
+ scr.style.transform='matrix3d('+[m(0,0),m(1,0),0,m(2,0),m(0,1),m(1,1),0,m(2,1),0,0,1,0,m(0,2),m(1,2),0,m(2,2)].join(',')+')';scr.classList.add('on')};
+new ResizeObserver(fit).observe(box);fit();
+const stop=()=>{used=true;clearInterval(tm);cp.setAttribute('aria-live','polite')};
+const auto=on=>{clearInterval(tm);if(on&&!used&&!matchMedia('(prefers-reduced-motion:reduce)').matches)tm=setInterval(()=>{if(!hover&&!document.hidden)go(c+1)},3200)};
+new IntersectionObserver(e=>{if(!seen&&e.some(x=>x.isIntersecting)){seen=true;draw(0)}},{rootMargin:'700px'}).observe(lap);
+new IntersectionObserver(e=>auto(e[e.length-1].isIntersecting),{threshold:.45}).observe(box);
+$('#lprev').onclick=()=>{stop();go(c-1)};$('#lnext').onclick=()=>{stop();go(c+1)};
+lap.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();stop();go(c+(e.key==='ArrowRight'?1:-1))}});
+box.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hover=true});box.addEventListener('pointerleave',()=>{hover=false});
+let x0=null,dx=0,t0=0;
+scr.addEventListener('pointerdown',e=>{if(e.button)return;x0=e.clientX;dx=0;t0=performance.now();stop();try{scr.setPointerCapture(e.pointerId)}catch{}});
+scr.addEventListener('pointermove',e=>{if(x0===null)return;dx=(e.clientX-x0)/scr.getBoundingClientRect().width*100;if(Math.abs(dx)>1){scr.classList.add('drag');draw(dx)}});
+const up=e=>{if(x0===null)return;x0=null;scr.classList.remove('drag');void scr.offsetWidth;const fast=Math.abs(dx)>4&&performance.now()-t0<260;
+ if(e.type==='pointercancel')go(c);else if(Math.abs(dx)<1)go(c+1);else go(Math.abs(dx)>18||fast?c+(dx<0?1:-1):c)};
+scr.addEventListener('pointerup',up);scr.addEventListener('pointercancel',up);
+go(0)}
+
+/* демо открывается окном, человек остаётся на странице */
+{const dm=$('#dm'),f=$('#dmf');
+$('#demo').onclick=()=>{if(!f.firstChild){const i=document.createElement('iframe');i.src='../demo-alterna/?s=turkce-kedi-nerede&p=cena';i.title='Демо платформы Alterna';f.append(i)}dm.showModal();history.pushState({dm:1},'')};
+let buy=false;
+$('#dmx').onclick=()=>dm.close();dm.addEventListener('click',e=>{if(e.target===dm)dm.close()});
+dm.addEventListener('close',()=>{if(history.state&&history.state.dm){if(buy)history.replaceState(null,'');else history.back()}if(buy){buy=false;requestAnimationFrame(()=>$('#cena').scrollIntoView())}});
+addEventListener('popstate',()=>{if(dm.open)dm.close()});
+addEventListener('message',e=>{if(e.origin===location.origin&&e.data&&e.data.alternaDemo==='buy'&&dm.open){buy=true;dm.close()}})}
+
+/* путь: хвост кота тянется через уровни */
+{const way=$('#way'),svg=$('#wtail'),li=$$('li',way),kot=$('.kot',way),NS='http://www.w3.org/2000/svg';
+const mk=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const cl=mk('clipPath',{id:'wcl'}),rc=mk('rect',{x:-40,y:0,width:220,height:0});cl.append(rc);
+const g=mk('g',{'clip-path':'url(#wcl)'}),a=mk('path',{fill:'none',stroke:'#F47A16','stroke-width':26,'stroke-linecap':'round'}),b=mk('path',{fill:'none',stroke:'#C64E08','stroke-width':26,'stroke-dasharray':'15 27'}),tip=mk('circle',{r:13,fill:'#C64E08'});
+g.append(a,b);svg.append(cl,g,tip);
+let top=0,bot=1,len=1,p=1;
+const at=y=>{let lo=0,hi=len;for(let i=0;i<14;i++){const m=(lo+hi)/2;a.getPointAtLength(m).y<y?lo=m:hi=m}return a.getPointAtLength(lo)};
+const draw=v=>{p=v;const y=top+(bot-top)*v,q=at(y);rc.setAttribute('height',Math.max(0,q.y));tip.setAttribute('cx',q.x);tip.setAttribute('cy',q.y);const o=way.getBoundingClientRect().top;li.forEach(l=>{const r=l.getBoundingClientRect();l.classList.toggle('on',r.top-o+34<=q.y+2)})};
+const build=()=>{const H=way.offsetHeight,k=kot.offsetTop+kot.offsetHeight;svg.setAttribute('height',H);svg.style.height=H+'px';top=k-34;bot=li[li.length-1].offsetTop+way.querySelector('ol').offsetTop*0+li[li.length-1].offsetHeight-26;
+ let d='M58 '+(k-70)+' C58 '+(k-20)+' 40 '+(k-10)+' 40 '+(k+26),y=k+26,s=1;const st=(bot-y)/Math.max(1,Math.round((bot-y)/92));while(y<bot-1){const n=y+st,x=44+s*15,x1=y===k+26?40:44-s*15;d+=' C'+x1+' '+(y+34)+' '+x+' '+(n-34)+' '+x+' '+n;y=n;s=-s}
+ a.setAttribute('d',d);b.setAttribute('d',d);len=a.getTotalLength();draw(p)};
+new ResizeObserver(build).observe(way);build();window.kediWay=draw}
+
 /* проверка */
 const T=['da','de','ta','te'];
 const why=w=>{const v=lastV(w),c=lastC(w),e=end(w);return `Гласная ${v} даёт ${e[1]}, ${V.includes(c)?'в конце гласная':(HARD.includes(c)?'глухая ':'звонкая ')+c}, поэтому ${e[0]}.`};
@@ -570,5 +786,9 @@ quiz.addEventListener('click',e=>{const b=e.target.closest('.opt');if(b&&!b.disa
 ask();
 })();
 </script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="anim.js?v=2"></script>
 </body>
 </html>
