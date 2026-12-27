@@ -1,0 +1,4 @@
+Шрифт Sofia Sans: SIL Open Font License 1.1, https://fonts.google.com/specimen/Sofia+Sans
+Анимация: GSAP 3, ScrollTrigger и SplitText, стандартная лицензия GSAP, https://gsap.com/standard-license
+Паром, башня, чайки, ноутбук с чаем и силуэт города собраны и отрендерены в Blender для этой страницы.
+Скриншоты, отзывы, фото и сертификат: материалы Alterna Turkish.
