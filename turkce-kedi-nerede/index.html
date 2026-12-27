@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Где кот? Местный падеж в турецком</title>
+<meta name="description" content="Кот прячется в стамбульском доме. Найди его и ответь по-турецки: dolapta, sepette, Ayşe'de. Бесплатный гайд Тимура по местному падежу, уровень A1.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Где кот? Ответь по-турецки">
+<meta property="og:description" content="Местный падеж -da, -de, -ta, -te за десять минут. Дом, кот и восемь мест, где он прячется.">
+<meta property="og:image" content="https://stellasdeutsch-dev.github.io/turkce-kedi-nerede/media/og.jpg">
+<meta property="og:url" content="https://stellasdeutsch-dev.github.io/turkce-kedi-nerede/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#CFE095">
+<link rel="icon" href="media/icon.png">
+<link rel="preload" href="fonts/d-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/t-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/dom.webp" as="image">
+<style>
+@font-face{font-family:Dis;src:url(fonts/d-cyrillic.woff2) format('woff2');font-display:swap;unicode-range:U+0301,U+0400-045F,U+2116}
+@font-face{font-family:Dis;src:url(fonts/d-latin-ext.woff2) format('woff2');font-display:swap;unicode-range:U+011E-011F,U+0130,U+015E-015F}
+@font-face{font-family:Dis;src:url(fonts/d-latin.woff2) format('woff2');font-display:swap;unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC}
+@font-face{font-family:Txt;font-weight:400 800;src:url(fonts/t-cyrillic.woff2) format('woff2');font-display:swap;unicode-range:U+0301,U+0400-045F,U+2116}
+@font-face{font-family:Txt;font-weight:400 800;src:url(fonts/t-latin-ext.woff2) format('woff2');font-display:swap;unicode-range:U+011E-011F,U+0130,U+015E-015F}
+@font-face{font-family:Txt;font-weight:400 800;src:url(fonts/t-latin.woff2) format('woff2');font-display:swap;unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC}
+:root{--fis:#CFE095;--fis2:#EDF4D3;--shell:#FAFCF1;--ink:#3B1630;--ink2:#67465C;--cat:#F47A16;--catd:#C64E08;--rose:#F5AEB8;--sky:#A9C8F4;--green:#47701B;--pad:20px;--gap:88px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--fis);color:var(--ink);font:450 18px/1.5 Txt,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2,h3,.big,.dis{font-family:Dis,Txt,system-ui,sans-serif;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(60px,18vw,116px);line-height:.9}
+h2{font-size:clamp(35px,9.2vw,64px);line-height:1}
+h3{font-size:24px;line-height:1.12}
+.lead{font-size:19px;max-width:34em;text-wrap:pretty}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:var(--pad)}
+section{padding-block:var(--gap);position:relative}
+[lang=tr]{hyphens:none}
+
+/* хвост: главный знак страницы */
+.w{white-space:nowrap}
+.tail{position:relative;isolation:isolate;display:inline-block;font-style:normal;background:var(--cat);color:var(--ink);border-radius:0 .3em .3em 0;padding:0 .16em 0 .07em;margin:0 .06em 0 .03em;line-height:1.08}
+.big .tail{margin-right:.72em}
+.tail svg{display:none}
+.big .tail svg{display:block;z-index:-1;position:absolute;left:calc(100% - .05em);bottom:0;width:.86em;height:1.15em;overflow:visible;transform-origin:8% 88%;pointer-events:none}
+.tail path{fill:none;stroke:var(--cat);stroke-width:15;stroke-linecap:round}
+.tail path+path{stroke:var(--catd);stroke-linecap:butt;stroke-dasharray:7 13;stroke-dashoffset:-14}
+.wag .tail svg{animation:wag .9s cubic-bezier(.37,0,.63,1) 2}
+@keyframes wag{0%,100%{transform:rotate(0)}30%{transform:rotate(16deg)}70%{transform:rotate(-14deg)}}
+.big{font-size:clamp(42px,12.4vw,76px);line-height:1.1}
+.big u{text-decoration:none;box-shadow:inset 0 -.13em 0 var(--rose)}
+.big b{font-weight:inherit;box-shadow:inset 0 -.13em 0 var(--sky)}
+
+.say{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:inline-grid;place-items:center;transition:transform .15s}
+.say:active{transform:scale(.92)}
+.say svg{width:20px;height:20px}
+.novoice .say{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 26px;border-radius:16px;background:var(--ink);color:#fff;font-weight:700;font-size:18px;line-height:1.2;text-decoration:none;text-align:center;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn.o{background:var(--cat);color:var(--ink)}
+.btn.l{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+
+/* первый экран */
+.hero{padding:0 0 28px;background:var(--fis)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad) 0;font-weight:700;font-size:16px;max-width:1080px;margin:0 auto}
+.top a{text-decoration:none;min-height:44px;display:flex;align-items:center}
+.hgrid{max-width:1080px;margin:0 auto;display:grid}
+.htext{padding:4px var(--pad) 0}
+.htext .lead{margin-top:16px;font-size:18px;line-height:1.4}
+.chat{padding:16px var(--pad) 0;display:grid;gap:8px;position:relative;z-index:3}
+.msg{display:flex;align-items:center;gap:10px;min-height:52px;width:fit-content;max-width:100%;padding:6px 16px;border-radius:18px 18px 18px 5px;background:var(--shell);line-height:1.2}
+.msg small{display:block;font-size:15px;color:var(--ink2);line-height:1.25}
+.msg.me{justify-self:end;border-radius:18px 18px 5px 18px;background:var(--ink);color:#fff;min-height:64px}
+.msg.me small{color:#E9D9E3}
+.msg.me .dis{font-size:27px;line-height:1.15}
+.msg.me .say{background:var(--cat);color:var(--ink)}
+.msg .cnt{margin-left:8px;font-weight:700;color:var(--ink2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.house{position:relative;width:100%;aspect-ratio:1371/1705;margin-top:6px;user-select:none;-webkit-user-select:none}
+.house>img{position:absolute;inset:0;width:100%;height:100%}
+.spr{position:absolute;overflow:hidden;pointer-events:none;opacity:0}
+.spr.on{opacity:1}
+.spr i{position:absolute;inset:0;width:500%;background-size:100% 100%;animation:tl 1.5s steps(5,jump-none) infinite alternate}
+@keyframes tl{from{transform:translateX(0)}to{transform:translateX(-80%)}}
+.spot{position:absolute;border-radius:14px}
+.spot:focus-visible{outline-color:#fff;box-shadow:0 0 0 6px var(--ink)}
+.house .no{position:absolute;pointer-events:none;font-weight:700;background:var(--ink);color:#fff;border-radius:10px;padding:4px 10px;font-size:16px;transform:translate(-50%,-50%);animation:no 1.3s forwards;white-space:nowrap;z-index:4}
+.house .no.yes{background:var(--shell);color:var(--ink);font:800 24px/1.15 Dis,Txt;padding:4px 8px 6px 12px;animation-duration:1.5s}
+@keyframes no{0%{opacity:0;transform:translate(-50%,-20%)}15%,75%{opacity:1;transform:translate(-50%,-50%)}100%{opacity:0;transform:translate(-50%,-80%)}}
+.done{padding:20px var(--pad) 0;display:none;gap:14px}
+.done.on{display:grid}
+.done .btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* хвост вместо предлога */
+.s-tail{background:var(--shell)}
+.rows{margin-top:36px;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:104px 1fr auto;gap:16px;align-items:center}
+.row img{width:104px;height:104px;border-radius:20px;object-fit:cover}
+.row .dis{font-size:clamp(27px,7.6vw,40px);line-height:1.15}
+.row p{color:var(--ink2);font-size:17px}
+.note{margin-top:34px;max-width:36em}
+
+/* два взгляда */
+.s-rule{background:var(--fis2)}
+.lab{margin-top:30px;background:#fff;border-radius:28px;padding:24px 20px 22px;display:grid;gap:18px}
+.lab .head{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:86px}
+.lab .big{font-size:clamp(28px,9.7vw,62px)}
+.eyes{display:grid;gap:12px}
+.eye{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:center;font-size:17px;line-height:1.35}
+.eye>span{height:46px;border-radius:14px;display:grid;place-items:center;font:800 25px/1 Dis,Txt;background:var(--rose)}
+.eye+.eye>span{background:var(--sky)}
+.pop{animation:pop .45s cubic-bezier(.2,1.5,.4,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.35s}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.grid{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.colh{font-weight:700;font-size:17px;line-height:1.25;padding:10px 12px;border-radius:14px;background:var(--rose)}
+.colh b{display:block;font:800 24px/1.1 Dis,Txt;letter-spacing:.02em}
+.rowh{grid-column:1/-1;font-weight:700;font-size:17px;line-height:1.25;margin-top:8px;padding:10px 12px;border-radius:14px;background:var(--sky)}
+.card{position:relative;display:block;border-radius:20px;overflow:hidden;aspect-ratio:1;text-align:left;background:#fff;transition:transform .15s}
+.card img{width:100%;height:100%;object-fit:cover}
+.card span.lb{position:absolute;left:8px;bottom:8px;background:var(--shell);border-radius:11px;padding:3px 6px 4px 10px;font:800 21px/1.15 Dis,Txt}
+.card[aria-pressed=true]{box-shadow:0 0 0 4px var(--ink)}
+.card:active{transform:scale(.98)}
+
+/* Шахап */
+.s-sah{background:var(--rose);padding-bottom:64px}
+.sah{margin:14px auto 0;width:min(100%,760px)}
+.ltrs{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;max-width:640px}
+.ltrs button{aspect-ratio:1/1.12;border-radius:46% 46% 42% 42%/56% 56% 42% 42%;background:#F1E2BE;box-shadow:inset 0 -5px 0 #D9C290;font:800 clamp(22px,6.6vw,32px)/1 Dis,Txt;transition:transform .15s,background .15s}
+.ltrs button[aria-pressed=true]{background:#A9CB4C;box-shadow:inset 0 -5px 0 #86A834;transform:translateY(-5px)}
+.sahw{margin-top:20px;display:flex;align-items:center;gap:14px;min-height:92px}
+.sahw p{line-height:1.25}
+
+/* соседка */
+.s-ays{background:var(--sky);padding-top:0}
+.s-ays .pic{width:100%;max-height:640px;object-fit:cover;object-position:50% 60%}
+.s-ays .wrap{padding-top:36px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{min-height:48px;padding:8px 18px;border-radius:14px;background:var(--shell);font-weight:700;font-size:18px}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.out{margin-top:22px;display:flex;align-items:center;gap:12px;min-height:104px;flex-wrap:wrap}
+.out p{flex-basis:100%}
+
+/* а ты где */
+.s-me{background:var(--fis2)}
+.s-me .msg{margin-top:26px;background:#fff}
+.ppl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.ppl .chip{padding-inline:8px;text-align:center;line-height:1.15}
+.ppl small{display:block;font-weight:450;font-size:15px;opacity:.85}
+.cop{color:var(--green);box-shadow:none}
+.s-me .big{font-size:clamp(36px,10.4vw,72px)}
+.s-me .big .tail{margin-right:.02em;border-radius:0}
+.s-me .big .tail svg{display:none}
+.s-me .big.solo .tail{border-radius:0 .3em .3em 0}
+.lbl{margin-top:24px;font-weight:700}
+.lbl+.chips{margin-top:8px}
+
+/* реклама 1 */
+.s-next{background:var(--ink);color:#fff;overflow:hidden}
+.s-next .lead{margin-top:18px;color:#EFE2EA}
+.three{margin-top:30px;display:grid;gap:10px;max-width:560px}
+.three li{display:flex;align-items:baseline;gap:16px;font-size:18px}
+.three li span:first-child{width:5.2em;color:#EFE2EA}
+.three .dis{font-size:38px;line-height:1.15}
+.phones{display:flex;justify-content:center;margin:44px -30px 0;gap:0}
+.phones img{width:min(44vw,250px);height:auto}
+.phones img:nth-child(1){transform:rotate(-5deg) translate(12%,6%)}
+.phones img:nth-child(2){position:relative;z-index:2}
+.phones img:nth-child(3){transform:rotate(5deg) translate(-12%,6%)}
+.s-next .btn{margin-top:44px}
+
+/* ошибки */
+.s-err{background:var(--shell)}
+.errs{margin-top:30px;display:grid;gap:12px}
+.err{width:100%;text-align:left;border-radius:22px;background:var(--fis2);padding:18px 20px 18px;display:grid;gap:6px;align-content:start}
+.err .bad{font:800 29px/1.15 Dis,Txt;text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--catd)}
+.err .hint{color:var(--ink2);font-size:17px}
+.err .good{display:none;font:800 29px/1.2 Dis,Txt}
+.err.on{background:var(--fis)}
+.err.on .bad{font-size:20px;color:var(--ink2)}
+.err.on .good{display:block}
+.err .why{display:none;font-size:17px;line-height:1.4}
+.err.on .why{display:block}.err.on .hint{display:none}
+
+/* проверка */
+.s-test{background:var(--fis)}
+.quiz{margin-top:28px;background:#fff;border-radius:28px;padding:22px 20px;max-width:640px}
+.qtop{display:flex;justify-content:space-between;font-weight:700;color:var(--ink2);font-size:16px}
+.bar{height:8px;border-radius:8px;background:var(--fis2);margin:10px 0 22px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--cat);border-radius:8px;transition:width .35s}
+.q{font-size:19px;min-height:3em;display:flex;align-items:center}
+.q .dis{font-size:44px;line-height:1.1}
+.opts{display:grid;gap:8px;margin-top:14px}
+.opts.four{grid-template-columns:1fr 1fr}
+.opt{min-height:56px;padding:10px 16px;border-radius:16px;background:var(--fis2);font-weight:700;font-size:20px;text-align:left}
+.four .opt{text-align:center;font:800 26px/1 Dis,Txt}
+.opt.ok{background:#A9CB4C}.opt.bad{background:var(--rose)}
+.opt:disabled{cursor:default;color:inherit}
+.fb:empty{display:none}.fb{margin-top:16px;font-size:17px;line-height:1.4}
+.btn.qnext{width:100%;display:none;margin-top:16px}.btn.qnext.on{display:flex}
+.res .big{margin:4px 0 8px}
+.res .btns{display:grid;gap:10px;margin-top:20px}
+
+/* шпаргалка */
+.s-sheet{background:var(--rose)}
+.sheet{display:grid;gap:28px;justify-items:start}
+.sheet img{width:min(100%,400px);height:auto;border-radius:10px;transform:rotate(-1.6deg)}
+.sheet .btn{margin-top:22px}
+
+/* реклама 2 */
+.s-alt{background:var(--shell);padding-bottom:0}
+.sackrow{display:grid}
+.sackrow img{width:min(58vw,300px);justify-self:center;margin-top:20px}
+.laptop{margin:16px calc(var(--pad)*-1) 0;max-width:none;width:calc(100% + var(--pad)*2)}
+.inside{margin-top:22px;display:grid;gap:18px}
+.inside li{display:grid;grid-template-columns:122px 1fr;gap:14px;align-items:baseline;line-height:1.35}
+.inside b{font:800 40px/1 Dis,Txt;letter-spacing:-.03em;white-space:nowrap}
+.tim{margin-top:64px;display:grid;gap:22px}
+.tim .who{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center}
+.tim .who img{width:112px;height:112px;border-radius:50%;object-fit:cover}
+.tim .cert{border-radius:12px;width:min(100%,460px)}
+.revs{margin-top:44px;display:grid;gap:14px}
+.revs img{border-radius:16px;width:100%;max-width:549px}
+
+.s-price{background:var(--shell)}
+.price{background:var(--cat);border-radius:32px;padding:32px 24px 28px;display:grid;gap:20px}
+.price .sum{font:800 clamp(92px,28vw,170px)/.85 Dis,Txt;letter-spacing:-.03em}
+.price ul{display:grid;gap:8px;font-weight:600}
+.price li{padding-left:30px;position:relative;line-height:1.35}
+.price li svg{position:absolute;left:0;top:.18em;width:20px;height:20px}
+.price .btns{display:grid;gap:10px}
+.price small{font-size:16px;line-height:1.4}
+.faq{margin-top:28px}
+.faq details{border-bottom:2px solid var(--fis)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 36px 18px 0;font-weight:700;font-size:20px;line-height:1.25;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"";position:absolute;right:6px;top:50%;width:11px;height:11px;border:solid var(--ink);border-width:0 3px 3px 0;transform:translateY(-75%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary:after{transform:translateY(-25%) rotate(225deg)}
+.faq details p{padding:0 0 20px;max-width:36em}
+
+.s-end{background:var(--fis);padding-bottom:40px}
+.s-end .btn{margin-top:24px}
+footer{margin-top:72px;font-size:16px;line-height:1.5;color:#4b2a40}
+footer a{display:inline-block;padding:8px 0}
+
+@media (min-width:760px){
+ :root{--pad:32px;--gap:120px}
+ .rows{grid-template-columns:repeat(3,1fr);gap:24px}
+ .row{grid-template-columns:1fr auto}.row img{grid-column:1/-1;width:100%;height:auto;aspect-ratio:1}
+ .grid{grid-template-columns:repeat(4,1fr);gap:14px}
+ .colh{grid-column:span 2}
+ .errs{grid-template-columns:1fr 1fr}
+ .err{min-height:178px}
+ .lab{grid-template-columns:1.1fr 1fr;align-items:center;padding:30px 34px}
+ .out p{flex-basis:auto}
+ .ppl{grid-template-columns:repeat(6,1fr)}
+ .three{max-width:none;grid-template-columns:repeat(3,1fr)}.three li{display:grid;gap:2px}.three .dis{font-size:60px}
+ .price{grid-template-columns:1fr 1fr;padding:48px;align-items:center;gap:32px}
+ .revs{grid-template-columns:1fr 1fr;align-items:start}
+ .inside{grid-template-columns:1fr 1fr;gap:26px 40px}
+ .tim{grid-template-columns:1fr 460px;align-items:center}
+ .sheet{grid-template-columns:1fr 400px;align-items:center}
+ .sackrow{grid-template-columns:1fr 400px;align-items:center}
+}
+@media (min-width:940px){
+ .hero{padding-bottom:60px}
+ .hgrid{grid-template-columns:1fr min(560px,62vh);column-gap:24px;grid-template-rows:auto auto auto 1fr;align-items:start}
+ .htext{padding-top:9vh}.htext .lead{margin-top:26px;font-size:20px}
+ .chat{padding-top:34px}
+ .house{grid-column:2;grid-row:1/5;margin-top:-10px}
+ .msg.me{justify-self:start;margin-left:48px}
+ .msg.me .dis{font-size:36px}
+}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.spr i{transform:translateX(-40%)}.house .no.yes{background:var(--shell);color:var(--ink);font:800 24px/1.15 Dis,Txt;padding:4px 8px 6px 12px;animation-duration:1.5s}
+.house .no{animation:none}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+ <div class="top"><a href="https://t.me/timur_turkish" rel="noopener">Тимур Туркиш</a><span>Местный падеж, A1</span></div>
+ <div class="hgrid">
+  <div class="htext">
+   <h1>Где кот?</h1>
+   <p class="lead">Эмре уехал, оставил тебе кота и звонит каждый час. Найди кота в доме, ответ услышишь по-турецки.</p>
+  </div>
+  <div class="chat" aria-live="polite">
+   <div class="msg"><div><b lang="tr">Kedi nerede?</b><small>Где кот?</small></div><span class="cnt" id="cnt">0 из 8</span></div>
+   <div class="msg me" id="ans"><div>Нажми туда, где сидит кот</div></div>
+  </div>
+  <div class="house" id="house">
+   <img src="media/dom.webp" width="1371" height="1705" alt="Розовый трёхэтажный дом в разрезе: лестница, кухня, ванная, гостиная, комната с окном на Босфор и спальня. У входа велосипед с корзиной.">
+  </div>
+  <div class="done" id="done">
+   <p class="lead"><b>Восемь из восьми.</b> Это был местный падеж, и восемь фраз в нём у тебя уже есть. Осталось понять, почему хвосты разные.</p>
+   <div class="btns"><a class="btn" href="#hvost">Почему хвосты разные</a><button class="btn l" id="again">Спрятать кота снова</button></div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="s-tail" id="hvost">
+ <div class="wrap">
+  <h2>Вместо предлога турок цепляет хвост</h2>
+  <p class="lead" style="margin-top:18px">По-русски кот сидит <b>в</b> шкафу, <b>на</b> столе или <b>у</b> соседки. Три предлога. Турок берёт слово и цепляет один хвост сзади. Впереди пусто.</p>
+  <div class="rows">
+   <div class="row"><img src="media/c-dolapta.webp" width="600" height="600" loading="lazy" alt="Кот сидит в шкафу"><div><p>в шкафу</p><span class="dis" lang="tr"><span class="w">dolap<i class="tail">ta<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></div><button class="say" data-say="Dolapta." aria-label="Послушать: Dolapta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button></div>
+   <div class="row"><img src="media/c-masada.webp" width="600" height="600" loading="lazy" alt="Кот сидит на столе"><div><p>на столе</p><span class="dis" lang="tr"><span class="w">masa<i class="tail">da<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></div><button class="say" data-say="Masada." aria-label="Послушать: Masada"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button></div>
+   <div class="row"><img src="media/ayse-s.webp" width="600" height="600" loading="lazy" alt="Кот сидит в окне рядом с Айше"><div><p>у Айше</p><span class="dis" lang="tr"><span class="w">Ayşe'<i class="tail">de<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></div><button class="say" data-say="Ayşe'de." aria-label="Послушать: Ayşe'de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button></div>
+  </div>
+  <p class="note">В учебнике это <b lang="tr">bulunma hâli</b>, местный падеж. Он отвечает на три вопроса: <b lang="tr">Nerede?</b> где, <b lang="tr">Kimde?</b> у кого, <b lang="tr">Nede?</b> в чём или на чём.</p>
+ </div>
+</section>
+
+<section class="s-rule" id="pravilo">
+ <div class="wrap">
+  <h2>Хвостов четыре. Нужный видно за два взгляда</h2>
+  <p class="lead" style="margin-top:18px">Нажми на любую картинку и посмотри, как слово выбирает себе хвост.</p>
+  <div class="lab" aria-live="polite">
+   <div class="head"><span class="big" id="labw" lang="tr"></span><button class="say" id="labsay" aria-label="Послушать"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button></div>
+   <div class="eyes" id="eyes"></div>
+  </div>
+  <div class="grid" id="grid">
+   <div class="colh"><b lang="tr">a ı o u</b>в хвосте будет a</div><div class="colh"><b lang="tr">e i ö ü</b>в хвосте будет e</div>
+  </div>
+ </div>
+</section>
+
+<section class="s-sah" id="sahap">
+ <div class="wrap">
+  <h2>Восемь глухих букв держит продавец фисташек</h2>
+  <p class="lead" style="margin-top:18px">Его зовут <b lang="tr">Fıstıkçı Şahap</b>. Этой фразой турки запоминают глухие согласные: в ней только они. Кончается слово на такую букву, хвост начинается с <b>t</b>.</p>
+  <img class="sah" src="media/sahap.webp" width="1002" height="714" loading="lazy" alt="Шахап с усами стоит за тележкой с фисташками, рядом сидит рыжий кот">
+  <div class="ltrs" id="ltrs" role="group" aria-label="Глухие согласные"></div>
+  <div class="sahw" aria-live="polite"><div id="sahw"></div></div>
+ </div>
+</section>
+
+<section class="s-ays" id="imena">
+ <img class="pic" src="media/ayse.webp" width="1100" height="880" loading="lazy" alt="Соседка Айше в красном свитере выглядывает из окна, рядом на подоконнике сидит кот">
+ <div class="wrap">
+  <h2>Дома пусто. Кот у соседки</h2>
+  <p class="lead" style="margin-top:18px">После имени, города и района перед хвостом ставят апостроф. Так видно, где кончилось имя. В речи его не слышно, на письме забывать нельзя.</p>
+  <div class="chips" id="names" role="group" aria-label="Имена и города"></div>
+  <div class="out" aria-live="polite"><span class="big" id="namew" lang="tr"></span><button class="say" id="namesay" aria-label="Послушать"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button><p id="nameru"></p></div>
+ </div>
+</section>
+
+<section class="s-me" id="ya">
+ <div class="wrap">
+  <h2>Кот нашёлся. А сам ты где?</h2>
+  <div class="msg"><div><b lang="tr">Sen neredesin?</b><small>А ты где?</small></div></div>
+  <p class="lead" style="margin-top:22px">К хвосту цепляется ещё один, личный. Выбери место и человека: получится целое предложение в одно слово.</p>
+  <div class="out" aria-live="polite" style="min-height:128px"><span class="big" id="mew" lang="tr"></span><button class="say" id="mesay" aria-label="Послушать"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg></button><p id="meru"></p></div>
+  <div class="chips" id="places" role="group" aria-label="Место"></div>
+  <div class="ppl" id="ppl" role="group" aria-label="Человек"></div>
+ </div>
+</section>
+
+<section class="s-next">
+ <div class="wrap">
+  <h2>Кот вышел из дома. Нужны ещё два хвоста</h2>
+  <p class="lead">Где он, ты уже скажешь. Дальше Эмре спросит, куда кот пошёл и откуда вернулся.</p>
+  <ul class="three">
+   <li><span>где?</span><span class="dis" lang="tr"><span class="w">ev<i class="tail">de<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></li>
+   <li><span>куда?</span><span class="dis" lang="tr"><span class="w">ev<i class="tail">e<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></li>
+   <li><span>откуда?</span><span class="dis" lang="tr"><span class="w">ev<i class="tail">den<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg></i></span></span></li>
+  </ul>
+  <p class="lead">Этот гайд я взял со своей платформы Alterna. Там все падежи лежат по порядку, а за ними времена, вопросы и разговорный турецкий, от A0 до C1.</p>
+  <div class="phones"><img src="media/ph1.webp" width="500" height="1025" loading="lazy" alt="Дорожная карта A0-A1-A2 на телефоне"><img src="media/ph2.webp" width="500" height="1025" loading="lazy" alt="Главная страница уровня A0-A1-A2 в Alterna"><img src="media/ph3.webp" width="500" height="1025" loading="lazy" alt="Раздел с падежами в Alterna"></div>
+  <a class="btn o" href="#alterna">Посмотреть, что внутри Alterna</a>
+ </div>
+</section>
+
+<section class="s-err" id="oshibki">
+ <div class="wrap">
+  <h2>Четыре ошибки, на которых спотыкаются все</h2>
+  <p class="lead" style="margin-top:18px">Сначала найди ошибку глазами. Потом нажми.</p>
+  <div class="errs" id="errs"></div>
+ </div>
+</section>
+
+<section class="s-test" id="proverka">
+ <div class="wrap">
+  <h2>Десять звонков от Эмре</h2>
+  <p class="lead" style="margin-top:18px">Без подсказок. Два взгляда на слово и ответ.</p>
+  <div class="quiz" id="quiz"></div>
+ </div>
+</section>
+
+<section class="s-sheet" id="shpargalka">
+ <div class="wrap sheet">
+  <div>
+   <h2>Объявление о пропаже, оно же шпаргалка</h2>
+   <p class="lead" style="margin-top:18px">Четыре хвоста, восемь глухих букв, апостроф и лица на одной картинке. Сохрани в телефон.</p>
+   <a class="btn" href="media/shpargalka-kedi-nerede.png" download>Скачать шпаргалку</a>
+  </div>
+  <a href="media/shpargalka-kedi-nerede.png" aria-label="Открыть шпаргалку"><img src="media/shpargalka.webp" width="800" height="1422" loading="lazy" alt="Шпаргалка: местный падеж, хвосты -da, -de, -ta, -te с примерами, глухие согласные Fıstıkçı Şahap, апостроф у имён и личные окончания"></a>
+ </div>
+</section>
+
+<section class="s-alt" id="alterna">
+ <div class="wrap">
+  <div class="sackrow">
+   <div><h2>Кота в мешке не продаю. Показываю, что внутри</h2>
+   <p class="lead" style="margin-top:18px">Alterna это мой турецкий, разложенный по полкам. Грамматика, слова, фразы, фильмы и план, что делать сегодня. Объяснения на русском.</p></div>
+   <img src="media/sack.webp" width="573" height="601" loading="lazy" alt="Рыжий кот выглядывает из мешка">
+  </div>
+  <img class="laptop" src="media/laptop.webp" width="1029" height="525" loading="lazy" alt="Ноутбук с подборкой ресурсов Alterna для уровня A1: ютуб, мультфильмы, подкасты, приложения. Рядом лежит кот.">
+  <ul class="inside">
+   <li><b>128</b><span>гайдов по грамматике, от алфавита до причастий</span></li>
+   <li><b>131</b><span>блок слов и фраз с чтением кириллицей: врач, банк, аренда, работа</span></li>
+   <li><b>1716</b><span>фильмов, книг, мультфильмов и подкастов по уровням</span></li>
+   <li><b>A0-C1</b><span>тест на уровень и дорожная карта по неделям</span></li>
+  </ul>
+  <div class="tim">
+   <div><div class="who"><img src="media/timur.webp" width="320" height="320" loading="lazy" alt="Тимур Ахметов на выпускном университета Акдениз"><h3>Я Тимур. Прошёл этот путь сам</h3></div>
+   <p style="margin-top:18px;max-width:32em">Я из Казахстана, учусь в Анталье. Турецкий начинал с нуля и дошёл до C1. Путался в суффиксах, молчал, когда турки говорили быстро. Всё, что помогло, сложил в Alterna.</p></div>
+   <img class="cert" src="media/cert.webp" width="920" height="638" loading="lazy" alt="Сертификат C1 по турецкому языку, TÖMER университета Акдениз, на имя Тимура Ахметова">
+  </div>
+  <div class="revs">
+   <img src="media/r71.webp" width="549" height="228" loading="lazy" alt="Отзыв: самое крутое для меня, интерактивные тренажёры по новой лексике с озвучкой. По одному из них подготовилась к встрече, на ней действительно были такие вопросы, и я смогла на них ответить">
+   <img src="media/r72.webp" width="540" height="146" loading="lazy" alt="Отзыв: платформа очень понравилась, всё продумано и структурировано, сразу есть всё необходимое для моего уровня">
+  </div>
+ </div>
+</section>
+
+<section class="s-price" id="cena">
+ <div class="wrap">
+  <div class="price">
+   <div><h3>Alterna, весь турецкий</h3><p class="sum">30 €</p><p style="margin-top:14px;font-weight:700;font-size:20px">Один раз. Доступ навсегда</p></div>
+   <div style="display:grid;gap:20px">
+    <ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>Все уровни, от A0 до C1</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>Тест на уровень и план по неделям</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>Карточки, которые возвращают забытые слова</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4.2 4.2 8.8-9.4"/></svg>Новые материалы бесплатно</li></ul>
+    <div class="btns"><a class="btn" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" rel="noopener">Купить Alterna</a><a class="btn l" href="https://wa.me/message/RCHLEOGGLZ5OC1" rel="noopener">Спросить в WhatsApp</a></div>
+    <small>Плюс комиссия сервиса оплаты, сумму видно заранее.</small>
+   </div>
+  </div>
+  <div class="faq">
+   <details><summary>У меня совсем ноль</summary><p>Начинаешь с A0: звуки, гармония гласных, первые фразы о себе. Всё объясняется на русском.</p></details>
+   <details><summary>Мало времени</summary><p>Хватит 5-10 минут в день. Доступ остаётся навсегда, поэтому догонять никого не надо.</p></details>
+   <details><summary>Чем платить?</summary><p>Картой Kaspi, Halyk или Freedom. Не проходит? Напиши в WhatsApp, разберёмся.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<section class="s-end">
+ <div class="wrap">
+  <h2>Новые гайды выходят в Telegram</h2>
+  <p class="lead" style="margin-top:18px">Там же можно написать в комментариях, сколько звонков из десяти вышло. Кот читает.</p>
+  <a class="btn" href="https://t.me/timur_turkish" rel="noopener">Открыть канал Тимур Туркиш</a>
+  <footer><p>Тимур Ахметов, Alterna. Эмре, Айше и кот придуманы для этого гайда.</p><a href="https://docs.google.com/document/d/1Cqd_cRXItySNCJ6avrhWWzH2eskAl4A3aVYJxl9Hz5k/edit?usp=sharing" rel="noopener">Договор оферты</a></footer>
+ </div>
+</section>
+
+<script>
+(()=>{
+if(location.hash){history.replaceState(null,'',location.pathname+location.search)}
+if('scrollRestoration'in history)history.scrollRestoration='manual';
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const TAIL='<svg viewBox="0 0 43 58" aria-hidden="true"><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/><path d="M-4 47C15 48 25 40 23 28C21 17 27 9 36 11"/></svg>',SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.3a8 8 0 0 1 0 11.4"/></svg>';
+const V='aıoueiöü',BACK='aıou',HARD='fstkçşhp';
+const lastV=w=>[...w.toLocaleLowerCase('tr')].filter(c=>V.includes(c)).pop();
+const lastC=w=>[...w.toLocaleLowerCase('tr')].filter(c=>/\p{L}/u.test(c)).pop();
+const end=w=>(HARD.includes(lastC(w))?'t':'d')+(BACK.includes(lastV(w))?'a':'e');
+const word=(w,e,extra='')=>`<span class="w">${w}<i class="tail">${e}${TAIL}</i>${extra}</span>`;
+
+/* голос */
+let voice=null;const syn=window.speechSynthesis;
+const pick=()=>{if(!syn)return;const v=syn.getVoices();voice=v.find(x=>/^tr/i.test(x.lang))||null;document.body.classList.toggle('novoice',v.length>0&&!voice)};
+if(syn){pick();syn.addEventListener&&syn.addEventListener('voiceschanged',pick)}else document.body.classList.add('novoice');
+const speak=t=>{if(!syn||document.body.classList.contains('novoice'))return;syn.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='tr-TR';if(voice)u.voice=voice;u.rate=.88;syn.speak(u)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say)});
+const wag=el=>{el.classList.remove('wag');void el.offsetWidth;el.classList.add('wag')};
+const press=(box,b)=>$$('button',box).forEach(x=>x.setAttribute('aria-pressed',x===b));
+
+/* места */
+const P={"masada":{"l":901,"t":1142,"w":214,"h":214},"kutuda":{"l":977,"t":847,"w":256,"h":249},"pencerede":{"l":481,"t":399,"w":181,"h":185},"merdivende":{"l":394,"t":1093,"w":194,"h":260},"dolapta":{"l":990,"t":442,"w":185,"h":254},"rafta":{"l":830,"t":740,"w":257,"h":220},"sepette":{"l":510,"t":818,"w":240,"h":240},"bisiklette":{"l":156,"t":1187,"w":233,"h":238}};
+const S={
+ masada:['masa','на столе','На столе'],kutuda:['kutu','в коробке','В коробке'],
+ pencerede:['pencere','на окне','На окне'],merdivende:['merdiven','на лестнице','На лестнице'],
+ dolapta:['dolap','в шкафу','В шкафу'],rafta:['raf','на полке','На полке'],
+ sepette:['sepet','в корзине','В корзине'],bisiklette:['bisiklet','на велосипеде','На велосипеде']};
+const cap=s=>s[0].toLocaleUpperCase('tr')+s.slice(1);
+
+/* игра в доме */
+const house=$('#house'),ans=$('#ans'),cnt=$('#cnt'),done=$('#done');
+const order=['pencerede','dolapta','sepette','masada','rafta','merdivende','kutuda','bisiklette'];
+let n=0,lock=false;const W=1371,H=1705,spr={};
+const pct=(v,t)=>(v/t*100).toFixed(3)+'%';
+order.forEach((k,i)=>{const p=P[k],d=document.createElement('div');d.className='spr';d.style.cssText=`left:${pct(p.l,W)};top:${pct(p.t,H)};width:${pct(p.w,W)};height:${pct(p.h,H)}`;
+ const im=document.createElement('i');d.append(im);d.load=()=>{if(!im.style.backgroundImage)im.style.backgroundImage=`url(media/k-${k}.webp)`};house.append(d);spr[k]=d;});
+Object.keys(P).sort((a,b)=>P[b].w*P[b].h-P[a].w*P[a].h).forEach(k=>{const p=P[k],b=document.createElement('button');b.className='spot';b.lang='tr';b.setAttribute('aria-label',cap(k));b.dataset.k=k;const m=14;
+ b.style.cssText=`left:${pct(p.l+m,W)};top:${pct(p.t+m,H)};width:${pct(p.w-2*m,W)};height:${pct(p.h-2*m,H)}`;house.append(b)});
+const show=()=>{order.forEach((k,i)=>spr[k].classList.toggle('on',i===Math.min(n,7)));[n,n+1].forEach(i=>order[i]&&spr[order[i]].load())};
+house.addEventListener('click',e=>{const b=e.target.closest('.spot');if(!b||lock||n>=8)return;const k=b.dataset.k,[w,ru,Ru]=S[k];
+ if(k!==order[n]){const s=document.createElement('span');s.className='no';s.lang='tr';s.textContent=cap(k)+' değil';const p=P[k];s.style.left=`clamp(80px,${pct(p.l+p.w/2,W)},calc(100% - 80px))`;s.style.top=pct(p.t+p.h/2,H);house.append(s);setTimeout(()=>s.remove(),1400);
+  if(!ans.dataset.k)ans.innerHTML=`<div><span class="dis" lang="tr">${cap(k)} değil</span><small>${Ru} его нет</small></div>`;speak(cap(k)+' değil');return}
+ lock=true;ans.dataset.k=k;ans.innerHTML=`<div class="pop"><span class="dis" lang="tr">Kedi ${word(w,k.slice(w.length))}</span><small>Кот ${ru}</small></div><button class="say" data-say="Kedi ${k}." aria-label="Послушать">${SPK}</button>`;speak(`Kedi ${k}.`);
+ const y=document.createElement('span'),py=P[k];y.className='no yes';y.lang='tr';y.innerHTML=word(w,k.slice(w.length));y.style.left=`clamp(80px,${pct(py.l+py.w/2,W)},calc(100% - 80px))`;y.style.top=pct(py.t-26,H);house.append(y);setTimeout(()=>y.remove(),1500);
+ n++;cnt.textContent=n+' из 8';
+ setTimeout(()=>{lock=false;show();if(n===8){done.classList.add('on');cnt.textContent='Кот пойман';done.scrollIntoView({block:'nearest'})}},n===8?900:1500)});
+$('#again').addEventListener('click',()=>{n=0;delete ans.dataset.k;cnt.textContent='0 из 8';ans.innerHTML='<div>Нажми туда, где сидит кот</div>';done.classList.remove('on');show();$('#top').scrollIntoView()});
+show();
+
+/* два взгляда */
+const grid=$('#grid'),labw=$('#labw'),eyes=$('#eyes');
+const cells=[['rowh','В конце обычная буква: хвост начинается с\u00a0d'],'masada','pencerede','kutuda','merdivende',['rowh','В конце глухая буква: хвост начинается с\u00a0t'],'dolapta','sepette','rafta','bisiklette'];
+cells.forEach(c=>{if(Array.isArray(c)){const d=document.createElement('div');d.className=c[0];d.textContent=c[1];grid.append(d);return}
+ const [w,ru]=S[c],b=document.createElement('button');b.className='card';b.dataset.k=c;b.innerHTML=`<img src="media/c-${c}.webp" width="600" height="600" loading="lazy" alt="Кот ${ru}"><span class="lb" lang="tr">${word(w,c.slice(w.length))}</span>`;grid.append(b)});
+const lab=(k,snd)=>{const [w,ru]=S[k],v=lastV(w),c=lastC(w),iv=w.lastIndexOf(v),e=end(w);
+ const mark=[...w].map((ch,i)=>i===iv&&i===w.length-1?`<u>${ch}</u>`:i===iv?`<u>${ch}</u>`:i===w.length-1?`<b>${ch}</b>`:ch).join('');
+ labw.innerHTML=word(mark,e);wag(labw);
+ eyes.innerHTML=`<div class="eye pop d1"><span lang="tr">${v}</span><p>Последняя гласная <b>${v}</b>. Значит, в хвосте <b>${e[1]}</b>.</p></div><div class="eye pop d2"><span lang="tr">${c}</span><p>Последняя буква <b>${c}</b>, ${V.includes(c)?'это гласная':HARD.includes(c)?'она глухая':'она звонкая'}. Значит, начинаем с\u00a0<b>${e[0]}</b>.</p></div>`;
+ press(grid,$(`[data-k=${k}]`,grid));$('#labsay').dataset.say=cap(k);if(snd)speak(cap(k))};
+grid.addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;lab(b.dataset.k,1);const r=$('.lab').getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)$('.lab').scrollIntoView({block:'start'})});
+lab('dolapta');
+
+/* Шахап */
+const L=[['f','sınıf','в классе'],['s','otobüs','в автобусе'],['t','market','в магазине'],['k','sokak','на улице'],['ç','ağaç','на дереве'],['ş','iş','на работе'],['h','tarih','в истории'],['p','kitap','в книге']];
+const ltrs=$('#ltrs'),sahw=$('#sahw');
+L.forEach(([l],i)=>{const b=document.createElement('button');b.textContent=l;b.lang='tr';b.dataset.i=i;ltrs.append(b)});
+const sah=(i,snd)=>{const [l,w,ru]=L[i],e=end(w);sahw.innerHTML=`<span class="big" lang="tr">${word(w,e)}</span><p>${ru}</p>`;press(ltrs,ltrs.children[i]);wag($('.big',sahw));if(snd)speak(cap(w+e))};
+ltrs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)sah(+b.dataset.i,1)});sah(4);
+
+/* имена */
+const N=[['Ayşe','Кот у Айше. Она его кормит, Эмре пока не знает.'],['Ahmet','Кот у Ахмета. Имя кончается на t, хвост тоже начинается с t.'],['Kadıköy','Кот в Кадыкёе. Там котов больше, чем такси.'],['İzmir','Кот в Измире. Как он туда попал, лучше не спрашивать.'],['Ankara','Кот в Анкаре. Видимо, по делам.']];
+const names=$('#names');N.forEach(([w],i)=>{const b=document.createElement('button');b.className='chip';b.lang='tr';b.textContent=w;b.dataset.i=i;names.append(b)});
+const nm=(i,snd)=>{const [w,ru]=N[i],e=end(w);$('#namew').innerHTML=word(w+"'",e);$('#nameru').textContent=ru;$('#namesay').dataset.say=`Kedi ${w}'${e}.`;press(names,names.children[i]);wag($('#namew'));if(snd)speak(`Kedi ${w}'${e}.`)};
+names.addEventListener('click',e=>{const b=e.target.closest('button');if(b)nm(+b.dataset.i,1)});nm(0);
+
+/* а ты где */
+const PL=[['ev','','дома'],['iş','','на работе'],['yol','','в пути'],['market','','в магазине'],['İstanbul',"'",'в Стамбуле']];
+const PR=[['ben','я','Я',{a:'yım',e:'yim'}],['sen','ты','Ты',{a:'sın',e:'sin'}],['o','он, она','Он или она',{a:'',e:''}],['biz','мы','Мы',{a:'yız',e:'yiz'}],['siz','вы','Вы',{a:'sınız',e:'siniz'}],['onlar','они','Они',{a:'lar',e:'ler'}]];
+let mp=0,mi=0;const places=$('#places'),ppl=$('#ppl');
+PL.forEach(([w],i)=>{const b=document.createElement('button');b.className='chip';b.lang='tr';b.textContent=w;b.dataset.i=i;places.append(b)});
+PR.forEach(([w,r],i)=>{const b=document.createElement('button');b.className='chip';b.innerHTML=`<span lang="tr">${w}</span><small>${r}</small>`;b.dataset.i=i;ppl.append(b)});
+const me=snd=>{const [w,ap,ru]=PL[mp],[,,Ru,m]=PR[mi],e=end(w),c=m[e[1]],el=$('#mew');el.innerHTML=word(w+ap,e,c?`<span class="cop">${c}</span>`:'');el.classList.toggle('solo',!c);
+ $('#meru').innerHTML=`${Ru} ${ru}.`+(mp===2&&mi===0?' Часто это говорят, ещё не встав с дивана.':'');const t=`${cap(w)}${ap}${e}${c}.`;$('#mesay').dataset.say=t;press(places,places.children[mp]);press(ppl,ppl.children[mi]);if(snd)speak(t)};
+places.addEventListener('click',e=>{const b=e.target.closest('button');if(b){mp=+b.dataset.i;me(1)}});
+ppl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){mi=+b.dataset.i;me(1)}});me();
+
+/* ошибки */
+const E=[['Ali parkda',`Ali ${word('park','ta')}`,'Али в парке. Буква k глухая, после неё нужен t.'],['Kedi İstanbulda',`Kedi ${word("İstanbul'",'da')}`,'Кот в Стамбуле. Город получает апостроф.'],['Ben ev',`${word('Ev','de','yim')}`,'Я дома. Без хвостов вышло “я дом”. Турок поймёт и посочувствует.'],['Okula kitap okuyorum',`${word('Okul','da')} kitap okuyorum`,'Я читаю книгу в школе. Okula отвечает на вопрос “куда”, okulda на вопрос “где”.']];
+const errs=$('#errs');E.forEach(([b,g,w])=>{const el=document.createElement('button');el.className='err';el.setAttribute('aria-expanded','false');el.innerHTML=`<span class="bad" lang="tr">${b}</span><span class="hint">Показать, как надо</span><span class="good" lang="tr">${g}</span><span class="why">${w}</span>`;errs.append(el)});
+errs.addEventListener('click',e=>{const b=e.target.closest('.err');if(!b)return;const on=b.classList.toggle('on');b.setAttribute('aria-expanded',on);if(on)speak($('.good',b).textContent)});
+
+/* проверка */
+const T=['da','de','ta','te'];
+const why=w=>{const v=lastV(w),c=lastC(w),e=end(w);return `Гласная ${v} даёт ${e[1]}, ${V.includes(c)?'в конце гласная':(HARD.includes(c)?'глухая ':'звонкая ')+c}, поэтому ${e[0]}.`};
+const Q=[
+ {w:'okul',ru:'в школе'},{w:'kitap',ru:'в книге'},{w:'şehir',ru:'в городе'},{w:'iş',ru:'на работе'},
+ {q:'Книга на столе.',o:['Kitap masada','Kitap masaya'],a:0,y:'Masada это где. Masaya это куда.'},
+ {w:'araba',ru:'в машине'},
+ {q:'Учитель в классе.',o:['Öğretmen sınıfda','Öğretmen sınıfta'],a:1,y:'Буква f глухая, поэтому t.'},
+ {q:'Ключи у Ахмета.',o:["Anahtar Ahmetde","Anahtar Ahmet'de","Anahtar Ahmet'te"],a:2,y:'Имя просит апостроф, буква t просит t.'},
+ {q:'Мы в Стамбуле.',o:["İstanbul'dayım","İstanbul'dayız","İstanbul'dasınız"],a:1,y:'Мы, biz: в конце -yız.'},
+ {q:'<span><b lang="tr">Sen neredesin?</b><br>Ты уже едешь. Или говоришь, что едешь.</span>',o:['Yoldayım','Yolda','Yoldan'],a:0,y:'Yol, da, yım: я в пути. Эмре поверил.'}];
+const quiz=$('#quiz');let qi=0,ok=0;
+const ask=()=>{const q=Q[qi];const four=!!q.w;quiz.innerHTML=`<div class="qtop"><span>Звонок ${qi+1} из 10</span><span>Верно: ${ok}</span></div><div class="bar"><i style="width:${qi*10}%"></i></div><div class="q">${four?`<div><p>${q.ru}</p><span class="dis" lang="tr">${q.w}…</span></div>`:`<p>${q.q}</p>`}</div><div class="opts ${four?'four':''}">${(four?T:q.o).map((o,i)=>`<button class="opt" lang="tr" data-i="${i}">${four?'-':''}${o}</button>`).join('')}</div><p class="fb" aria-live="polite"></p><button class="btn qnext">${qi===9?'Узнать результат':'Следующий звонок'}</button>`};
+const fin=()=>{const t=ok===10?['Кот найден','Эмре спокоен, кот накормлен. Местный падеж твой.']:ok>=7?['Виден хвост','Кот где-то рядом. Посмотри ещё раз на глухие буквы и апостроф.']:['Кот на крыше','Вернись к двум взглядам, там всё на картинках. Потом позвони ещё раз.'];
+ quiz.innerHTML=`<div class="res"><div class="qtop"><span>Результат</span></div><p class="big">${ok} из 10</p><h3>${t[0]}</h3><p style="margin-top:8px">${t[1]}</p><div class="btns"><button class="btn" id="copy">Скопировать для комментария</button><button class="btn l" id="re">Пройти ещё раз</button></div></div>`;
+ $('#re').onclick=()=>{qi=ok=0;ask()};$('#copy').onclick=async e=>{const s=`Kedi nerede? ${ok} из 10. ${location.origin+location.pathname}`;try{await navigator.clipboard.writeText(s)}catch{const a=document.createElement('textarea');a.value=s;document.body.append(a);a.select();document.execCommand('copy');a.remove()}e.target.textContent='Скопировано'}};
+quiz.addEventListener('click',e=>{const b=e.target.closest('.opt');if(b&&!b.disabled){const q=Q[qi],r=q.w?T.indexOf(end(q.w)):q.a,i=+b.dataset.i,os=$$('.opt',quiz);os.forEach(x=>x.disabled=true);os[r].classList.add('ok');if(i===r)ok++;else b.classList.add('bad');
+  const full=q.w?cap(q.w+end(q.w)):q.o[r];$('.fb',quiz).innerHTML=`<b>${i===r?'Верно.':'Правильно: '+(q.w?`<span lang="tr">${q.w+end(q.w)}</span>.`:`<span lang="tr">${full}</span>.`)}</b> ${q.w?why(q.w):q.y}`;$('.qtop span:last-child',quiz).textContent='Верно: '+ok;$('.bar i',quiz).style.width=(qi+1)*10+'%';$('.qnext',quiz).classList.add('on');speak(full);return}
+ if(e.target.closest('.qnext')){qi++;qi<10?ask():fin()}});
+ask();
+})();
+</script>
+</body>
+</html>
