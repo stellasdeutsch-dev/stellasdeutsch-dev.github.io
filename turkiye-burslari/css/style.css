@@ -102,7 +102,7 @@ dialog{border:0;padding:0;color:var(--ink)}dialog::backdrop{background:rgba(11,2
 .js .stops{top:clamp(132px,17.500vh,162px)}.js .ride__h{padding-top:18px;gap:2px 20px}.js .stop__b{padding:24px 22px 18px}.js .stop p{font-size:17px}.dots button{width:27px}
 .plate{padding:26px 22px 24px}.plate--w,.plate--t{grid-column:span 12!important}.plate--c{padding-right:22px;padding-bottom:0}.plate--c img{position:static;margin:22px auto -90px;width:210px}.uni{padding:14px 14px 4px;margin-inline:-6px}.uni table{font-size:16px}
 .show{padding:0;margin-inline:-6px}.phone{display:none}.tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:24px calc((100vw - var(--w))/-2) 0;padding:0 calc((100vw - var(--w))/2) 6px;scrollbar-width:none}.tabs button{flex:none}
-.rev__h{align-items:flex-start;flex-direction:column}.rev__l{margin-inline:calc((100vw - var(--w))/-2);padding-inline:calc((100vw - var(--w))/2);scroll-padding-inline:18px}.rev__l img{height:auto;max-height:420px;width:auto;max-width:82vw}
+.rev__h{align-items:flex-start;flex-direction:column}.rev__l{margin-inline:calc((100vw - var(--w))/-2);padding-inline:calc((100vw - var(--w))/2);scroll-padding-inline:18px}.rev__l img{height:auto;max-height:420px;width:auto;max-width:82vw}.rev__l{min-height:calc(min(420px,82vw*697/520) + 26px)}
 .price{background-image:none}.price__in{grid-template-columns:minmax(0,1fr)}.fare{padding-bottom:20px}.price__t{height:420px}.btn--xl{width:100%}
 .dm{width:100%;height:92dvh;margin:auto 0 0;border-radius:22px 22px 0 0}
 }
