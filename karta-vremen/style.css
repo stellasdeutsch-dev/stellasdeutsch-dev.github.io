@@ -91,7 +91,7 @@ td:first-child{color:var(--mut)}td b{color:var(--c);font-weight:800}
 .slot{min-height:64px;margin-top:14px;border-bottom:4px solid #fff;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;padding-bottom:8px}
 .slot span{background:#FFD23F;color:var(--ink);border-radius:8px;font:800 28px/1 'Sofia C';padding:7px 12px 10px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.chips button{padding:6px 18px}.chips button:disabled{opacity:.25}
-.foot{color:var(--mut);margin-top:26px;font-size:18px}
+.foot{color:var(--mut);margin-top:26px;font-size:20px;max-width:60ch}.foot a{color:var(--ink);font-weight:700}
 .mini main{padding-top:14px}.mini [data-full]{display:none}.mini .panel{margin-top:14px}.mini .pick{margin:0}
 .allmap{display:none}.mini .allmap{display:inline-block;margin-top:20px;font-weight:700;color:var(--ink)}
 @media(max-width:620px){
