@@ -9,10 +9,9 @@ const ic='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 const spb=t=>`<button type="button" class="sp" data-sp="${t.replace(/<[^>]+>/g,'').replace(/"/g,'&quot;')}" aria-label="Послушать" ${voice?'':'hidden'}>${ic}</button>`;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-sp]');if(b){e.stopPropagation();say(b.dataset.sp);}});
 /* сцена */
-const st=STAGE.mount($('.stage'),D.c);let opt=null;st.play(D.key);
+const st={d:DIO.hero($('.hero'),{base:'../'}).dio,play(k,o){return this.d.play(k,{c:D.c,opt:o||undefined});}};let opt=(document.querySelector('[data-opt]')||{dataset:{}}).dataset.opt||null;st.play(D.key,opt);
 $('#again').onclick=()=>st.play(D.key,opt);
 $$('[data-opt]').forEach(b=>b.onclick=()=>{opt=b.dataset.opt;$$('[data-opt]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#ph').innerHTML=b.dataset.ph;$('#pr').textContent=b.dataset.pr;const s=$('.say [data-sp]');s.dataset.sp=$('#ph').textContent;st.play(D.key,opt);});
-if('IntersectionObserver'in window)new IntersectionObserver(([e])=>{st.tl&&(e.isIntersecting?st.tl.resume():st.tl.pause());}).observe($('.stage'));
 const seen=(el,f)=>{if(!el)return;if(!('IntersectionObserver'in window))return f();const o=new IntersectionObserver(x=>{if(x[0].isIntersecting){o.disconnect();f();}},{threshold:.25});o.observe(el);};
 /* применение */
 const U=$('.uses');if(U){const bs=$$('.ul button',U),dg=$('.up .dgw',U),ex=$('.up .ex',U),rx=$('.up .rx',U);const set=(i,anim=true)=>{const u=D.uses[i];bs.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));ex.innerHTML=u[1]+spb(u[1]);rx.innerHTML=u[2];if(anim){DIAG.show(dg,D.d[i],D.c);if(mot)gsap.fromTo([ex,rx],{y:14,opacity:.2},{y:0,opacity:1,duration:.4,stagger:.08,ease:'power2.out'});}else dg.innerHTML=DIAG.svg(D.d[i],D.c);};
