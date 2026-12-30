@@ -26,9 +26,9 @@
   const tabs = (list) => `<div class="tabs"><div class="tabs-h" role="tablist">${list.map((x, k) => `<button type="button" role="tab" aria-selected="${!k}" data-tab="${k}">${mark(x.i)}${x.t}</button>`).join('')}</div>${list.map((x, k) => `<div role="tabpanel" data-panel="${k}"${k ? ' hidden' : ''}>${x.b}</div>`).join('')}</div>`;
   const todo = (key, items) => { const s = mem.get('todo', {}); return `<ul class="todo">${items.map((t, k) => { const id = key + k; return `<li><label><input type="checkbox" data-todo="${id}"${s[id] ? ' checked' : ''}><i>${ic('check')}</i><span>${t}</span></label></li>`; }).join('')}</ul>`; };
   const tag = (t, c = '') => `<span class="tag ${c && 'tag--' + c}">${t}</span>`;
-  const gate = (t, n = 3) => `<div class="gate"><div class="rowsk" aria-hidden="true">${Array.from({ length: n }, (_, k) => `<i style="width:${[92, 78, 86, 70][k % 4]}%"></i>`).join('')}</div><div class="gate-c">${ic('lock')}<p>${t}</p><a class="buy" href="${D.price}" data-buy>Получить доступ</a></div></div>`;
+  const gate = (t, n = 3) => `<div class="gate"><div class="rowsk" aria-hidden="true">${Array.from({ length: n }, (_, k) => `<i style="width:${[92, 78, 86, 70][k % 4]}%"></i>`).join('')}</div><div class="gate-c">${ic('lock')}<p>${t}</p><a class="buy" href="${D.buy}" target="_blank" rel="noopener" data-buy>Получить доступ</a></div></div>`;
   const clock = () => box('<div class="clock" role="img" aria-label="Часы"><span data-hh></span><span data-mm></span></div>');
-  const end = () => `<div class="end"><p><b>${D.endT}</b>${D.endP}</p><a class="buy" href="${D.price}" data-buy>Получить доступ</a></div><p class="fine">${D.fine}</p>`;
+  const end = () => `<div class="end"><p><b>${D.endT}</b>${D.endP}</p><a class="buy" href="${D.buy}" target="_blank" rel="noopener" data-buy>Получить доступ</a></div><p class="fine">${D.fine}</p>`;
   const U = { ic, em, mark, link, row, box, ibox, co, nav, card, gal, tab, table, tg, tabs, todo, tag, gate, clock, mem, $, $$ };
   const PAGES = D.pages(U), LOCKS = D.locks;
 
@@ -39,8 +39,8 @@
     <nav id="crumbs" aria-label="Путь по страницам"></nav><span class="demo-t">Демо</span>
     <button type="button" class="b" id="star" aria-label="В избранное" aria-pressed="false">${ic('staro')}</button>
     <button type="button" class="b" id="theme" aria-label="Сменить тему"></button>
-    <a class="buy" href="${D.price}" data-buy>Полный доступ</a></header><main id="app"></main>
-    <dialog id="lock" aria-labelledby="lock-t"><div class="dg">${ic('lock')}<h2 id="lock-t"></h2><p id="lock-p"></p><div class="bt"><a class="buy" href="${D.price}" data-buy>Получить доступ</a><button type="button" class="gh" data-close>Остаться в демо</button></div></div></dialog>
+    <a class="buy" href="${D.buy}" target="_blank" rel="noopener" data-buy>Полный доступ</a></header><main id="app"></main>
+    <dialog id="lock" aria-labelledby="lock-t"><div class="dg">${ic('lock')}<h2 id="lock-t"></h2><p id="lock-p"></p><div class="bt"><a class="buy" href="${D.buy}" target="_blank" rel="noopener" data-buy>Получить доступ</a><button type="button" class="gh" data-close>Остаться в демо</button></div></div></dialog>
     <dialog id="drawer" aria-label="Разделы платформы"><div class="dr-h">${D.name}<button type="button" data-close aria-label="Закрыть меню">${ic('x')}</button></div><nav class="dr">${(D.drawer || [{ go: D.home.id, i: 'star', t: D.home.t }, ...D.nav]).map((o) => link(o)).join('')}</nav></dialog>
     <div id="toast" role="status"></div>`);
   const app = $('#app'), dlg = $('#lock'), drawer = $('#drawer'), toast = $('#toast');
@@ -80,7 +80,7 @@
   document.addEventListener('click', (e) => {
     const t = (s) => e.target.closest(s), g = t('[data-go]'), l = t('[data-lock]'), b = t('[data-tab]');
     if (t('a[href^="#"]')) e.preventDefault();
-    if (t('[data-buy]')) { if (dlg.open) dlg.close(); if (embedded) { e.preventDefault(); parent.postMessage({ alternaDemo: 'buy' }, location.origin); } }
+    if (t('[data-buy]')) { if (dlg.open) dlg.close(); }
     else if (g) { drawer.open && drawer.close(); go(g.dataset.go); }
     else if (l) { drawer.open && drawer.close(); lock(l.dataset.lock); }
     else if (b) { const w = b.closest('.tabs'); $$('[data-tab]', w).forEach((x) => x.setAttribute('aria-selected', x === b)); $$('[data-panel]', w).forEach((x) => { x.hidden = x.dataset.panel !== b.dataset.tab; }); }

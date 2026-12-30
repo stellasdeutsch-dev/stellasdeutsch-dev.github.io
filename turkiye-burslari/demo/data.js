@@ -1,7 +1,7 @@
 /* Демо платформы Türkiye Bursları. Открыты: карта, обе ступени, базы с первыми строками, первый раздел, Анталья, деньги и мини-тест.
    Остальное закрыто замком. Полных баз и текстов платных разделов в этом файле нет. */
 window.DEMO = {
-  key: 'tb-demo:', name: 'Türkiye Bursları', price: '../#price', home: { id: 'home', t: 'Türkiye Bursları' },
+  key: 'tb-demo:', name: 'Türkiye Bursları', buy: 'https://app.lava.top/products/52279f28-779e-4b32-b1db-4d1d53b3ec71', home: { id: 'home', t: 'Türkiye Bursları' },
   endT: 'Понравилось внутри?', endP: 'В полной версии открыты все разделы для пяти стран, 96 вузов и 100 ответов.',
   fine: 'Гид составил Тимур. С Турецкими стипендиями и ведомством YTB платформа не связана. Заявку на грант подают бесплатно на <a href="https://tbbs.turkiyeburslari.gov.tr" target="_blank" rel="noopener">tbbs.turkiyeburslari.gov.tr</a>. Фото: Wikimedia Commons, <a href="../LICENSES.md" target="_blank">авторы и лицензии</a>.',
   nav: [

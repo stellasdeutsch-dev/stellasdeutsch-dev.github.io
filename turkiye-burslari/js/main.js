@@ -86,12 +86,11 @@
   const rl = $('#rl'); $$('[data-r]').forEach((b) => b.addEventListener('click', () => rl.scrollBy({ left: +b.dataset.r * Math.min(560, rl.clientWidth * 0.8), behavior: 'smooth' })));
   const big = $('#big'); $$('[data-full]').forEach((b) => b.addEventListener('click', () => { $('img', big).src = b.dataset.full; big.showModal(); }));
   $$('dialog').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('[data-x]')) d.close(); }));
-  const dm = $('#dm'); let buying = false;
-  $$('[data-demo]').forEach((b) => b.addEventListener('click', () => { if (!$('iframe', dm)) { const i = document.createElement('iframe'); i.src = 'demo/'; i.title = 'Демо платформы Türkiye Bursları'; $('.dm__f', dm).append(i); } buying = false; dm.showModal(); history.pushState({ dm: 1 }, ''); }));
+  const dm = $('#dm');
+  $$('[data-demo]').forEach((b) => b.addEventListener('click', () => { if (!$('iframe', dm)) { const i = document.createElement('iframe'); i.src = 'demo/'; i.title = 'Демо платформы Türkiye Bursları'; $('.dm__f', dm).append(i); } dm.showModal(); history.pushState({ dm: 1 }, ''); }));
   /* кнопка "Назад" на телефоне закрывает демо и оставляет на странице */
-  dm.addEventListener('close', () => { if (!history.state || !history.state.dm) return; if (buying) history.replaceState(null, ''); else history.back(); });
+  dm.addEventListener('close', () => { if (history.state && history.state.dm) history.back(); });
   addEventListener('popstate', () => { if (dm.open) dm.close(); });
-  addEventListener('message', (e) => { if (e.origin !== location.origin || !e.data || e.data.alternaDemo !== 'buy') return; buying = true; dm.close(); requestAnimationFrame(() => $('#price').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' })); });
 
   /* ---------- движение ---------- */
   if (!window.gsap || !window.ScrollTrigger) { document.documentElement.classList.remove('js'); return; }

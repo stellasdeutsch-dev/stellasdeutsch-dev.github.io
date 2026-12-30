@@ -1,7 +1,7 @@
 /* Демо Alterna Turkish A0-C1. Две платформы: A0-A1-A2 и B1-B2-C1. Открыты главные, карты, оглавления, система слов,
    один урок грамматики и начало темы "Семья". Остальное закрыто замком. */
 window.DEMO = {
-  key: 'alt-demo:', name: 'Alterna Turkish', price: '../#price', home: { id: 'home', t: 'Главная страница' },
+  key: 'alt-demo:', name: 'Alterna Turkish', buy: 'https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41', home: { id: 'home', t: 'Главная страница' },
   endT: 'Понравилось внутри?', endP: 'В полной версии открыты обе платформы, от первого звука до C1. Один платёж, доступ навсегда.',
   fine: 'Alterna Turkish. Автор Тимур, канал <a href="https://t.me/timur_turkish" target="_blank" rel="noopener">@timur_turkish</a>. Обложки в демо взяты с самой платформы.',
   nav: [],
