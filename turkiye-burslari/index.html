@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* сайт открывается с первого блока, даже если в ссылке есть якорь или страницу обновили посередине */
+(function (h, l) {
+  var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  if (nav && nav.type === 'back_forward' || l.hash && /\/demo\//.test(document.referrer)) return;
+  if (l.hash) h.replaceState(null, '', l.pathname + l.search);
+  h.scrollRestoration = 'manual';
+  var own = false, top = function () { if (!own && scrollY) scrollTo({ top: 0, behavior: 'instant' }); };
+  ['touchstart', 'pointerdown', 'wheel', 'keydown'].forEach(function (k) { addEventListener(k, function () { own = true; }, { once: true, passive: true, capture: true }); });
+  addEventListener('DOMContentLoaded', top);
+  addEventListener('load', function () { top(); setTimeout(top, 120); setTimeout(function () { top(); h.scrollRestoration = 'auto'; }, 700); });
+})(history, location);
+document.documentElement.className = 'js'; setTimeout(function () { if (!window.__ready) document.documentElement.className = ''; }, 5000);
+</script>
+<title>Гид по Türkiye Bursları: 12 остановок до первой пары в Турции</title>
+<meta name="description" content="Платформа Тимура про грант Türkiye Bursları. Анкета, письмо, собеседование, виза и общежитие по порядку. 96 вузов, 4712 программ, 25 вопросов комиссии и 100 ответов для пяти стран.">
+<meta name="theme-color" content="#e6eff2">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="12 остановок до первой пары в Турции">
+<meta property="og:description" content="Гид Тимура по гранту Türkiye Bursları: от анкеты до зачисления. Внутри демо и бесплатный чек-лист документов.">
+<meta property="og:image" content="https://stellasdeutsch-dev.github.io/turkiye-burslari/assets/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://stellasdeutsch-dev.github.io/turkiye-burslari/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://stellasdeutsch-dev.github.io/turkiye-burslari/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/overpass-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/overpass-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/config.js" defer></script>
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<main id="main">
+
+<section class="hero" id="top">
+  <header class="wrap top"><a class="logo" href="#top"><img src="assets/img/favicon.svg" width="44" height="44" alt=""><span>Гид по <span lang="tr">Türkiye Bursları</span><small>собрал Тимур, <span lang="en">@timur_turkish</span></small></span></a></header>
+  <div class="wrap hero__in">
+    <div class="hero__tx">
+      <h1><span class="ln" aria-label="12">12</span> остановок до первой пары в Турции</h1>
+      <p class="lead">Учёба, общежитие и стипендия за счёт гранта. Анкета, письмо, комиссия, виза и чемодан разложены по порядку: открываешь свою страну и едешь.</p>
+      <div class="cta"><a class="btn" href="#price">Получить доступ</a><button class="btn btn--g" type="button" data-demo>Походить по демо</button></div>
+      <ul class="lands" aria-label="Страны, для которых написаны разделы"><li><i class="fl fl-kz"></i>Казахстан</li><li><i class="fl fl-ru"></i>Россия</li><li><i class="fl fl-uz"></i>Узбекистан</li><li><i class="fl fl-ua"></i>Украина</li><li><i class="fl fl-kg"></i>Кыргызстан</li></ul>
+    </div>
+    <div class="hero__dev">
+      <div class="mac" data-hero-mac><div class="mac__s"><img src="assets/img/s-home.webp" width="1400" height="908" alt="Главная страница платформы Türkiye Bursları на ноутбуке" fetchpriority="high"></div><img class="mac__f" src="assets/img/mac.webp" width="1500" height="909" alt=""></div>
+    </div>
+  </div>
+  <div class="track" aria-hidden="true">
+    <img class="hero__t" src="assets/img/timur-noutbuk.webp" width="760" height="1651" alt="">
+    <div class="tram" id="tram"><img class="tram__w" src="assets/img/wheel.webp" width="260" height="260" alt=""><img class="tram__w tram__w--2" src="assets/img/wheel.webp" width="260" height="260" alt=""><img class="tram__b" src="assets/img/tram.webp" srcset="assets/img/tram-m.webp 1100w, assets/img/tram.webp 2000w" sizes="(max-width:900px) 620px, 700px" width="2000" height="1000" alt=""></div>
+    <div class="rail"></div>
+  </div>
+  <div class="edge"><p class="wrap"><span lang="tr">İlk ders</span> на табличке трамвая переводится как "первая пара". Туда и едем.</p></div>
+</section>
+<div class="frieze" aria-hidden="true"></div>
+
+<section class="sec pdf" id="pdf"><div class="wrap pdf__in">
+  <div class="pdf__tx">
+    <h2>Сначала собери папку</h2>
+    <p class="lead">Бесплатный PDF для телефона. Что нужно для заявки, что делать по месяцам и на каком правиле чаще всего горят анкеты.</p>
+    <ul class="ticks"><li>Чек-лист из 10 документов</li><li>План с осени до 20 февраля</li><li>Правило шести вариантов</li></ul>
+    <div class="cta"><a class="btn btn--b" href="pdf/papka-turkiye-burslari.pdf" target="_blank" rel="noopener">Открыть PDF</a><a class="lnk" href="pdf/papka-turkiye-burslari.pdf" download>Скачать, <span id="pdfmb">2 МБ</span></a></div>
+  </div>
+  <a class="fan" href="pdf/papka-turkiye-burslari.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="pdf/p3.webp" width="468" height="1013" alt="" loading="lazy"><img src="pdf/p2.webp" width="468" height="1013" alt="" loading="lazy"><img src="pdf/p1.webp" width="468" height="1013" alt="" loading="lazy"></a>
+</div></section>
+
+<section class="sec check" id="check"><div class="wrap check__in">
+  <div class="check__f">
+    <h2>Проверь билет до отправления</h2>
+    <p class="lead">Официальные пороги программы. Двигай ползунки, и станет видно, пустят ли тебя в конкурс.</p>
+    <form id="cf">
+      <fieldset class="seg"><legend>Куда поступаешь</legend><label><input type="radio" name="lv" value="bak" checked><span>Бакалавриат</span></label><label><input type="radio" name="lv" value="mag"><span>Магистратура</span></label></fieldset>
+      <label class="rng"><span>Тебе <output id="o-age">17</output> <span id="o-agew">лет</span></span><input type="range" name="age" min="15" max="35" value="17"></label>
+      <label class="rng"><span>Средний балл <output id="o-gr">84</output>%</span><input type="range" name="gr" min="50" max="100" value="84"><small id="o-five">Это 4,2 из 5</small></label>
+      <label class="tgl" id="medw"><input type="checkbox" name="med"><i aria-hidden="true"></i><span>Хочу на медицину, стоматологию или фармацию</span></label>
+    </form>
+  </div>
+  <div class="tk" id="tk" aria-live="polite">
+    <div class="tk__m"><p class="tk__h"><span lang="tr">Bilet</span><b id="tk-l">Бакалавриат</b></p><p class="tk__t" id="tk-t"></p><p class="tk__p" id="tk-p"></p><span class="stamp" id="stamp"></span></div>
+    <div class="tk__s"><p>Стипендия<b id="tk-m">6 500 лир</b></p><p>Общежитие<b id="tk-d">все годы</b></p><p>Билет на самолёт<b>2 раза</b></p></div>
+  </div>
+</div></section>
+
+<section class="ride" id="ride" aria-label="Двенадцать остановок">
+  <div class="ride__pin">
+    <div class="wrap ride__h"><h2>Едем по линии&nbsp;12</h2><p id="stage" aria-live="off">Заявка, январь и февраль</p></div>
+    <div class="sky sky--1" aria-hidden="true"></div><div class="sky sky--2" aria-hidden="true"></div>
+    <ol class="stops" id="stops"></ol>
+    <div class="ride__tr" aria-hidden="true"><div class="tram tram--r"><img class="tram__w" src="assets/img/wheel.webp" width="260" height="260" alt="" loading="lazy"><img class="tram__w tram__w--2" src="assets/img/wheel.webp" width="260" height="260" alt="" loading="lazy"><img class="tram__b" src="assets/img/tram.webp" srcset="assets/img/tram-m.webp 1100w, assets/img/tram.webp 2000w" sizes="(max-width:900px) 460px, 760px" width="2000" height="1000" alt="" loading="lazy"></div></div>
+    <div class="rail rail--r" aria-hidden="true"></div>
+    <nav class="dots" id="dots" aria-label="Остановки"></nav>
+  </div>
+</section>
+
+<section class="sec bases" id="bases"><div class="wrap">
+  <h2>Что едет вместе с тобой</h2>
+  <div class="bases__g">
+    <div class="plate plate--uni"><h3>96 вузов и 4712 программ</h3><p>45 городов, 49 направлений. Ставишь фильтр и видишь, где есть твоя программа.</p>
+      <div class="uni"><div class="uni__f" id="uf"></div><table><thead><tr><th>Вуз</th><th>Город</th><th>Программ</th></tr></thead><tbody id="ub"></tbody></table></div></div>
+    <div class="plate plate--q"><h3>25 вопросов комиссии</h3><p>К каждому написано, что они хотят услышать. Нажми на вопрос.</p>
+      <button class="qc" type="button" id="qc" aria-live="polite"><span class="qc__q"></span><span class="qc__a"></span></button><button class="lnk" type="button" id="qn">Следующий вопрос</button></div>
+    <div class="plate plate--w"><h3>100 ответов</h3><p>Телефон правда отключат? Кто платит за билет? Можно ли подрабатывать? Коротко и со ссылкой на правило.</p></div>
+    <div class="plate plate--t"><h3>34 файла</h3><p>Образцы писем, памятка учителю, пробный тест на 30 заданий, бланки денклика.</p></div>
+    <div class="plate plate--c"><h3>8 городов и калькулятор</h3><p>Проезд, обед в столовой, связь. Видно, сколько останется от стипендии.</p><img src="assets/img/p-money.webp" width="600" height="1298" alt="Калькулятор бюджета в платформе" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section class="sec demo" id="demo"><div class="wrap">
+  <div class="demo__h"><div><h2>Загляни внутрь до покупки</h2><p class="lead">Это настоящие экраны платформы. В демо можно походить самому: карта, вузы, калькулятор и первый раздел там открыты.</p></div><div class="cta"><button class="btn" type="button" data-demo>Открыть демо</button><a class="lnk" href="demo/">На весь экран</a></div></div>
+  <div class="show" id="show">
+    <div class="mac"><div class="mac__s" id="slides"></div><img class="mac__f" src="assets/img/mac.webp" width="1500" height="909" alt="" loading="lazy"></div>
+    <div class="phone phone--1"><img src="assets/img/p-quest.webp" width="600" height="1298" alt="Вопросы комиссии на телефоне" loading="lazy"><img class="phone__f" src="assets/img/phone.webp" width="640" height="1312" alt="" loading="lazy"></div>
+    <div class="phone phone--2"><img src="assets/img/p-road.webp" width="600" height="1298" alt="Дорожная карта на телефоне" loading="lazy"><img class="phone__f" src="assets/img/phone.webp" width="640" height="1312" alt="" loading="lazy"></div>
+  </div>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Экраны платформы"></div>
+</div></section>
+<div class="frieze" aria-hidden="true"></div>
+
+<section class="sec who" id="author"><div class="wrap who__in">
+  <div class="who__p"><img class="who__1" src="assets/img/timur-antalya.webp" width="720" height="960" alt="Тимур на набережной в Анталье" loading="lazy"><img class="who__2" src="assets/img/timur-vecher.webp" width="900" height="784" alt="Тимур вечером у воды" loading="lazy"><button class="who__c" type="button" data-full="assets/img/sertifikat.webp" aria-label="Открыть сертификат C1 крупно"><img src="assets/img/sertifikat.webp" width="1100" height="763" alt="Сертификат Тимура по турецкому, уровень C1" loading="lazy"></button></div>
+  <div class="who__tx"><h2>Привет, я Тимур</h2>
+    <p>Я из Казахстана, живу и учусь в Анталье. Турецкий выучил с нуля до C1, сертификат на фото.</p>
+    <p>Сорок вкладок про грант я собрал в одно место и сверил цифры с сайтом программы. Последняя проверка была 22 декабря 2026 года.</p>
+    <div class="alt"><p><b>По гранту тебя ждёт год турецкого.</b> Кто за год не сдал C1, тому выплаты замораживают. Начать учить можно уже сейчас.</p><a class="lnk" href="../alterna/">Моя платформа Alterna Turkish, от A0 до C1</a></div>
+    <a class="btn btn--g" href="https://t.me/timur_turkish" target="_blank" rel="noopener">Канал Тимура в Telegram</a></div>
+</div></section>
+
+<section class="sec rev" id="reviews"><div class="wrap">
+  <div class="rev__h"><div><h2>Что пишут про Alterna</h2><p class="lead">Это отзывы на мою платформу по турецкому языку. Нажми на скриншот, чтобы прочитать целиком.</p></div><div class="rev__b"><button type="button" aria-label="Назад" data-r="-1"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="Вперёд" data-r="1"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+  <ul class="rev__l" id="rl" tabindex="0" aria-label="Лента отзывов"><li><button type="button" data-full="assets/reviews/review-02.webp"><img src="assets/reviews/review-02.webp" width="520" height="697" alt="Скриншот отзыва ученика Alterna" loading="lazy"></button></li><li><button type="button" data-full="assets/reviews/review-08.webp"><img src="assets/reviews/review-08.webp" width="615" height="452" alt="Скриншот отзыва ученика Alterna" loading="lazy"></button></li><li><button type="button" data-full="assets/reviews/review-03.webp"><img src="assets/reviews/review-03.webp" width="520" height="652" alt="Скриншот отзыва ученика Alterna" loading="lazy"></button></li><li><button type="button" data-full="assets/reviews/review-10.webp"><img src="assets/reviews/review-10.webp" width="978" height="279" alt="Скриншот отзыва ученика Alterna" loading="lazy"></button></li><li><button type="button" data-full="assets/reviews/review-01.webp"><img src="assets/reviews/review-01.webp" width="520" height="460" alt="Скриншот отзыва ученика Alterna" loading="lazy"></button></li><li><button type="button" data-full="assets/reviews/review-07.webp"><img src="assets/reviews/review-07.webp" width="570" height="272" alt="Скриншот отзыва ученика Alterna" loading="lazy"></button></li></ul>
+</div></section>
+
+<section class="price" id="price"><div class="wrap price__in">
+  <div class="fare"><h2>Один билет на весь путь</h2>
+    <p class="fare__v" id="pv">Цена указана на странице оплаты</p>
+    <ul class="ticks"><li>12 разделов для бакалавриата и 12 для магистратуры, для пяти стран</li><li>96 вузов с фильтром и тест на список из 12 вариантов</li><li>25 вопросов комиссии и как на них отвечать</li><li>Образцы писем, тренировки к тесту, бланки</li><li>100 ответов, 8 городов, калькулятор бюджета</li></ul>
+    <a class="btn btn--xl" href="https://app.lava.top/products/52279f28-779e-4b32-b1db-4d1d53b3ec71" data-buy target="_blank" rel="noopener">Перейти к оплате</a>
+    <p class="fare__n">Оплата проходит на lava.top, доступ приходит сразу. Подать заявку на грант можно бесплатно, здесь ты платишь за гид. Остались вопросы? <a href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">Напиши в WhatsApp</a></p></div>
+  <img class="price__t" src="assets/img/timur-smotrit.webp" width="640" height="1526" alt="Тимур" loading="lazy">
+</div></section>
+
+<section class="sec faq" id="faq"><div class="wrap faq__in"><h2>Вопросы на перроне</h2><div class="faq__l">
+  <details open><summary>Это официальный сайт Türkiye Bursları?</summary><p>Нет. Это гид, который собрал Тимур, с программой он не связан. Заявку подают на <a href="https://tbbs.turkiyeburslari.gov.tr" target="_blank" rel="noopener">tbbs.turkiyeburslari.gov.tr</a>, и это бесплатно. Если цифры разошлись, верь сайту программы.</p></details>
+  <details><summary>С гидом точно возьмут?</summary><p>Такого обещать нельзя, решает комиссия. Гид закрывает то, что зависит от тебя: анкету, письмо, список вузов, тест и разговор на интервью.</p></details>
+  <details><summary>Когда подавать в 2027 году?</summary><p>В 2026 году приём шёл с 10 января по 20 февраля. Даты 2027 года на 22 декабря 2026 ещё не объявили. Новости о сроках выходят в <a href="https://t.me/timur_turkish" target="_blank" rel="noopener">канале Тимура</a>.</p></details>
+  <details><summary>Нужно ли знать турецкий заранее?</summary><p>Для заявки нет. Год турецкого входит в грант и идёт до первого курса. Обычно он обязателен и для программ на английском.</p></details>
+  <details><summary>Моей страны нет в списке. Есть смысл?</summary><p>Анкета, письмо, вузы, собеседование и жизнь в Турции описаны для всех. Виза и апостиль расписаны для Казахстана, России, Узбекистана, Украины и Кыргызстана, для другой страны их придётся уточнить в посольстве.</p></details>
+  <details><summary>Как это открыть?</summary><p>Это страницы в Notion. Они открываются с телефона и с ноутбука, ничего ставить не нужно.</p></details>
+</div></div></section>
+
+<section class="fin" id="start"><div class="wrap fin__in"><h2>Следующая остановка: заявка</h2><p class="lead">Рекомендации и письмо спокойнее готовить до открытия анкеты.</p><div class="cta"><a class="btn" href="#price">Получить доступ</a><button class="btn btn--w" type="button" data-demo>Походить по демо</button></div></div>
+  <div class="track track--f" aria-hidden="true"><div class="tram" id="tram2"><img class="tram__w" src="assets/img/wheel.webp" width="260" height="260" alt="" loading="lazy"><img class="tram__w tram__w--2" src="assets/img/wheel.webp" width="260" height="260" alt="" loading="lazy"><img class="tram__b" src="assets/img/tram-m.webp" width="1100" height="550" alt="" loading="lazy"></div><div class="rail"></div></div>
+</section>
+</main>
+<footer class="foot"><div class="wrap foot__in"><p>Гид по <span lang="tr">Türkiye Bursları</span>, автор Тимур. С программой Türkiye Bursları и ведомством YTB не связан. Официальная заявка бесплатная: <a href="https://tbbs.turkiyeburslari.gov.tr" target="_blank" rel="noopener">tbbs.turkiyeburslari.gov.tr</a></p><nav aria-label="Ссылки в подвале"><a href="demo/">Демо</a><a href="../alterna/">Alterna Turkish</a><a href="https://t.me/timur_turkish" target="_blank" rel="noopener">Telegram</a><a href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">WhatsApp</a></nav></div></footer>
+
+<dialog class="dm" id="dm" aria-label="Демо платформы"><div class="dm__h"><b>Демо платформы</b><button type="button" data-x>Закрыть</button></div><div class="dm__f"></div></dialog>
+<dialog class="big" id="big" aria-label="Картинка крупно"><button type="button" data-x aria-label="Закрыть">Закрыть</button><img alt="Картинка крупно" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"></dialog>
+</body>
+</html>
