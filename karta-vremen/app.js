@@ -21,7 +21,8 @@ const INFO={
  di_sa:['Görülen geçmiş zamanın şartı','Если это уже случилось.','Bitirdiysen çıkalım.','Если ты закончил, пойдём.','если было'],
  mis_sa:['Öğrenilen geçmiş zamanın şartı','Если это, возможно, уже случилось.','Uyumuşsa uyandırma.','Если он уже уснул, не буди.','если уже было'],
  acak_sa:['Gelecek zamanın şartı','Если собираешься это сделать.','Gideceksen hemen çık.','Если собираешься идти, выходи сразу.','если собирается']};
-let key=INFO[q.get('t')]?q.get('t'):(q.get('t')?'yor':'yor'), mini=q.get('view')==='mini', only=q.get('t');
+const SETS={rivayet:['yor_mis','ar_mis','acak_mis','mis_mis'],sart:['ar_sa','yor_sa','di_sa','mis_sa','acak_sa']},m=q.get('mini'),group=SETS[m];
+let key=group?group[0]:INFO[m]?m:INFO[q.get('t')]?q.get('t'):'yor', mini=!!m, only=group?null:INFO[m]?m:null;
 let v=VERBS.find(x=>x.inf===q.get('v'))||VERBS[0], p=0, mode=0;
 if(mini)document.documentElement.classList.add('mini');
 const split=k=>[k.split('_')[0],k.split('_')[1]||''];
@@ -85,10 +86,10 @@ function gen(k){const vv=pick(VERBS),pp=Math.random()*6|0,[t,l]=split(k),n=Math.
  if(Math.random()<.5){return {type:'build',ctx:`${ru}. Глагол ${vv.inf}.`,parts:g.map(z=>z[1]),why:`${word(g)}: ${ru.toLowerCase()}.`};}
  const near=sh(KEYS.filter(x=>x!==k&&(split(x)[0]===t||split(x)[1]===l))).slice(0,3).map(x=>{const[a,b]=split(x);return word(build(vv,a,b,pp,n,0));});
  return {type:'pick',ctx:`Как сказать? Глагол ${vv.inf}.`,ph:ru+'.',ok:word(g),opts:sh([word(g),...near]),why:`${INFO[k][0]}: ${INFO[k][1]}`};}
-function round(){let own=only?QS.filter(x=>x[0]===only||(only==='mis'&&x[0]==='mis')):QS;const grp={rivayet:['yor_mis','ar_mis','acak_mis'],sart:['yor_sa','ar_sa','di_sa','mis_sa','acak_sa'],resmi:['makta','olacak']}[q.get('set')];
+function round(){let own=only?QS.filter(x=>x[0]===only):QS;const grp=group&&group.filter(k=>k!=='mis_mis');
  if(grp)own=QS.filter(x=>grp.includes(x[0]));
  const cur=sh(own).slice(0,only||grp?5:7).map(x=>({type:'pick',ctx:x[1],ph:x[2],ok:x[3],opts:sh([x[3],...x[4]]),why:x[5]}));
- const ks=grp?grp.filter(k=>INFO[k]):only&&INFO[only]?[only]:KEYS;const n=(only||grp?8:10)-cur.length;const add=ks.length?Array.from({length:n},()=>gen(pick(ks))):[];return sh([...cur,...add]);}
+ const ks=grp?grp:only?[only]:KEYS;const n=(only||grp?8:10)-cur.length;const add=Array.from({length:n},()=>gen(pick(ks)));return sh([...cur,...add]);}
 let R,ix,res;const Z=$('#quiz');
 function start(){R=round();ix=0;res=[];show();}
 const head=()=>`<h2>Тренажёр</h2><div class="prog" aria-hidden="true">${R.map((_,i)=>`<i class="${i<res.length?(res[i]?'g':'b'):i===ix?'n':''}"></i>`).join('')}</div>`;
@@ -100,5 +101,6 @@ function show(){const c=R[ix];if(!c){const ok=res.filter(Boolean).length;Z.inner
 }
 function done(ok,c){res.push(ok);ix++;Z.querySelectorAll('.prog i')[ix-1].className=ok?'g':'b';Z.querySelector('.why').textContent=(ok?'Верно. ':'Почти. ')+c.why;const b=document.createElement('button');b.type='button';b.className='go';b.textContent=ix<R.length?'Дальше':'Итог';b.onclick=show;Z.append(b);b.focus({preventScroll:true});}
 if(mini){const a=document.createElement('a');a.className='allmap';a.href='./';a.target='_blank';a.rel='noopener';a.textContent='Открыть всю карту времён';$('#panel').append(a);}
+if(group){const d=document.createElement('div');d.className='seg grp';d.setAttribute('role','group');d.setAttribute('aria-label','Форма');d.innerHTML=group.map(k=>`<button type="button" lang="tr" data-k="${k}"></button>`).join('');$('#panel').before(d);const lab=()=>d.querySelectorAll('button').forEach(b=>{b.textContent=word(build(v,...split(b.dataset.k),2,0,0));b.setAttribute('aria-pressed',b.dataset.k===key);});d.onclick=e=>{const b=e.target.closest('button');if(!b)return;key=b.dataset.k;const[t,l]=split(key);if(mode===2&&!exists(t,l,true))mode=0;draw();lab();};sel.addEventListener('change',lab);$('#rnd').addEventListener('click',lab);lab();}
 drawMap();draw();start();document.fonts&&document.fonts.ready.then(drawMap);
 })();

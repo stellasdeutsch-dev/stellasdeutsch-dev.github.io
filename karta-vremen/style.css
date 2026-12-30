@@ -7,7 +7,7 @@
 
 :root{--ink:#17223B;--mut:#5A6680;--water:#D9EEF4;--line:#CBD4E3;--c:#007F90;color-scheme:light}
 *{box-sizing:border-box;margin:0}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
 body{background:#fff;color:var(--ink);font:500 20px/1.35 'Sofia C',system-ui,sans-serif}
 main{max-width:1080px;margin:0 auto;padding:28px 20px 40px}
 button,select{font:inherit;color:inherit}
@@ -95,6 +95,7 @@ td:first-child{color:var(--mut)}td b{color:var(--c);font-weight:800}
 .mini main{padding-top:14px}.mini [data-full]{display:none}.mini .panel{margin-top:14px}.mini .pick{margin:0}
 .allmap{display:none}.mini .allmap{display:inline-block;margin-top:20px;font-weight:700;color:var(--ink)}
 @media(max-width:620px){
+ .grp{grid-auto-flow:row;grid-template-columns:repeat(2,1fr)}
  body{font-size:19px}main{padding:18px 14px 30px}
  .st b{font-size:var(--fs,16.5px);letter-spacing:-.01em}.st em{display:none}.bd{font-size:17px;padding:3px 6px 5px}
  .rl span{display:inline;margin:0 0 0 8px;font-size:16px}.rl strong{font-size:19px;padding:3px 8px 5px}.rl.r0 strong{font-size:22px}
